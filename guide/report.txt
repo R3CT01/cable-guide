@@ -1,8 +1,8 @@
-COVERAGE: 1070 of 2489 channels have a guide (43%)
+COVERAGE: 1071 of 2493 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     744 / 1474  50%
-  in     177 / 304   58%
+  us     745 / 1476  50%
+  in     177 / 305   58%
   fr      23 / 41    56%
   pk       1 / 32    3%
   br       3 / 27    11%
@@ -28,15 +28,15 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               364 / 1073  34%
-  General            124 / 289   43%
+  News               364 / 1074  34%
+  General            124 / 290   43%
   Entertainment       82 / 136   60%
   Religious           18 / 132   14%
   Series             109 / 128   85%
   Movies              83 / 118   70%
   Undefined           60 / 113   53%
   Legislative          2 / 93    2%
-  Sports              51 / 75    68%
+  Sports              52 / 77    68%
   Kids                41 / 70    59%
   Music               24 / 59    41%
   Education           14 / 57    25%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1070)
+WITH GUIDE (1071)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -114,6 +114,7 @@ WITH GUIDE (1070)
   ACE Country Radio KPVM-LD (480p)   [ACECountryRadio.us@KPVMLD]
   Ace TV (480p)   [AceTV.us@SD]
   Ace TV KCKS-LD (720p)   [AceTV.us@KCKSLD]
+  ACL Cornhole TV (1080p)   [ACLCornholeTV.us@SD]
   Adult Swim West [Not 24/7;Geo-blocked]   [AdultSwim.us@West]
   Africa 24 (1080p)   [Africa24.fr@SD]
   AfroLandTV (1080p)   [AfroLandTV.us@SD]
@@ -1044,7 +1045,7 @@ WITH GUIDE (1070)
   TV9 Kannada (1080p)   [TV9Kannada.in@SD]
   TV9 Marathi (1080p)   [TV9Marathi.in@SD]
   TV9 Telugu (1080p)   [TV9Telugu.in@SD]
-  TVN24 (720p) [Not 24/7]   [TVN24.do@SD]
+  TVN24 (Dominican Republic) (720p) [Not 24/7]   [TVN24.do@SD]
   TVP World   [TVPWorld.pl@SD]
   TVR Info (1440p)   [TVRInfo.ro@SD]
   Unbeaten (1080p)   [Unbeaten.us@SD]
@@ -1126,7 +1127,7 @@ WITH GUIDE (1070)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1419)
+NO GUIDE (1422)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1905,6 +1906,7 @@ NO GUIDE (1419)
   M-Net Info   [MNetInfo.mk@SD]
   M95 Television Marbella (1080p) [Not 24/7]   [M95TelevisionMarbella.es@SD]
   Ma'an TV (720p)   [MaanTV.ps@SD]
+  Maawj TV (1080p)   [MaawjTV.af@SD]
   Mad Dog and Merrill (540p) [Not 24/7]   [MadDogandMerrill.us@SD]
   Magnificent Movies Network   [MagnificentMoviesNetwork.us@SD]
   Majestad TV (480p) [Not 24/7]   [MajestadTV.us@SD]
@@ -1933,6 +1935,7 @@ NO GUIDE (1419)
   Medi1TV Afrique (1080p)   [Medi1TVAfrique.ma@SD]
   Medi1TV Arabic (1080p)   [Medi1TVArabic.ma@SD]
   Medi1TV Maghreb (1080p)   [Medi1TVMaghreb.ma@SD]
+  Media Vision Live TV (576p)   [MediaVisionLiveTV.in@SD]
   Media9 (1080p)   [Media9.in@SD]
   MediBizTV (720p)   [MediBizTV.in@SD]
   Mega Extreno HD (720p)   [MegaExtrenoHD.us@HD]
@@ -2304,6 +2307,7 @@ NO GUIDE (1419)
   Sound View Community Media (480p)   [SoundViewCommunityMedia.us@SD]
   Space Science Now (1080p) [Geo-blocked]   [SpaceScienceNow.us@SD]
   Spirit TV (720p) [Not 24/7]   [SpiritTV.us@SD]
+  Sports First TV (1080p)   [SportsFirstTV.us@SD]
   SPTV (360p)   [SPTV.us@SD]
   St Lucie Public Schools   [StLuciePublicSchools.us@SD]
   Star Action (720p)   [StarAction.us@SD]
