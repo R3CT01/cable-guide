@@ -1,7 +1,7 @@
-COVERAGE: 1071 of 2493 channels have a guide (43%)
+COVERAGE: 1070 of 2494 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     745 / 1476  50%
+  us     744 / 1476  50%
   in     177 / 305   58%
   fr      23 / 41    56%
   pk       1 / 32    3%
@@ -28,9 +28,9 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               364 / 1074  34%
+  News               363 / 1075  34%
   General            124 / 290   43%
-  Entertainment       82 / 136   60%
+  Entertainment       81 / 136   60%
   Religious           18 / 132   14%
   Series             109 / 128   85%
   Movies              83 / 118   70%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1071)
+WITH GUIDE (1070)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -500,7 +500,6 @@ WITH GUIDE (1071)
   HLN (720p)   [HLN.us@SD]
   HNN 24x7 (576p)   [HNN24x7.in@SD]
   Hogan's Heroes   [HogansHeroes.us@SD]
-  HollyWire (720p)   [HollyWire.us@SD]
   Home.Made.Nation (1080p)   [HomeMadeNation.us@SD]
   Homeful US (1080p)   [Homeful.ca@US]
   Hornbill TV (576p)   [HornbillTV.in@SD]
@@ -1127,7 +1126,7 @@ WITH GUIDE (1071)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1422)
+NO GUIDE (1424)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1749,6 +1748,7 @@ NO GUIDE (1422)
   High News (480p)   [HighNews.in@SD]
   High Vision TV (1080p) [Not 24/7]   [HighVisionTV.us@SD]
   Hillsborough TV (360p)   [HillsboroughTV.us@SD]
+  Hir TV   [HirTV.hu@SD]
   His Glory TV (1080p)   [HisGloryTV.us@SD]
   Hispan TV   [HispanTV.ir@SD]
   HKTV (1080p) [Geo-blocked]   [HKTV.us@SD]
@@ -1757,6 +1757,7 @@ NO GUIDE (1422)
   Hmong Star TV (720p) [Not 24/7]   [HmongStarTV.us@SD]
   Hmong TV Network (720p)   [HmongTVNetwork.us@SD]
   HMTV (India) (720p)   [HMTV.in@SD]
+  HollyWire (720p)   [HollyWire.us@SD]
   Hope Channel Inter-America (1080p)   [HopeChannelInterAmerica.us@SD]
   Hope Channel Inter-America English (1080p)   [HopeChannelInterAmericaEnglish.us@SD]
   Hope Channel International (1080p)   [HopeChannelInternational.us@SD]
