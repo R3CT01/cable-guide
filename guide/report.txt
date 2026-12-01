@@ -1,8 +1,8 @@
-COVERAGE: 1070 of 2494 channels have a guide (43%)
+COVERAGE: 1071 of 2492 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     744 / 1476  50%
-  in     177 / 305   58%
+  us     745 / 1478  50%
+  in     177 / 300   59%
   fr      23 / 41    56%
   pk       1 / 32    3%
   br       3 / 27    11%
@@ -28,9 +28,9 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               363 / 1075  34%
+  News               364 / 1071  34%
   General            124 / 290   43%
-  Entertainment       81 / 136   60%
+  Entertainment       82 / 136   60%
   Religious           18 / 132   14%
   Series             109 / 128   85%
   Movies              83 / 118   70%
@@ -44,7 +44,7 @@ BY CATEGORY
   Comedy              25 / 39    64%
   Culture              9 / 35    26%
   Classic             16 / 35    46%
-  Animation           15 / 26    58%
+  Animation           15 / 28    54%
   Lifestyle           11 / 26    42%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1070)
+WITH GUIDE (1071)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -325,7 +325,7 @@ WITH GUIDE (1070)
   Court TV (1080p)   [CourtTV.us@SD]
   Create (1080p)   [Create.us@SD]
   Create WMPT (720p)   [Create.us@WMPT]
-  Crime + Investigation (720p)   [CrimePlusInvestigation.us@SD]
+  Crime + Investigation (United States) (720p)   [CrimePlusInvestigation.us@SD]
   Crunchyroll (720p)   [Crunchyroll.us@SD]
   CSI   [CSI.us@SD]
   CSI: Miami   [CSIMiami.us@SD]
@@ -380,7 +380,7 @@ WITH GUIDE (1070)
   ETV (Mongolia) (1080p)   [ETV.mn@SD]
   ETV Andhra Pradesh (1080p)   [ETVAndhraPradesh.in@SD]
   ETV Telangana (1080p)   [ETVTelangana.in@SD]
-  Euro TV (Greece) (432p)   [EuroTV.gr@SD]
+  Euro TV (Greece) (480p)   [EuroTV.gr@SD]
   Euronews (720p)   [Euronews.pl@FAST]
   Euronews English (720p)   [EuronewsEnglish.fr@SD]
   Euronews English HD   [EuronewsEnglish.fr@HD]
@@ -500,6 +500,7 @@ WITH GUIDE (1070)
   HLN (720p)   [HLN.us@SD]
   HNN 24x7 (576p)   [HNN24x7.in@SD]
   Hogan's Heroes   [HogansHeroes.us@SD]
+  HollyWire (720p)   [HollyWire.us@SD]
   Home.Made.Nation (1080p)   [HomeMadeNation.us@SD]
   Homeful US (1080p)   [Homeful.ca@US]
   Hornbill TV (576p)   [HornbillTV.in@SD]
@@ -539,7 +540,7 @@ WITH GUIDE (1070)
   Iron Chef   [IronChef.us@US]
   Jai Maharashtra (576p)   [JaiMaharashtra.in@SD]
   Janam TV (576p)   [JanamTV.in@SD]
-  Janta TV (1080p)   [JantaTV.in@SD]
+  Janta TV (576p)   [JantaTV.in@SD]
   Jantantra TV (576p)   [JantantraTV.in@SD]
   JBS (720p)   [JBS.us@SD]
   Jersey Shore   [JerseyShore.us@SD]
@@ -619,6 +620,7 @@ WITH GUIDE (1070)
   MBC America (1080p)   [MBCAmerica.us@SD]
   Media One (720p)   [MediaOne.in@SD]
   Mediaset Italia USA (1080p)   [MediasetItalia.it@USA]
+  Mega News (720p)   [MegaNews.gr@HD]
   Mega TV (Paraguay) (1080p)   [MegaTV.py@SD]
   Mega TV (United States) WSBS-TV (1080p)   [MegaTV.us@WSBSTV]
   Metro TV (Indonesia)   [MetroTV.id@SD]
@@ -743,7 +745,7 @@ WITH GUIDE (1070)
   Nickelodeon Pluto TV (720p)   [NickelodeonPlutoTV.us@SD]
   Nicktoons (United States) (720p)   [Nicktoons.us@East]
   Ninja Kidz TV (1080p)   [NinjaKidzTV.us@SD]
-  NK TV Bangla (1080p)   [NKTVBangla.in@SD]
+  NK TV Bangla (576p)   [NKTVBangla.in@SD]
   Nosey (1080p)   [Nosey.us@US]
   Novelisima (1080p)   [Novelisima.us@SD]
   NTD TV (1080p)   [NTDTV.us@East]
@@ -925,7 +927,6 @@ WITH GUIDE (1070)
   Star Trek: Deep Space Nine   [StarTrekDeepSpaceNine.us@SD]
   Star Trek: The Next Generation   [StarTrekTheNextGeneration.us@SD]
   Star Trek: Voyager   [StarTrekVoyager.us@SD]
-  Start TV (480p)   [StartTV.gr@SD]
   Starz Comedy (1080p)   [StarzComedy.us@East]
   Starz West (720p)   [Starz.us@West]
   Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
@@ -1126,7 +1127,7 @@ WITH GUIDE (1070)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1424)
+NO GUIDE (1421)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1186,9 +1187,9 @@ NO GUIDE (1424)
   ABC News Live 1 (1080p)   [ABCNewsLive1.us@SD]
   ABC News Live 10 (1080p)   [ABCNewsLive10.us@SD]
   ABC News Live 2 (720p)   [ABCNewsLive2.us@SD]
-  ABC News Live 3 (720p)   [ABCNewsLive3.us@SD]
-  ABC News Live 4 (720p)   [ABCNewsLive4.us@SD]
-  ABC News Live 5 (720p)   [ABCNewsLive5.us@SD]
+  ABC News Live 3 (1080p)   [ABCNewsLive3.us@SD]
+  ABC News Live 4 (1080p)   [ABCNewsLive4.us@SD]
+  ABC News Live 5 (1080p)   [ABCNewsLive5.us@SD]
   ABC News Live 6 (1080p)   [ABCNewsLive6.us@SD]
   ABC News Live 7 (1080p)   [ABCNewsLive7.us@SD]
   ABC News Live 8 (1080p)   [ABCNewsLive8.us@SD]
@@ -1319,7 +1320,6 @@ NO GUIDE (1424)
   ARTN TV (1080p) [Not 24/7]   [ARTNTV.us@SD]
   ARY News   [ARYNews.pk@SD]
   Asharq Radio (1080p)   [AsharqRadio.sa@SD]
-  Ashwaveega News 24x7 (720p)   [AshwaveegaNews24x7.in@SD]
   Asian Culture TV (1080p)   [AsianCultureTV.us@HD]
   Aspire TV Life (1080p)   [AspireTVLife.us@SD]
   Astrahan 24 (720p)   [Astrahan24.ru@SD]
@@ -1328,7 +1328,6 @@ NO GUIDE (1424)
   Atlanta Channel (720p)   [AtlantaChannel.us@SD]
   Atlantico Television (1080p)   [AtlanticoTelevision.es@HD]
   Atlas (480p)   [Atlas.us@SD]
-  ATN Samachar (1080p)   [ATNSamachar.in@SD]
   ATV+ (1080p)   [ATVPlus.pe@SD]
   ATXN1 (1080p)   [ATXN1.us@SD]
   ATXN2 (1080p)   [ATXN2.us@SD]
@@ -1400,7 +1399,7 @@ NO GUIDE (1424)
   BR8 TV   [BR8TV.br@SD]
   Brevard Government Access TV (720p)   [BrevardGovernmentAccessTV.us@SD]
   Brian TV (720p) [Not 24/7]   [BrianTV.la@SD]
-  BRK News (720p)   [BRKNews.in@SD]
+  BRK News (576p)   [BRKNews.in@SD]
   BT TV (720p)   [BTTV.in@SD]
   BTB Info (1080p)   [BTBInfo.pl@SD]
   BTL TV (Netherlands) (1080p)   [BTLTV.nl@SD]
@@ -1522,6 +1521,7 @@ NO GUIDE (1424)
   CNN Portugal (720p)   [CNNPortugal.pt@SD]
   CNN Prima News (1080p)   [CNNPrimaNews.cz@SD]
   CNN Turk (1080p)   [CNNTurk.tr@SD]
+  CNNj (1080p)   [CNNj.jp@SD]
   Collier TV (720p)   [CollierTV.us@SD]
   Comedy Central Animation   [ComedyCentralAnimation.us@SD]
   Comedy Central en Espanol   [ComedyCentralenEspanol.us@SD]
@@ -1757,7 +1757,6 @@ NO GUIDE (1424)
   Hmong Star TV (720p) [Not 24/7]   [HmongStarTV.us@SD]
   Hmong TV Network (720p)   [HmongTVNetwork.us@SD]
   HMTV (India) (720p)   [HMTV.in@SD]
-  HollyWire (720p)   [HollyWire.us@SD]
   Hope Channel Inter-America (1080p)   [HopeChannelInterAmerica.us@SD]
   Hope Channel Inter-America English (1080p)   [HopeChannelInterAmericaEnglish.us@SD]
   Hope Channel International (1080p)   [HopeChannelInternational.us@SD]
@@ -1898,6 +1897,7 @@ NO GUIDE (1424)
   Logos TV Kids (720p) [Not 24/7]   [LogosTVKids.es@SD]
   Lokmat Bharat (1080p)   [LokmatBharat.in@SD]
   Lolwe TV (576p) [Not 24/7]   [LolweTV.ke@SD]
+  Lost Cartoon Treasures (480p)   [LostCartoonTreasures.us@SD]
   Love Nature en Espanol (1080p)   [LoveNatureenEspanol.us@SD]
   Love The Planet (1080p)   [LoveThePlanet.es@EN]
   LoveWorld USA (720p)   [LoveWorldUSA.ng@SD]
@@ -2015,7 +2015,6 @@ NO GUIDE (1424)
   News 21 (1080p)   [News21.in@SD]
   News 21 Bangla TV (1080p)   [News21BanglaTV.bd@SD]
   News 24 MP & Chhattisgarh (576p)   [News24MPChhattisgarh.in@SD]
-  News Adda (720p)   [NewsAdda.in@SD]
   News Central (720p)   [NewsCentral.ng@SD]
   News Daily 24 (576p)   [NewsDaily24.in@SD]
   News Leader (576p)   [NewsLeader.in@SD]
@@ -2256,7 +2255,7 @@ NO GUIDE (1424)
   SABC Lehae (1080p) [Geo-blocked]   [SABCLehae.za@SD]
   SABC News (720p) [Geo-blocked]   [SABCNews.za@SD]
   Sadhna News Madhya Pradesh/Chhattisgarh (576p)   [SadhnaNewsMadhyaPradeshChhattisgarh.in@SD]
-  Sadhna Plus News (720p)   [SadhnaPlusNews.in@SD]
+  Sadhna Plus News (576p)   [SadhnaPlusNews.in@SD]
   Sahana News (576p)   [SahanaNews.in@SD]
   Sahara 24 (1080p)   [Sahara24.mr@HD]
   Samachar Plus 24x7 (576p)   [SamacharPlus24x7.in@SD]
@@ -2286,7 +2285,6 @@ NO GUIDE (1424)
   SIC Noticias (1080p) [Geo-blocked]   [SICNoticias.pt@SD]
   Silverbird News 24 (576p)   [SilverbirdNews24.ng@SD]
   Sindh TV News (1080p)   [SindhTVNews.pk@SD]
-  SITI 24x7 (1080p)   [SITI24x7.in@SD]
   SK 1 (720p)   [SK1.ua@SD]
   Skwad Play (1080p)   [SkwadPlay.us@SD]
   Sky News Arabia Vertical (1080p)   [SkyNewsArabiaVertical.ae@HD]
@@ -2329,7 +2327,6 @@ NO GUIDE (1424)
   Super Express TV (1080p)   [SuperExpressTV.pl@FAST]
   Swamiji TV American (1080p) [Not 24/7]   [SwamijiTVAmerican.at@SD]
   Swaraj Express SMBC (576p)   [SwarajExpressSMBC.in@SD]
-  Swatantra TV (1080p)   [SwatantraTV.in@SD]
   Swerve Sports (720p)   [SwerveSports.us@SD]
   Syri (720p)   [Syri.al@SD]
   T13 En Vivo (1080p)   [T13EnVivo.cl@SD]
@@ -2393,6 +2390,7 @@ NO GUIDE (1424)
   TOLOnews (720p)   [TOLOnews.af@SD]
   Tom And Jerry (720p) [Not 24/7]   [TomAndJerry.do@HD]
   Tonghua TV (1080p)   [TonghuaTV.cn@SD]
+  Toon Time (576p)   [ToonTime.us@SD]
   Toonami Aftermath (480p)   [ToonamiAftermath.us@East]
   Toonami Aftermath West (480p)   [ToonamiAftermath.us@West]
   Top News (720p)   [TopNews.th@SD]
