@@ -1,7 +1,7 @@
-COVERAGE: 1071 of 2492 channels have a guide (43%)
+COVERAGE: 1067 of 2483 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     745 / 1478  50%
+  us     741 / 1474  50%
   in     177 / 300   59%
   fr      23 / 41    56%
   pk       1 / 32    3%
@@ -17,30 +17,30 @@ BY COUNTRY (code: with guide / total)
   ro       9 / 16    56%
   ca       5 / 15    33%
   iq       1 / 14    7%
-  de       7 / 13    54%
   gr       5 / 13    38%
   ar       2 / 13    15%
   cl       0 / 13    0%
   pe       2 / 13    15%
+  de       7 / 12    58%
   au       3 / 11    27%
   qa       4 / 11    36%
   id       3 / 10    30%
-  hn       1 / 10    10%
+  ir       0 / 9     0%
 
 BY CATEGORY
-  News               364 / 1071  34%
-  General            124 / 290   43%
-  Entertainment       82 / 136   60%
+  News               364 / 1067  34%
+  General            125 / 290   43%
+  Entertainment       80 / 134   60%
   Religious           18 / 132   14%
   Series             109 / 128   85%
-  Movies              83 / 118   70%
-  Undefined           60 / 113   53%
+  Movies              82 / 118   69%
+  Undefined           60 / 114   53%
   Legislative          2 / 93    2%
   Sports              52 / 77    68%
-  Kids                41 / 70    59%
+  Kids                40 / 68    59%
   Music               24 / 59    41%
   Education           14 / 57    25%
-  Documentary         30 / 43    70%
+  Documentary         30 / 42    71%
   Comedy              25 / 39    64%
   Culture              9 / 35    26%
   Classic             16 / 35    46%
@@ -48,13 +48,13 @@ BY CATEGORY
   Lifestyle           11 / 26    42%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
-  Outdoor              7 / 16    44%
+  Outdoor              6 / 15    40%
   Cooking              9 / 15    60%
   Travel               5 / 13    38%
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1071)
+WITH GUIDE (1067)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -169,7 +169,7 @@ WITH GUIDE (1071)
   Bansal News (1080p)   [BansalNews.in@SD]
   Bar Rescue   [BarRescue.us@SD]
   Battlestar Galactica   [BattlestarGalactica.us@SD]
-  Baywatch (1080p)   [Baywatch.us@US]
+  Baywatch   [Baywatch.us@US]
   BBC Earth US (1080p)   [BBCEarth.uk@US]
   BBC Food (1080p)   [BBCFood.us@SD]
   BBC Home & Garden (1080p)   [BBCHomeGarden.us@SD]
@@ -317,9 +317,10 @@ WITH GUIDE (1071)
   Comedy Central Pluto TV   [ComedyCentralPlutoTV.us@US]
   Comedy Dynamics (1080p)   [ComedyDynamics.us@SD]
   Comedy.TV (720p)   [ComedyTV.us@SD]
+  Comercio TV (1080p)   [ComercioTV.us@SD]
   Comet (1080p)   [Comet.us@SD]
   Cooking Channel (720p)   [CookingChannel.us@SD]
-  Cops (720p)   [Cops.us@SD]
+  Cops   [Cops.us@SD]
   Cosmos Tv   [CosmosTv.ar@HD]
   Cosmos Tv SD   [CosmosTv.ar@SD]
   Court TV (1080p)   [CourtTV.us@SD]
@@ -343,7 +344,7 @@ WITH GUIDE (1071)
   DD News (1080p)   [DDNews.in@SD]
   DD News HD (1080p)   [DDNews.in@HD]
   Deal or No Deal (1080p)   [DealorNoDeal.us@SD]
-  Degrassi (720p)   [Degrassi.us@US]
+  Degrassi   [Degrassi.us@US]
   Designated Survivor (1080p) [Geo-blocked]   [DesignatedSurvivor.us@SD]
   Destination America (720p)   [DestinationAmerica.us@SD]
   Digi 24 (720p)   [Digi24.ro@SD]
@@ -371,7 +372,7 @@ WITH GUIDE (1071)
   Electric Now (720p)   [ElectricNow.us@SD]
   ESPN (United States) (432p)   [ESPN.us@SD]
   ESPN (United States) HD (720p)   [ESPN.us@HD]
-  ESPN 2 (United States) HD (720p)   [ESPN2.us@HD]
+  ESPN 2 HD (720p)   [ESPN2.us@HD]
   ESPN Deportes HD (720p)   [ESPNDeportes.us@HD]
   ESPNU HD (720p)   [ESPNU.us@HD]
   Estrella Games (1080p)   [EstrellaGames.us@SD]
@@ -397,7 +398,6 @@ WITH GUIDE (1071)
   Farscape   [Farscape.us@SD]
   Fear Factor (1080p)   [FearFactor.us@US]
   Feel Good Drama   [FeelGoodDrama.us@SD]
-  FilmRise Forensic Files (720p) [Geo-blocked]   [FilmRiseForensicFiles.us@SD]
   First India News (576p)   [FirstIndiaNews.in@SD]
   Flash Haber TV (1080p)   [FlashHaberTV.tr@SD]
   Flicks of Fury   [FlicksofFury.us@SD]
@@ -758,7 +758,6 @@ WITH GUIDE (1071)
   One America News Network (720p)   [OneAmericaNewsNetwork.us@SD]
   One Piece   [OnePiece.us@US]
   OTV (Croatia) (720p) [Not 24/7]   [OTV.hr@SD]
-  Outdoor Channel (1080p)   [OutdoorChannel.us@SD]
   Outdoor Channel HD (720p)   [OutdoorChannel.us@HD]
   OuterSphere (1080p)   [OuterSphere.us@SD]
   Outlaw WGGS-TV (720p)   [Outlaw.us@WGGSTV]
@@ -879,8 +878,6 @@ WITH GUIDE (1071)
   Roar (1080p)   [Roar.us@SD]
   Roar KCWX (720p) [Not 24/7]   [Roar.us@KCWX]
   Roar KOKI-TV (1080p)   [Roar.us@KOKITV]
-  Roar WKEF (1080p)   [Roar.us@WKEF]
-  Roar WSBT-TV (1080p)   [Roar.us@WSBTTV]
   Roar WTVF (1080p)   [Roar.us@WTVF]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
@@ -1019,7 +1016,6 @@ WITH GUIDE (1071)
   Tosh.0   [Tosh0.us@SD]
   Totally Turtles   [TotallyTurtles.us@US]
   Tough Jobs   [ToughJobs.us@SD]
-  Transformers TV (720p)   [TransformersTV.us@SD]
   Tribeca Channel (1080p) [Geo-blocked]   [TribecaChannel.us@SD]
   TRT (Greece) (720p)   [TRT.gr@SD]
   TRT Arabi (1080p) [Not 24/7]   [TRTArabi.tr@SD]
@@ -1069,7 +1065,7 @@ WITH GUIDE (1071)
   Vevo '80s (1080p)   [Vevo80s.us@SD]
   Vevo '90s (1080p)   [Vevo90s.us@SD]
   Vevo 2K (1080p)   [Vevo2K.us@SD]
-  Vevo Country (1080p)   [VevoCountry.us@SD]
+  Vevo Country   [VevoCountry.us@SD]
   Vevo Hip Hop (1080p)   [VevoHipHop.us@SD]
   Vevo Latino (1080p)   [VevoLatino.us@SD]
   Vevo Pop (1080p)   [VevoPop.us@SD]
@@ -1127,7 +1123,7 @@ WITH GUIDE (1071)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1421)
+NO GUIDE (1416)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1174,7 +1170,7 @@ NO GUIDE (1421)
   9 Plus News (1080p)   [9PlusNews.in@SD]
   92 News HD (720p)   [92NewsHD.pk@SD]
   99TV (720p)   [99TV.in@SD]
-  A2 CNN   [A2CNN.al@SD]
+  A2 CNN (1080p)   [A2CNN.al@SD]
   A24 (1080p)   [A24.ar@SD]
   A24 Paraguay (1080p)   [A24Paraguay.py@SD]
   Aaj News (576p)   [AajNews.pk@SD]
@@ -1354,7 +1350,6 @@ NO GUIDE (1421)
   BATV Public Channel (1080p)   [BATVPublicChannel.us@SD]
   BBC Arabic (720p)   [BBCArabic.uk@SD]
   BBC Drama US (1080p)   [BBCDrama.uk@US]
-  BBC Kids (720p)   [BBCKids.us@SD]
   BBC Persian (1080p)   [BBCPersian.uk@SD]
   BDN (1080p)   [BDN.es@SD]
   Beach TV Florida & Alabama (720p)   [BeachTVFloridaAlabama.us@SD]
@@ -1404,7 +1399,7 @@ NO GUIDE (1421)
   BTB Info (1080p)   [BTBInfo.pl@SD]
   BTL TV (Netherlands) (1080p)   [BTLTV.nl@SD]
   BTV News (720p)   [BTVNews.kh@SD]
-  Buendia TV   [BuendiaTV.hn@SD]
+  Buendia TV (1080p)   [BuendiaTV.hn@SD]
   Bulgaria On Air   [BulgariaOnAir.bg@SD]
   Business Rockstars (720p)   [BusinessRockstars.us@SD]
   BUTV10 (1080p) [Not 24/7]   [BUTV10.us@SD]
@@ -1414,7 +1409,6 @@ NO GUIDE (1421)
   BX Inspire (720p)   [BXInspire.us@SD]
   BX Omni (720p)   [BXOmni.us@SD]
   C-10 (576p)   [C10.in@SD]
-  C9N (720p)   [C9N.py@SD]
   Cafe Trade TV   [CafeTradeTV.ir@SD]
   California Music Channel (1080p)   [CaliforniaMusicChannel.us@SD]
   Camera Smile TV (480p)   [CameraSmileTV.us@SD]
@@ -1525,7 +1519,6 @@ NO GUIDE (1421)
   Collier TV (720p)   [CollierTV.us@SD]
   Comedy Central Animation   [ComedyCentralAnimation.us@SD]
   Comedy Central en Espanol   [ComedyCentralenEspanol.us@SD]
-  Comercio TV (1080p)   [ComercioTV.us@SD]
   Community 12TV (720p)   [Community12TV.us@SD]
   CommunityTV Channel 189 (1080p) [Geo-blocked]   [CommunityTVChannel189.us@SD]
   Concert Channel (720p)   [ConcertChannel.us@SD]
@@ -1662,7 +1655,7 @@ NO GUIDE (1421)
   Fierro a Fondo TV (1080p)   [FierroaFondoTV.us@SD]
   FIFA+ United States (720p)   [FIFAPlus.uk@UnitedStates]
   FilAmTV Network (1080p)   [FilAmTVNetwork.us@HD]
-  Filinfo TV (1080p)   [FilinfoTV.bf@SD]
+  FilmRise Forensic Files (720p) [Geo-blocked]   [FilmRiseForensicFiles.us@SD]
   Finans Turk TV (720p)   [FinansTurkTV.tr@SD]
   FINTECH.TV (1080p)   [FINTECHTV.us@HD]
   First Channel News (1080p)   [FirstChannelNews.am@SD]
@@ -1738,7 +1731,6 @@ NO GUIDE (1421)
   Harvest USA (576p)   [HarvestUSA.in@SD]
   HBTV (720p)   [HBTV.us@SD]
   HC2 TV   [HC2TV.bj@SD]
-  HCH (720p)   [HCH.hn@SD]
   HCTV Educational Access Channel   [HCTVEducationalAccessChannel.us@SD]
   HCTV Government Channel   [HCTVGovernmentChannel.us@SD]
   HCTV Public Access Channel   [HCTVPublicAccessChannel.us@SD]
@@ -1776,7 +1768,7 @@ NO GUIDE (1421)
   i24NEWS French (1080p)   [i24NEWSFrench.il@SD]
   i24NEWS Hebrew (1080p)   [i24NEWSHebrew.il@SD]
   ICN Digital   [ICNDigital.hn@SD]
-  ICONE TV   [ICONETV.bj@SD]
+  ICONE TV (1080p)   [ICONETV.bj@SD]
   Iman TV (480p)   [ImanTV.us@SD]
   IN 24 News (1080p)   [IN24News.in@SD]
   In the Kitchen (720p)   [IntheKitchen.us@SD]
@@ -1820,7 +1812,7 @@ NO GUIDE (1421)
   KCAT (1080p)   [KCAT.us@SD]
   Kern County TV (720p)   [KernCountyTV.us@SD]
   Ketchup TV (720p)   [KetchupTV.us@SD]
-  Kevin Hart's LOL! Network (720p)   [KevinHartsLOLNetwork.us@SD]
+  Kevin Hart's LOL! Network (1080p) [Geo-blocked]   [KevinHartsLOLNetwork.us@SD]
   KFON TV (720p) [Geo-blocked]   [KFONTV.us@SD]
   Khabrain Abhi Tak (576p)   [KhabrainAbhiTak.in@SD]
   KidOO (1080p) [Geo-blocked]   [KidOO.us@SD]
@@ -2201,6 +2193,7 @@ NO GUIDE (1421)
   RadioMensaje TV (720p)   [RadioMensajeTV.us@SD]
   Rai World Premium (1080p)   [RaiWorldPremium.it@SD]
   Rally TV (1080p)   [RallyTV.us@SD]
+  RAV Espanol (720p)   [RAVEspanol.us@SD]
   RCTV (United States) (720p)   [RCTV.us@SD]
   RCTV3 (480p)   [RCTV3.us@SD]
   RCV TV (712p)   [RCVTV.hn@SD]
@@ -2356,7 +2349,6 @@ NO GUIDE (1421)
   Temecula TV (1080p)   [TemeculaTV.us@SD]
   Tempe 11   [Tempe11.us@SD]
   Ternopil 1 (720p)   [Ternopil1.ua@SD]
-  Terra Mater WILD English (1080p)   [TerraMaterWILD.de@English]
   Teve Vida Network (480p) [Not 24/7]   [TeveVidaNetwork.us@SD]
   The Burbank Channel (720p)   [TheBurbankChannel.us@SD]
   The Chat Show Channel (1080p)   [TheChatShowChannel.uk@SD]
@@ -2383,7 +2375,6 @@ NO GUIDE (1421)
   TLN Media Chicago (720p)   [TLNMediaChicago.us@SD]
   TLN Media San Francisco (720p)   [TLNMediaSanFrancisco.us@SD]
   TN (1080p)   [TN.ar@SD]
-  TN23 (720p)   [TN23.gt@SD]
   TNT International SD (480p)   [TNTInternational.ru@SD]
   TOI Global (1080p)   [TOIGlobal.in@SD]
   Tolk (720p)   [Tolk.ru@HD]
