@@ -1,15 +1,15 @@
-COVERAGE: 1067 of 2483 channels have a guide (43%)
+COVERAGE: 1063 of 2479 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     741 / 1474  50%
+  us     740 / 1472  50%
   in     177 / 300   59%
-  fr      23 / 41    56%
+  fr      22 / 40    55%
   pk       1 / 32    3%
   br       3 / 27    11%
   ru       6 / 26    23%
-  uk      14 / 24    58%
   tr      13 / 24    54%
   cn       1 / 24    4%
+  uk      13 / 23    57%
   ua       3 / 23    13%
   es       1 / 22    5%
   it       4 / 19    21%
@@ -28,7 +28,7 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               364 / 1067  34%
+  News               363 / 1066  34%
   General            125 / 290   43%
   Entertainment       80 / 134   60%
   Religious           18 / 132   14%
@@ -36,16 +36,16 @@ BY CATEGORY
   Movies              82 / 118   69%
   Undefined           60 / 114   53%
   Legislative          2 / 93    2%
-  Sports              52 / 77    68%
-  Kids                40 / 68    59%
+  Sports              51 / 76    67%
+  Kids                39 / 66    59%
   Music               24 / 59    41%
   Education           14 / 57    25%
   Documentary         30 / 42    71%
   Comedy              25 / 39    64%
   Culture              9 / 35    26%
   Classic             16 / 35    46%
-  Animation           15 / 28    54%
-  Lifestyle           11 / 26    42%
+  Animation           15 / 27    56%
+  Lifestyle           10 / 26    38%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
   Outdoor              6 / 15    40%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1067)
+WITH GUIDE (1063)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -352,7 +352,6 @@ WITH GUIDE (1067)
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
   Disney Channel (United States) (720p)   [DisneyChannel.us@East]
   Disney Junior (United States) (480p)   [DisneyJunior.us@East]
-  Disney XD (United States) (720p)   [DisneyXD.us@East]
   DNN (576p)   [DNN.in@SD]
   Doctor Who Classic (1080p)   [DoctorWhoClassic.us@US]
   Documentary+ (1080p)   [DocumentaryPlus.us@US]
@@ -445,7 +444,6 @@ WITH GUIDE (1067)
   France 24 (1080p)   [France24.fr@French]
   France 24 Arabic (1080p)   [France24.fr@Arabic]
   France 24 English (1080p)   [France24.fr@English]
-  France 24 English HD (1080p)   [France24.fr@EnglishHD]
   France 24 Spanish (1080p)   [France24.fr@Spanish]
   Franceinfo (720p)   [Franceinfo.fr@SD]
   Free Speech TV (720p)   [FreeSpeechTV.us@SD]
@@ -528,7 +526,6 @@ WITH GUIDE (1067)
   India TV Speed News (1080p)   [IndiaTVSpeedNews.in@HD]
   India Voice (576p)   [IndiaVoice.in@SD]
   INews (720p)   [INews.in@SD]
-  INFAST (1080p)   [INFAST.nl@SD]
   INH 24x7 (576p)   [INH24x7.in@SD]
   Ink Master   [InkMaster.us@SD]
   INSP (720p)   [INSP.us@SD]
@@ -1010,7 +1007,6 @@ WITH GUIDE (1067)
   TNP News (1080p)   [TNPNews.in@SD]
   TNT (United States) (720p) [Geo-blocked]   [TNT.us@East]
   TNT (United States) West (720p) [Geo-blocked]   [TNT.us@West]
-  TNT Sports 4   [TNTSports4.uk@SD]
   TODAY All Day (1080p)   [TODAYAllDay.us@SD]
   ToonGoggles (720p)   [ToonGoggles.us@SD]
   Tosh.0   [Tosh0.us@SD]
@@ -1182,7 +1178,7 @@ NO GUIDE (1416)
   ABC News (India) (1080p)   [ABCNews.in@SD]
   ABC News Live 1 (1080p)   [ABCNewsLive1.us@SD]
   ABC News Live 10 (1080p)   [ABCNewsLive10.us@SD]
-  ABC News Live 2 (720p)   [ABCNewsLive2.us@SD]
+  ABC News Live 2 (1080p)   [ABCNewsLive2.us@SD]
   ABC News Live 3 (1080p)   [ABCNewsLive3.us@SD]
   ABC News Live 4 (1080p)   [ABCNewsLive4.us@SD]
   ABC News Live 5 (1080p)   [ABCNewsLive5.us@SD]
@@ -1385,7 +1381,7 @@ NO GUIDE (1416)
   Bloomberg TV Politics Live Event (720p)   [BloombergTV.us@PoliticsLiveEvent]
   BM&C News (720p)   [BMCNews.br@SD]
   BMC-HD TV (720p)   [BMCHDTV.us@SD]
-  BN Channel (1080p)   [BNChannel.id@SD]
+  BN Channel (720p)   [BNChannel.id@SD]
   bon appetit (1080p)   [bonappetit.us@SD]
   Botflix Radioo (1080p)   [BotflixRadioo.us@HD]
   Botflix TV (1080p)   [BotflixTV.us@HD]
@@ -1590,7 +1586,6 @@ NO GUIDE (1416)
   Donbass Online (1080p) [Not 24/7]   [DonbassOnline.ua@SD]
   Dong Nai TV 1 (1080p)   [DongNaiTV1.vn@SD]
   Dongguan Comprehensive News Channel   [DongguanComprehensiveNewsChannel.cn@SD]
-  Doraemon (720p)   [Doraemon.us@SD]
   Dotto TV (1080p)   [DottoTV.ro@SD]
   Dr. Gene Scott (1080p)   [DrGeneScott.us@SD]
   Dry Bar Comedy+ (720p)   [DryBarComedyPlus.us@SD]
@@ -1778,6 +1773,7 @@ NO GUIDE (1416)
   India News Punjab/Himachal (576p)   [IndiaNewsPunjabHimachal.in@SD]
   India News Uttar Pradesh (576p)   [IndiaNewsUttarPradesh.in@SD]
   Indywood TV (720p)   [IndywoodTV.in@SD]
+  INFAST (1080p)   [INFAST.nl@SD]
   Info TV (1080p)   [InfoTV.lt@SD]
   Informatia TV   [InformatiaTV.ro@SD]
   Informer TV (720p)   [InformerTV.rs@SD]
@@ -2160,7 +2156,7 @@ NO GUIDE (1416)
   Press TV French (1080p)   [PressTVFrench.ir@SD]
   PRO TV Chisinau (576p)   [PROTVChisinau.md@SD]
   Probashi TV News (1080p)   [ProbashiTVNews.ca@SD]
-  PROTV News   [PROTVNews.ro@SD]
+  PROTV News (1080p) [Geo-blocked]   [PROTVNews.ro@SD]
   Prudent Media (1080p)   [PrudentMedia.in@SD]
   PSD TV (720p)   [PSDTV.us@SD]
   PSL TV (360p)   [PSLTV.us@SD]
@@ -2276,7 +2272,7 @@ NO GUIDE (1416)
   Shout! Factory TV (1080p)   [ShoutFactoryTV.us@SD]
   Shuozhou News Comprehensive Channel   [ShuozhouNewsComprehensiveChannel.cn@SD]
   SIC Noticias (1080p) [Geo-blocked]   [SICNoticias.pt@SD]
-  Silverbird News 24 (576p)   [SilverbirdNews24.ng@SD]
+  Silverbird News 24 (1080p)   [SilverbirdNews24.ng@SD]
   Sindh TV News (1080p)   [SindhTVNews.pk@SD]
   SK 1 (720p)   [SK1.ua@SD]
   Skwad Play (1080p)   [SkwadPlay.us@SD]
