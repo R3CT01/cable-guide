@@ -1,4 +1,4 @@
-COVERAGE: 1063 of 2479 channels have a guide (43%)
+COVERAGE: 1063 of 2480 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     740 / 1472  50%
@@ -16,8 +16,8 @@ BY COUNTRY (code: with guide / total)
   do       1 / 18    6%
   ro       9 / 16    56%
   ca       5 / 15    33%
+  gr       5 / 14    36%
   iq       1 / 14    7%
-  gr       5 / 13    38%
   ar       2 / 13    15%
   cl       0 / 13    0%
   pe       2 / 13    15%
@@ -28,7 +28,7 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               363 / 1066  34%
+  News               363 / 1067  34%
   General            125 / 290   43%
   Entertainment       80 / 134   60%
   Religious           18 / 132   14%
@@ -1119,7 +1119,7 @@ WITH GUIDE (1063)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1416)
+NO GUIDE (1417)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -2156,6 +2156,7 @@ NO GUIDE (1416)
   Press TV French (1080p)   [PressTVFrench.ir@SD]
   PRO TV Chisinau (576p)   [PROTVChisinau.md@SD]
   Probashi TV News (1080p)   [ProbashiTVNews.ca@SD]
+  Pronews TV (720p)   [PronewsTV.gr@SD]
   PROTV News (1080p) [Geo-blocked]   [PROTVNews.ro@SD]
   Prudent Media (1080p)   [PrudentMedia.in@SD]
   PSD TV (720p)   [PSDTV.us@SD]
