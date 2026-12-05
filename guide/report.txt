@@ -1,13 +1,13 @@
-COVERAGE: 1063 of 2480 channels have a guide (43%)
+COVERAGE: 1065 of 2485 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     740 / 1472  50%
+  us     741 / 1475  50%
   in     177 / 300   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
   br       3 / 27    11%
   ru       6 / 26    23%
-  tr      13 / 24    54%
+  tr      14 / 25    56%
   cn       1 / 24    4%
   uk      13 / 23    57%
   ua       3 / 23    13%
@@ -17,9 +17,9 @@ BY COUNTRY (code: with guide / total)
   ro       9 / 16    56%
   ca       5 / 15    33%
   gr       5 / 14    36%
+  cl       0 / 14    0%
   iq       1 / 14    7%
   ar       2 / 13    15%
-  cl       0 / 13    0%
   pe       2 / 13    15%
   de       7 / 12    58%
   au       3 / 11    27%
@@ -28,12 +28,12 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               363 / 1067  34%
+  News               364 / 1069  34%
   General            125 / 290   43%
-  Entertainment       80 / 134   60%
-  Religious           18 / 132   14%
+  Entertainment       81 / 135   60%
+  Religious           18 / 133   14%
   Series             109 / 128   85%
-  Movies              82 / 118   69%
+  Movies              81 / 117   69%
   Undefined           60 / 114   53%
   Legislative          2 / 93    2%
   Sports              51 / 76    67%
@@ -41,10 +41,10 @@ BY CATEGORY
   Music               24 / 59    41%
   Education           14 / 57    25%
   Documentary         30 / 42    71%
-  Comedy              25 / 39    64%
+  Comedy              26 / 40    65%
   Culture              9 / 35    26%
   Classic             16 / 35    46%
-  Animation           15 / 27    56%
+  Animation           15 / 28    54%
   Lifestyle           10 / 26    38%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1063)
+WITH GUIDE (1065)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -72,6 +72,7 @@ WITH GUIDE (1063)
   90s Throwback   [90sThrowback.us@SD]
   :24 (1080p)   [24.sk@SD]
   A Haber (1080p)   [AHaber.tr@SD]
+  A Para (1080p)   [APara.tr@SD]
   A&E (1080p)   [AE.us@East]
   Aaj Ki Khabar (1080p)   [AajKiKhabar.in@SD]
   Aaj Tak (720p)   [AajTak.in@SD]
@@ -115,6 +116,7 @@ WITH GUIDE (1063)
   Ace TV (480p)   [AceTV.us@SD]
   Ace TV KCKS-LD (720p)   [AceTV.us@KCKSLD]
   ACL Cornhole TV (1080p)   [ACLCornholeTV.us@SD]
+  Adult Swim (1080p) [Not 24/7;Geo-blocked]   [AdultSwim.us@East]
   Adult Swim West [Not 24/7;Geo-blocked]   [AdultSwim.us@West]
   Africa 24 (1080p)   [Africa24.fr@SD]
   AfroLandTV (1080p)   [AfroLandTV.us@SD]
@@ -127,7 +129,6 @@ WITH GUIDE (1063)
   All Weddings WE tv (1080p)   [AllWeddingsWEtv.us@SD]
   ALLBLK Gems (1080p)   [ALLBLKGems.us@SD]
   Always Funny Videos (720p)   [AlwaysFunnyVideos.us@SD]
-  AMC (United States) (1080p) [Geo-blocked]   [AMC.us@EastHD]
   AMC Thrillers (1080p)   [AMCThrillers.us@SD]
   America TeVe (1080p)   [AmericaTeVe.us@SD]
   America's Next Top Model   [AmericasNextTopModel.us@SD]
@@ -314,6 +315,7 @@ WITH GUIDE (1063)
   CNN News 18 (1080p)   [CNNNews18.in@SD]
   CNN Originals (1080p)   [CNNOriginals.us@SD]
   Cold Case Files (1080p)   [ColdCaseFiles.us@SD]
+  Comedy Central (United States) (1080p)   [ComedyCentral.us@East]
   Comedy Central Pluto TV   [ComedyCentralPlutoTV.us@US]
   Comedy Dynamics (1080p)   [ComedyDynamics.us@SD]
   Comedy.TV (720p)   [ComedyTV.us@SD]
@@ -348,7 +350,7 @@ WITH GUIDE (1063)
   Designated Survivor (1080p) [Geo-blocked]   [DesignatedSurvivor.us@SD]
   Destination America (720p)   [DestinationAmerica.us@SD]
   Digi 24 (720p)   [Digi24.ro@SD]
-  Discovery Channel (United States) (1080p) [Geo-blocked]   [DiscoveryChannel.us@East]
+  Discovery Channel (United States) (1080p)   [DiscoveryChannel.us@East]
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
   Disney Channel (United States) (720p)   [DisneyChannel.us@East]
   Disney Junior (United States) (480p)   [DisneyJunior.us@East]
@@ -1119,11 +1121,12 @@ WITH GUIDE (1063)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1417)
+NO GUIDE (1420)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
-  24 Horas (720p)   [24Horas.es@SD]
+  24 Horas (Chile) (1080p)   [24Horas.cl@SD]
+  24 Horas (Spain) (720p)   [24Horas.es@SD]
   24 Horas Canarias (1080p)   [24HorasCanarias.es@SD]
   24 Horas Catalunya (720p)   [24HorasCatalunya.es@SD]
   24 Kanal (720p)   [24Kanal.ua@SD]
@@ -1214,6 +1217,7 @@ NO GUIDE (1417)
   ADN TV (720p)   [ADNTV.cl@SD]
   Adnkronos (720p)   [Adnkronos.it@SD]
   Adrenalina Pura TV (720p)   [AdrenalinaPuraTV.us@SD]
+  Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]   [AdultSwimAquaTeenHungerForce.us@SD]
   Advocate Broadcasting Network   [AdvocateBroadcastingNetwork.ng@SD]
   Afghanistan International (720p)   [AfghanistanInternational.uk@SD]
   Africa 24 English (1080p)   [Africa24English.fr@SD]
@@ -2188,6 +2192,7 @@ NO GUIDE (1417)
   Radio Uno Tacna (720p)   [RadioUnoTacna.pe@SD]
   Radio y Television Marti (720p)   [RadioyTelevisionMarti.us@SD]
   RadioMensaje TV (720p)   [RadioMensajeTV.us@SD]
+  Rahe Nejat TV (720p)   [RaheNejatTV.us@SD]
   Rai World Premium (1080p)   [RaiWorldPremium.it@SD]
   Rally TV (1080p)   [RallyTV.us@SD]
   RAV Espanol (720p)   [RAVEspanol.us@SD]
