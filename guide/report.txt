@@ -1,4 +1,4 @@
-COVERAGE: 1066 of 2505 channels have a guide (43%)
+COVERAGE: 1067 of 2506 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     742 / 1491  50%
@@ -7,14 +7,14 @@ BY COUNTRY (code: with guide / total)
   pk       1 / 32    3%
   br       3 / 27    11%
   ru       6 / 26    23%
-  tr      14 / 25    56%
+  tr      15 / 26    58%
   cn       1 / 24    4%
   uk      13 / 23    57%
   es       1 / 23    4%
   ua       3 / 23    13%
   it       4 / 19    21%
   do       1 / 18    6%
-  ro       8 / 17    47%
+  ro       9 / 17    53%
   ca       5 / 15    33%
   gr       5 / 14    36%
   cl       0 / 14    0%
@@ -28,13 +28,13 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               364 / 1073  34%
+  News               366 / 1075  34%
   General            125 / 290   43%
   Entertainment       81 / 139   58%
   Religious           18 / 133   14%
   Series             109 / 131   83%
   Movies              81 / 117   69%
-  Undefined           60 / 114   53%
+  Undefined           59 / 113   52%
   Legislative          2 / 93    2%
   Sports              51 / 76    67%
   Kids                40 / 67    60%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1066)
+WITH GUIDE (1067)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -72,6 +72,7 @@ WITH GUIDE (1066)
   90s Throwback   [90sThrowback.us@SD]
   :24 (1080p)   [24.sk@SD]
   A Haber (1080p)   [AHaber.tr@SD]
+  A News (1080p)   [ANews.tr@SD]
   A Para (1080p)   [APara.tr@SD]
   A&E (1080p)   [AE.us@East]
   Aaj Ki Khabar (1080p)   [AajKiKhabar.in@SD]
@@ -230,7 +231,7 @@ WITH GUIDE (1066)
   BYU TV (1080p)   [BYUTV.us@SD]
   Cablenoticias (1080p)   [Cablenoticias.co@SD]
   Camp Spoopy (576p)   [CampSpoopy.us@SD]
-  Canal N (576p)   [CanalN.pe@SD]
+  Canal N (1080p)   [CanalN.pe@SD]
   Canela TV (1080p)   [CanelaTV.us@SD]
   Capital TV   [CapitalTV.pk@SD]
   Car Chase (720p)   [CarChase.us@SD]
@@ -350,6 +351,7 @@ WITH GUIDE (1066)
   Degrassi   [Degrassi.us@US]
   Designated Survivor (1080p) [Geo-blocked]   [DesignatedSurvivor.us@SD]
   Destination America (720p)   [DestinationAmerica.us@SD]
+  Digi 24 (720p)   [Digi24.ro@SD]
   Discovery Channel (United States) (1080p)   [DiscoveryChannel.us@East]
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
   Disney Channel (United States) (720p)   [DisneyChannel.us@East]
@@ -943,7 +945,6 @@ WITH GUIDE (1066)
   SYFY (720p)   [SYFY.us@East]
   Syria TV (1080p)   [SyriaTV.sy@SD]
   T News (720p)   [TNews.in@SD]
-  Taiwan Plus TV (1080p)   [TaiwanPlusTV.tw@SD]
   Tamil Janam (576p)   [TamilJanam.in@SD]
   Tastemade (1080p)   [Tastemade.us@US]
   Tastemade Travel (1080p)   [TastemadeTravel.us@SD]
@@ -1597,7 +1598,6 @@ NO GUIDE (1439)
   DHA (720p) [Not 24/7]   [DHA.tr@SD]
   Di TV (1080p)   [DiTV.se@SD]
   Didgah TV (576p)   [DidgahTV.us@SD]
-  Digi 24 (720p)   [Digi24.ro@SD]
   Dijlah TV (1080p)   [DijlahTV.iq@SD]
   District of Columbia Network (1080p)   [DistrictofColumbiaNetwork.us@SD]
   Diya TV (1080p)   [DiyaTV.us@SD]
@@ -2419,6 +2419,7 @@ NO GUIDE (1439)
   Turismo HD (720p) [Not 24/7]   [TurismoHD.do@HD]
   Turno (720p)   [Turno.cl@SD]
   TUTV (1080p)   [TUTV.us@SD]
+  TV 2 News   [TV2News.dk@SD]
   TV A Folha (720p)   [TVAFolha.br@SD]
   TV Arta (720p)   [TVArta.xk@SD]
   TV Brusque (720p)   [TVBrusque.br@SD]
