@@ -1,7 +1,7 @@
-COVERAGE: 1067 of 2506 channels have a guide (43%)
+COVERAGE: 1066 of 2507 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     742 / 1491  50%
+  us     742 / 1494  50%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -11,7 +11,7 @@ BY COUNTRY (code: with guide / total)
   cn       1 / 24    4%
   uk      13 / 23    57%
   es       1 / 23    4%
-  ua       3 / 23    13%
+  ua       3 / 22    14%
   it       4 / 19    21%
   do       1 / 18    6%
   ro       9 / 17    53%
@@ -21,14 +21,14 @@ BY COUNTRY (code: with guide / total)
   iq       1 / 14    7%
   ar       2 / 13    15%
   pe       2 / 13    15%
-  de       7 / 12    58%
+  de       7 / 11    64%
   au       3 / 11    27%
-  qa       4 / 11    36%
+  qa       3 / 10    30%
   id       3 / 10    30%
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               366 / 1075  34%
+  News               365 / 1074  34%
   General            125 / 290   43%
   Entertainment       81 / 139   58%
   Religious           18 / 133   14%
@@ -37,14 +37,14 @@ BY CATEGORY
   Undefined           59 / 113   52%
   Legislative          2 / 93    2%
   Sports              51 / 76    67%
-  Kids                40 / 67    60%
-  Music               24 / 59    41%
+  Kids                40 / 68    59%
+  Music               24 / 61    39%
   Education           14 / 57    25%
   Documentary         30 / 42    71%
-  Comedy              26 / 41    63%
-  Animation           16 / 35    46%
-  Culture              9 / 35    26%
+  Comedy              26 / 40    65%
+  Animation           16 / 36    44%
   Classic             16 / 35    46%
+  Culture              9 / 34    26%
   Lifestyle           10 / 26    38%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1067)
+WITH GUIDE (1066)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -124,7 +124,6 @@ WITH GUIDE (1067)
   Al Araby TV 2 (1080p)   [AlArabyTV2.qa@SD]
   Al Jazeera (1080p)   [AlJazeera.qa@Arabic]
   Al Jazeera English (1080p)   [AlJazeera.qa@English]
-  Al Jazeera English HD (576p)   [AlJazeera.qa@EnglishHD]
   Alarabiya (1080p)   [Alarabiya.ae@SD]
   Aleph News (720p)   [AlephNews.ro@SD]
   All Weddings WE tv (1080p)   [AllWeddingsWEtv.us@SD]
@@ -1123,7 +1122,7 @@ WITH GUIDE (1067)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1439)
+NO GUIDE (1441)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1404,6 +1403,8 @@ NO GUIDE (1439)
   BMC-HD TV (720p)   [BMCHDTV.us@SD]
   BN Channel (720p)   [BNChannel.id@SD]
   bon appetit (1080p)   [bonappetit.us@SD]
+  Botflix Kids (1080p)   [BotflixKids.us@HD]
+  Botflix News Network (1080p)   [BotflixNewsNetwork.us@HD]
   Botflix Radioo (1080p)   [BotflixRadioo.us@HD]
   Botflix TV (1080p)   [BotflixTV.us@HD]
   BPTV (360p)   [BPTV.us@SD]
@@ -1471,7 +1472,7 @@ NO GUIDE (1439)
   CGTV (720p)   [CGTV.us@SD]
   Channel 10 (United States) (720p)   [Channel10.us@SD]
   Channel 18 GAC (480p)   [Channel18GAC.us@SD]
-  Channel 24 (Ukraine) (1080p)   [Channel24.ua@SD]
+  Channel 24 (1080p)   [Channel24.ua@SD]
   Channel 9 (Israel) (1080p)   [Channel9.il@SD]
   Channel One (United States)   [ChannelOne.us@SD]
   Channel8 (720p)   [Channel8.iq@SD]
@@ -1671,6 +1672,7 @@ NO GUIDE (1439)
   Fierro a Fondo TV (1080p)   [FierroaFondoTV.us@SD]
   FIFA+ United States (720p)   [FIFAPlus.uk@UnitedStates]
   FilAmTV Network (1080p)   [FilAmTVNetwork.us@HD]
+  Filinfo TV (720p)   [FilinfoTV.bf@SD]
   FilmRise Forensic Files (720p) [Geo-blocked]   [FilmRiseForensicFiles.us@SD]
   Finans Turk TV (720p)   [FinansTurkTV.tr@SD]
   FINTECH.TV (1080p)   [FINTECHTV.us@HD]
@@ -1693,7 +1695,6 @@ NO GUIDE (1439)
   FTV Taiwan (720p) [Not 24/7]   [FTVTaiwan.tw@SD]
   FuegoTV (1080p)   [FuegoTV.pe@SD]
   G10TV (1080p)   [G10TV.us@SD]
-  Gagsnetwork (576p)   [Gagsnetwork.us@SD]
   Galavision East HD (1080p) [Geo-blocked]   [Galavision.us@EastHD]
   Galavision West (720p)   [Galavision.us@West]
   Galavision West HD (1080p) [Geo-blocked]   [Galavision.us@WestHD]
@@ -1993,7 +1994,6 @@ NO GUIDE (1439)
   MTV Uutiset (720p)   [MTVUutiset.fi@SD]
   Multivision Federal   [MultivisionFederal.ar@SD]
   Muslim Network TV   [MuslimNetworkTV.us@SD]
-  My-Ukraina TV (1080p)   [MyUkrainaTV.ua@SD]
   MyDestination.TV (720p)   [MyDestinationTV.us@SD]
   Nabaa TV (720p) [Not 24/7]   [NabaaTV.lb@SD]
   Nablus TV (720p) [Not 24/7]   [NablusTV.ps@SD]
@@ -2112,7 +2112,6 @@ NO GUIDE (1439)
   Oplot TV SD (1080p) [Geo-blocked]   [OplotTV.ru@SD]
   Ora News (720p)   [OraNews.al@SD]
   Orange Government Access TV (720p)   [OrangeGovernmentAccessTV.us@SD]
-  Ost West 24 (1080p)   [OstWest24.de@SD]
   Outdoor America (1080p)   [OutdoorAmerica.us@SD]
   Overcomers TV (720p)   [OvercomersTV.us@SD]
   OWN (720p)   [OWN.us@East]
@@ -2152,6 +2151,7 @@ NO GUIDE (1439)
   PHXTV (720p)   [PHXTV.us@SD]
   Pingxiang TV News Channel (576p) [Not 24/7]   [PingxiangTVNewsChannel.cn@SD]
   Placid (1080p) [Not 24/7]   [Placid.us@EastHD]
+  Pleasant Programming (1080p)   [PleasantProgramming.us@HD]
   Plena TV (720p)   [PlenaTV.br@SD]
   Plus TV (Panama) (720p) [Not 24/7]   [PlusTV.pa@SD]
   Pluto TV Cine Comedia (United States)   [PlutoTVCineComedia.us@US]
@@ -2510,6 +2510,7 @@ NO GUIDE (1439)
   Vergina TV (1080p)   [VerginaTV.gr@SD]
   Vesti FM (720p)   [VestiFM.ru@HD]
   Vevo Retro Rock (1080p)   [VevoRetroRock.us@SD]
+  VH010 (1080p)   [VH010.us@HD]
   Vida Mejor TV (480p)   [VidaMejorTV.us@SD]
   Video Mix TV (1080p)   [VideoMixTV.us@SD]
   Vinh Long TV 1 (720p)   [VinhLongTV1.vn@SD]
