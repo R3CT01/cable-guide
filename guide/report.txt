@@ -1,7 +1,7 @@
-COVERAGE: 1066 of 2507 channels have a guide (43%)
+COVERAGE: 1066 of 2508 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     742 / 1494  50%
+  us     742 / 1495  50%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -31,7 +31,7 @@ BY CATEGORY
   News               365 / 1074  34%
   General            125 / 290   43%
   Entertainment       81 / 139   58%
-  Religious           18 / 133   14%
+  Religious           18 / 134   13%
   Series             109 / 131   83%
   Movies              81 / 117   69%
   Undefined           59 / 113   52%
@@ -1122,7 +1122,7 @@ WITH GUIDE (1066)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1441)
+NO GUIDE (1442)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1920,6 +1920,7 @@ NO GUIDE (1441)
   Ma'an TV (720p)   [MaanTV.ps@SD]
   Maawj TV (1080p)   [MaawjTV.af@SD]
   Mad Dog and Merrill (540p) [Not 24/7]   [MadDogandMerrill.us@SD]
+  MaEzer Semay TV (1080p)   [MaEzerSemayTV.us@SD]
   Magnificent Movies Network   [MagnificentMoviesNetwork.us@SD]
   Majestad TV (480p) [Not 24/7]   [MajestadTV.us@SD]
   Makan 33 (1080p)   [Makan33.il@SD]
