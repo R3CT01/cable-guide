@@ -1,7 +1,7 @@
-COVERAGE: 1066 of 2508 channels have a guide (43%)
+COVERAGE: 1064 of 2503 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     742 / 1495  50%
+  us     740 / 1493  50%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -10,7 +10,7 @@ BY COUNTRY (code: with guide / total)
   tr      15 / 26    58%
   cn       1 / 24    4%
   uk      13 / 23    57%
-  es       1 / 23    4%
+  es       1 / 22    5%
   ua       3 / 22    14%
   it       4 / 19    21%
   do       1 / 18    6%
@@ -28,9 +28,9 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               365 / 1074  34%
-  General            125 / 290   43%
-  Entertainment       81 / 139   58%
+  News               365 / 1071  34%
+  General            124 / 289   43%
+  Entertainment       80 / 138   58%
   Religious           18 / 134   13%
   Series             109 / 131   83%
   Movies              81 / 117   69%
@@ -38,7 +38,7 @@ BY CATEGORY
   Legislative          2 / 93    2%
   Sports              51 / 76    67%
   Kids                40 / 68    59%
-  Music               24 / 61    39%
+  Music               24 / 60    40%
   Education           14 / 57    25%
   Documentary         30 / 42    71%
   Comedy              26 / 40    65%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1066)
+WITH GUIDE (1064)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -74,7 +74,6 @@ WITH GUIDE (1066)
   A Haber (1080p)   [AHaber.tr@SD]
   A News (1080p)   [ANews.tr@SD]
   A Para (1080p)   [APara.tr@SD]
-  A&E (1080p)   [AE.us@East]
   Aaj Ki Khabar (1080p)   [AajKiKhabar.in@SD]
   Aaj Tak (720p)   [AajTak.in@SD]
   Aaj Tak HD (1080p)   [AajTak.in@HD]
@@ -391,7 +390,7 @@ WITH GUIDE (1066)
   Euronews Greek (720p)   [EuronewsGreek.fr@SD]
   Euronews Italian (720p)   [EuronewsItalian.fr@SD]
   Euronews Romania (576p)   [EuronewsRomania.ro@SD]
-  Euronews Russian (1080p)   [EuronewsRussian.fr@SD]
+  Euronews Russian (720p)   [EuronewsRussian.fr@SD]
   Europe 1 TV (1080p)   [Europe1TV.fr@HD]
   EWTN (United States) (720p) [Geo-blocked]   [EWTN.us@English]
   EWTN (United States) Spanish (720p) [Geo-blocked]   [EWTN.us@Spanish]
@@ -979,7 +978,6 @@ WITH GUIDE (1066)
   The Carol Burnett Show (1080p)   [TheCarolBurnettShow.us@SD]
   The Challenge   [TheChallenge.us@SD]
   The Conners   [TheConners.us@SD]
-  The CW KWCH-DT (1080p) [Geo-blocked]   [TheCW.us@KWCHDT]
   The CW WWBT (1080p) [Geo-blocked]   [TheCW.us@WWBT]
   The Design Network (1080p)   [TheDesignNetwork.us@SD]
   The Doctors (720p) [Geo-blocked]   [TheDoctors.us@HD]
@@ -1122,7 +1120,7 @@ WITH GUIDE (1066)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1442)
+NO GUIDE (1439)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -2088,7 +2086,6 @@ NO GUIDE (1442)
   NW Info (576p)   [NWInfo.tg@SD]
   NW Info 2 (576p)   [NWInfo2.tg@SD]
   NYXT (1080p)   [NYXT.us@SD]
-  O'zbekiston 24 (1080p)   [Ozbekiston24.uz@SD]
   Obozrevatel TV   [ObozrevatelTV.ua@SD]
   Observator News (360p)   [ObservatorNews.ro@SD]
   Obshchestvennoe Nezavisimoe Televidenie (576p)   [ObshchestvennoeNezavisimoeTelevidenie.ua@SD]
@@ -2101,7 +2098,6 @@ NO GUIDE (1442)
   Oman TV Mubashir (1080p)   [OmanTVMubashir.om@SD]
   Omid e Iran TV   [OmideIranTV.us@SD]
   ON News HD (576p)   [ONNewsHD.pk@SD]
-  Onda 15 TV (224p)   [Onda15TV.es@SD]
   Onda Valencia TV (720p)   [OndaValenciaTV.es@SD]
   Onkar News (1080p)   [OnkarNews.in@SD]
   Online TV Nusantara (720p) [Not 24/7]   [OnlineTVNusantara.id@SD]
@@ -2498,7 +2494,6 @@ NO GUIDE (1442)
   Univision West (1080p) [Geo-blocked]   [Univision.us@West]
   UNU TV (1080p)   [UNUTV.md@SD]
   UP NOW (720p)   [UPNOW.in@SD]
-  UzReport TV (1080p)   [UzReportTV.uz@SD]
   Vallenato Internacional (720p) [Not 24/7]   [VallenatoInternacional.us@SD]
   Vande Bharat News (1080p)   [VandeBharatNews.in@SD]
   VBC News (1080p)   [VBCNews.in@SD]
