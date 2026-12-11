@@ -1,7 +1,7 @@
-COVERAGE: 1064 of 2503 channels have a guide (43%)
+COVERAGE: 1067 of 2514 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     740 / 1493  50%
+  us     741 / 1499  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -10,7 +10,7 @@ BY COUNTRY (code: with guide / total)
   tr      15 / 26    58%
   cn       1 / 24    4%
   uk      13 / 23    57%
-  es       1 / 22    5%
+  es       1 / 23    4%
   ua       3 / 22    14%
   it       4 / 19    21%
   do       1 / 18    6%
@@ -28,24 +28,24 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               365 / 1071  34%
-  General            124 / 289   43%
-  Entertainment       80 / 138   58%
+  News               367 / 1076  34%
+  General            124 / 291   43%
+  Entertainment       81 / 139   58%
   Religious           18 / 134   13%
   Series             109 / 131   83%
-  Movies              81 / 117   69%
+  Movies              81 / 119   68%
   Undefined           59 / 113   52%
   Legislative          2 / 93    2%
-  Sports              51 / 76    67%
-  Kids                40 / 68    59%
+  Sports              50 / 75    67%
+  Kids                41 / 69    59%
   Music               24 / 60    40%
   Education           14 / 57    25%
-  Documentary         30 / 42    71%
+  Documentary         30 / 43    70%
   Comedy              26 / 40    65%
   Animation           16 / 36    44%
   Classic             16 / 35    46%
   Culture              9 / 34    26%
-  Lifestyle           10 / 26    38%
+  Lifestyle           10 / 27    37%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
   Outdoor              6 / 15    40%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1064)
+WITH GUIDE (1067)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -354,6 +354,7 @@ WITH GUIDE (1064)
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
   Disney Channel (United States) (720p)   [DisneyChannel.us@East]
   Disney Junior (United States) (480p)   [DisneyJunior.us@East]
+  Disney XD (United States) (1080p)   [DisneyXD.us@East]
   DNN (576p)   [DNN.in@SD]
   Doctor Who Classic (1080p)   [DoctorWhoClassic.us@US]
   Documentary+ (1080p)   [DocumentaryPlus.us@US]
@@ -370,6 +371,7 @@ WITH GUIDE (1064)
   E! East (1080p)   [E.us@East]
   E! Keeping Up (1080p)   [EKeepingUp.us@SD]
   Ebony TV by Lionsgate (1080p)   [EbonyTVbyLionsgate.us@SD]
+  Echorouk News (1080p)   [EchoroukNews.dz@SD]
   Electric Now (720p)   [ElectricNow.us@SD]
   Ennahar TV (1080p)   [EnnaharTV.dz@SD]
   ESPN (United States) (432p)   [ESPN.us@SD]
@@ -460,6 +462,8 @@ WITH GUIDE (1064)
   Funny AF   [FunnyAF.us@SD]
   Fuse (1080p)   [Fuse.us@East]
   FX (United States) (720p)   [FX.us@East]
+  FXX (1080p)   [FXX.us@East]
+  Galaxy TV (Nigeria) (1080p)   [GalaxyTV.ng@SD]
   Game Show Central (1080p)   [GameShowCentral.us@SD]
   Game Show Network (720p) [Not 24/7]   [GameShowNetwork.us@East]
   Garfield and Friends   [GarfieldandFriends.us@US]
@@ -733,7 +737,6 @@ WITH GUIDE (1064)
   NewsX World (576p)   [NewsXWorld.in@HD]
   Newsy (1080p)   [Newsy.us@SD]
   NFL Channel (720p)   [NFLChannel.us@SD]
-  NFL Network (576p)   [NFLNetwork.us@SD]
   NH (1080p)   [NH.nl@SD]
   NHK World-Japan (1080p)   [NHKWorldJapan.jp@SD]
   NHK World-Japan HD (1080p)   [NHKWorldJapan.jp@HD]
@@ -1120,7 +1123,7 @@ WITH GUIDE (1064)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1439)
+NO GUIDE (1447)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1301,6 +1304,7 @@ NO GUIDE (1439)
   Almeria 24h TV (1080p)   [Almeria24hTV.es@SD]
   Altaghier TV (1080p)   [AltaghierTV.jo@SD]
   ALWifak News TV (720p)   [ALWifakNewsTV.lb@SD]
+  Alzarga TV (1080p)   [AlzargaTV.sd@SD]
   Amazing Facts TV (1080p)   [AmazingFactsTV.us@SD]
   AMC en Espanol (1080p)   [AMCenEspanol.us@SD]
   American Horrors (480p)   [AmericanHorrors.us@SD]
@@ -1346,6 +1350,7 @@ NO GUIDE (1439)
   Autentic History (1080p)   [AutenticHistory.de@SD]
   Autentic Travel (1080p)   [AutenticTravel.de@SD]
   Avang TV (1080p)   [AvangTV.us@SD]
+  AVI (1080p)   [AVI.us@SD]
   AVI Rewind (1080p)   [AVIRewind.us@SD]
   Awaaz India TV (720p) [Not 24/7]   [AwaazIndiaTV.in@SD]
   AWE (720p)   [AWE.us@SD]
@@ -1414,7 +1419,7 @@ NO GUIDE (1439)
   BT TV (720p)   [BTTV.in@SD]
   BTB Info (1080p)   [BTBInfo.pl@SD]
   BTL TV (Netherlands) (1080p)   [BTLTV.nl@SD]
-  BTV News (720p)   [BTVNews.kh@SD]
+  BTV News (1080p)   [BTVNews.kh@SD]
   Buendia TV (1080p)   [BuendiaTV.hn@SD]
   Bulgaria On Air   [BulgariaOnAir.bg@SD]
   Business Rockstars (720p)   [BusinessRockstars.us@SD]
@@ -1692,6 +1697,8 @@ NO GUIDE (1439)
   Fresh News (720p)   [FreshNews.kh@SD]
   FTV Taiwan (720p) [Not 24/7]   [FTVTaiwan.tw@SD]
   FuegoTV (1080p)   [FuegoTV.pe@SD]
+  FXM (1080p)   [FXM.us@East]
+  FYI (1080p)   [FYI.us@East]
   G10TV (1080p)   [G10TV.us@SD]
   Galavision East HD (1080p) [Geo-blocked]   [Galavision.us@EastHD]
   Galavision West (720p)   [Galavision.us@West]
@@ -1770,6 +1777,7 @@ NO GUIDE (1439)
   Hope Channel International (1080p)   [HopeChannelInternational.us@SD]
   Hope Channel North America (1080p)   [HopeChannelNorthAmerica.us@SD]
   Hope4Life TV (720p)   [Hope4LifeTV.us@SD]
+  Horizons Wild (1080p)   [HorizonsWild.us@SD]
   HRT 4 HD (720p) [Geo-blocked]   [HRT4.hr@HD]
   HTV 1 Houston Television (720p)   [HTV1HoustonTelevision.us@SD]
   HTV 2 Houston Television (720p)   [HTV2HoustonTelevision.us@SD]
@@ -1881,6 +1889,7 @@ NO GUIDE (1439)
   LGTV (1080p)   [LGTV.us@SD]
   Libya Al Ahrar TV (1080p)   [LibyaAlAhrarTV.qa@SD]
   Life TV (Turkiye) (720p) [Not 24/7]   [LifeTV.tr@SD]
+  Lifetime Movies (1080p)   [LifetimeMovies.us@East]
   LifevisionTV (406p) [Not 24/7]   [LifevisionTV.us@SD]
   Lindell TV (720p)   [LindellTV.us@SD]
   Lingkar TV   [LingkarTV.id@SD]
@@ -2089,6 +2098,7 @@ NO GUIDE (1439)
   Obozrevatel TV   [ObozrevatelTV.ua@SD]
   Observator News (360p)   [ObservatorNews.ro@SD]
   Obshchestvennoe Nezavisimoe Televidenie (576p)   [ObshchestvennoeNezavisimoeTelevidenie.ua@SD]
+  OcioNews TV (1080p)   [OcioNewsTV.es@HD]
   OCN TV   [OCNTV.us@SD]
   OlayTurk TV (720p) [Geo-blocked]   [OlayTurkTV.tr@SD]
   Olelo 49 (720p)   [Olelo49.us@SD]
@@ -2385,6 +2395,7 @@ NO GUIDE (1439)
   The Young Turks (720p)   [TheYoungTurks.us@SD]
   theDove TV (720p)   [theDoveTV.us@SD]
   TheGrio TV FAST (1080p)   [TheGrioTV.us@FAST]
+  ThePOINT (1080p)   [ThePOINT.gu@SD]
   Thornton 8 (1080p)   [Thornton8.us@SD]
   ticker News (1080p)   [tickerNews.au@SD]
   Timeless TV   [TimelessTV.us@SD]
