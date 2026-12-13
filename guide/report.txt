@@ -1,25 +1,25 @@
-COVERAGE: 1068 of 2515 channels have a guide (42%)
+COVERAGE: 1069 of 2520 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     741 / 1498  49%
+  us     742 / 1501  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
   br       3 / 27    11%
   ru       6 / 26    23%
   tr      15 / 26    58%
+  es       1 / 24    4%
   cn       1 / 24    4%
   uk      13 / 23    57%
-  es       1 / 23    4%
   ua       3 / 22    14%
   it       4 / 19    21%
   do       1 / 18    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
   gr       5 / 14    36%
+  ar       2 / 14    14%
   cl       0 / 14    0%
   iq       1 / 14    7%
-  ar       2 / 13    15%
   pe       2 / 13    15%
   de       7 / 11    64%
   au       3 / 11    27%
@@ -28,10 +28,10 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               367 / 1076  34%
+  News               367 / 1078  34%
   General            124 / 293   42%
-  Entertainment       81 / 139   58%
-  Religious           18 / 134   13%
+  Entertainment       82 / 140   59%
+  Religious           18 / 136   13%
   Series             109 / 131   83%
   Movies              81 / 119   68%
   Undefined           59 / 111   53%
@@ -48,23 +48,24 @@ BY CATEGORY
   Lifestyle           10 / 27    37%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
-  Outdoor              6 / 15    40%
+  Outdoor              6 / 16    38%
   Cooking              9 / 15    60%
   Travel               5 / 13    38%
+  Weather              8 / 11    73%
   Auto                 6 / 10    60%
-  Weather              8 / 10    80%
 
-WITH GUIDE (1068)
+WITH GUIDE (1069)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
-  24 TV (720p)   [24TV.tr@SD]
-  360 (720p) [Not 24/7]   [360.tr@SD]
+  24 TV (1080p)   [24TV.tr@SD]
+  360 (1080p)   [360.tr@SD]
   3ABN Proclaim! Network (720p)   [3ABNProclaimNetwork.us@SD]
   3CatInfo (1080p)   [3CatInfo.es@SD]
   3TV (1080p) [Geo-blocked]   [3TV.us@KTVK]
   48 Hours (1080p)   [48Hours.us@US]
   50 Cent Action (720p)   [50CentAction.us@SD]
+  60 Days In by A&E (1080p)   [60DaysInbyAE.us@SD]
   70s Cinema   [70sCinema.us@SD]
   80s Rewind   [80sRewind.us@SD]
   90's Kids   [90sKids.us@SD]
@@ -1124,7 +1125,7 @@ WITH GUIDE (1068)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1447)
+NO GUIDE (1451)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1167,7 +1168,7 @@ NO GUIDE (1447)
   4TV News (576p)   [4TVNews.in@SD]
   6 TV Telugu (576p)   [6TVTelugu.in@SD]
   6PR (1080p)   [6PR.au@SD]
-  7 Info   [7Info.ci@SD]
+  7 Info (1080p)   [7Info.ci@SD]
   7 News (720p)   [7News.pk@SD]
   9 Plus News (1080p)   [9PlusNews.in@SD]
   92 News HD (720p)   [92NewsHD.pk@SD]
@@ -1291,6 +1292,7 @@ NO GUIDE (1447)
   Alhaqeqa Aldawlia (1080p) [Not 24/7]   [AlhaqeqaAldawlia.jo@SD]
   Aliento Vision (720p) [Not 24/7]   [AlientoVision.us@SD]
   Alikhbaria Syria (1080p)   [AlikhbariaSyria.sy@SD]
+  Alkalema TV (1080p)   [AlkalemaTV.us@SD]
   Alkarma TV Australia (1080p)   [AlkarmaTVAustralia.us@SD]
   Alkarma TV Family (1080p) [Not 24/7]   [AlkarmaTVFamily.us@SD]
   Alkarma TV Middle East (1080p) [Not 24/7]   [AlkarmaTVMiddleEast.us@SD]
@@ -1371,6 +1373,7 @@ NO GUIDE (1447)
   BBC Arabic (720p)   [BBCArabic.uk@SD]
   BBC Drama US (1080p)   [BBCDrama.uk@US]
   BBC Persian (1080p)   [BBCPersian.uk@SD]
+  BDN Badalona (1080p)   [BDNBadalona.es@SD]
   Beach TV Florida & Alabama (720p)   [BeachTVFloridaAlabama.us@SD]
   Beach TV Key West & Florida Keys (720p)   [BeachTVKeyWestFloridaKeys.us@SD]
   Beach TV Myrtle Beach & The Grand Strand (720p)   [BeachTVMyrtleBeachTheGrandStrand.us@SD]
@@ -1475,7 +1478,7 @@ NO GUIDE (1447)
   CGTV (720p)   [CGTV.us@SD]
   Channel 10 (United States) (720p)   [Channel10.us@SD]
   Channel 18 GAC (480p)   [Channel18GAC.us@SD]
-  Channel 24 (1080p)   [Channel24.ua@SD]
+  Channel 24 (Ukraine) (1080p)   [Channel24.ua@SD]
   Channel 9 (Israel) (1080p)   [Channel9.il@SD]
   Channel One (United States)   [ChannelOne.us@SD]
   Channel8 (720p)   [Channel8.iq@SD]
@@ -1531,6 +1534,7 @@ NO GUIDE (1447)
   CNBC UK (1080p)   [CNBCUK.uk@SD]
   Cnews Bharat (720p)   [CnewsBharat.in@SD]
   CNEWS PRIME (1080p)   [CNEWSPRIME.fr@HD]
+  CNM Noticias (720p)   [CNMNoticias.ar@HD]
   CNN Brasil (1080p)   [CNNBrasil.br@SD]
   CNN en Espanol (1080p)   [CNNenEspanol.us@SD]
   CNN Indonesia   [CNNIndonesia.id@SD]
@@ -2496,6 +2500,7 @@ NO GUIDE (1447)
   UCTV (720p) [Not 24/7]   [UCTV.us@SD]
   UMSA TVU LP (720p)   [UMSATVULP.bo@SD]
   UN Web TV (540p)   [UNWebTV.us@SD]
+  Uncion TV (United States) (1080p)   [UncionTV.us@SD]
   UNE TV (1080p)   [UNETV.hn@SD]
   UNews (1080p)   [UNews.lb@SD]
   Unicanal   [Unicanal.py@SD]
