@@ -1,7 +1,7 @@
-COVERAGE: 1069 of 2520 channels have a guide (42%)
+COVERAGE: 1064 of 2520 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     742 / 1501  49%
+  us     737 / 1501  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -28,16 +28,16 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               367 / 1078  34%
+  News               366 / 1078  34%
   General            124 / 293   42%
   Entertainment       82 / 140   59%
-  Religious           18 / 136   13%
-  Series             109 / 131   83%
-  Movies              81 / 119   68%
-  Undefined           59 / 111   53%
+  Religious           17 / 136   12%
+  Series             108 / 131   82%
+  Movies              80 / 119   67%
+  Undefined           58 / 111   52%
   Legislative          2 / 93    2%
   Sports              51 / 76    67%
-  Kids                41 / 69    59%
+  Kids                40 / 69    58%
   Music               24 / 60    40%
   Education           14 / 57    25%
   Documentary         30 / 43    70%
@@ -54,7 +54,7 @@ BY CATEGORY
   Weather              8 / 11    73%
   Auto                 6 / 10    60%
 
-WITH GUIDE (1069)
+WITH GUIDE (1064)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -130,10 +130,8 @@ WITH GUIDE (1069)
   ALLBLK Gems (1080p)   [ALLBLKGems.us@SD]
   Always Funny Videos (720p)   [AlwaysFunnyVideos.us@SD]
   AMC Thrillers (1080p)   [AMCThrillers.us@SD]
-  America TeVe (1080p)   [AmericaTeVe.us@SD]
   America's Next Top Model   [AmericasNextTopModel.us@SD]
   America's Test Kitchen (720p)   [AmericasTestKitchen.us@SD]
-  America's Voice (720p)   [AmericasVoice.us@SD]
   America's Voice News (720p)   [AmericasVoiceNews.us@SD]
   American Heroes Channel (720p)   [AmericanHeroesChannel.us@SD]
   American Ninja Warrior (1080p)   [AmericanNinjaWarrior.us@SD]
@@ -498,7 +496,6 @@ WITH GUIDE (1069)
   HBO Hits (720p)   [HBOHits.us@East]
   Heartland (720p)   [Heartland.us@Eastern]
   Heartland Web   [Heartland.us@Web]
-  HerSphere (1080p) [Geo-blocked]   [HerSphere.us@SD]
   HGTV (United States) (720p)   [HGTV.us@East]
   Hi-YAH! (1080p)   [HiYAH.us@SD]
   Hindi Khabar (1080p)   [HindiKhabar.in@SD]
@@ -551,7 +548,6 @@ WITH GUIDE (1069)
   JBS (720p)   [JBS.us@SD]
   Jersey Shore   [JerseyShore.us@SD]
   JK 24x7 News (576p)   [JK24x7News.in@SD]
-  Joel Osteen Network (1080p)   [JoelOsteenNetwork.us@HD]
   Johnny Carson TV (720p)   [JohnnyCarsonTV.us@SD]
   Journy (720p)   [Journy.us@SD]
   Jovem Pan News (720p)   [JovemPanNews.br@SD]
@@ -938,7 +934,6 @@ WITH GUIDE (1069)
   STV Haryana News (576p)   [STVHaryanaNews.in@SD]
   Sudarshan News (1080p)   [SudarshanNews.in@SD]
   SUMtv Latino (1080p)   [SUMtvLatino.us@SD]
-  Super Simple Songs (1080p)   [SuperSimpleSongs.us@SD]
   Supernatural Drama   [SupernaturalDrama.us@SD]
   Survivor (1080p)   [Survivor.us@SD]
   Surya Samachar (576p)   [SuryaSamachar.in@SD]
@@ -1125,7 +1120,7 @@ WITH GUIDE (1069)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1451)
+NO GUIDE (1456)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1310,6 +1305,8 @@ NO GUIDE (1451)
   Alzarga TV (1080p)   [AlzargaTV.sd@SD]
   Amazing Facts TV (1080p)   [AmazingFactsTV.us@SD]
   AMC en Espanol (1080p)   [AMCenEspanol.us@SD]
+  America TeVe (1080p)   [AmericaTeVe.us@SD]
+  America's Voice (720p)   [AmericasVoice.us@SD]
   American Horrors (480p)   [AmericanHorrors.us@SD]
   Ameritrade (1080p) [Not 24/7]   [Ameritrade.us@SD]
   AMGA TV (720p) [Not 24/7]   [AMGATV.us@SD]
@@ -1764,6 +1761,7 @@ NO GUIDE (1451)
   Headlines Tripura (720p)   [HeadlinesTripura.in@SD]
   Hebi News Channel (480p) [Not 24/7]   [HebiNewsChannel.cn@SD]
   Hermanas Mirabal TV (720p) [Not 24/7]   [HermanasMirabalTV.do@SD]
+  HerSphere (1080p) [Geo-blocked]   [HerSphere.us@SD]
   High News (480p)   [HighNews.in@SD]
   High Vision TV (1080p) [Not 24/7]   [HighVisionTV.us@SD]
   Hillsborough TV (360p)   [HillsboroughTV.us@SD]
@@ -1828,6 +1826,7 @@ NO GUIDE (1451)
   Jingmen Comprehensive News Channel   [JingmenComprehensiveNewsChannel.cn@SD]
   Jiuquan TV News Comprehensive Channel (576p)   [JiuquanTVNewsComprehensiveChannel.cn@SD]
   JKN 18 (1080p)   [JKN18.th@SD]
+  Joel Osteen Network (1080p)   [JoelOsteenNetwork.us@HD]
   Jus Hindi (1080p)   [JusHindi.us@SD]
   K-Content by CJ ENM (1080p)   [KContentbyCJENM.us@SD]
   Kadak (1080p)   [Kadak.in@SD]
@@ -2352,6 +2351,7 @@ NO GUIDE (1451)
   Suno News HD (1080p)   [SunoNewsHD.pk@SD]
   SunuLabel TV (480p) [Not 24/7]   [SunuLabelTV.sn@SD]
   Super Express TV (1080p)   [SuperExpressTV.pl@FAST]
+  Super Simple Songs (1080p)   [SuperSimpleSongs.us@SD]
   Swamiji TV American (1080p) [Not 24/7]   [SwamijiTVAmerican.at@SD]
   Swaraj Express SMBC (576p)   [SwarajExpressSMBC.in@SD]
   Swerve Sports (720p)   [SwerveSports.us@SD]
