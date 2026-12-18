@@ -1,7 +1,7 @@
-COVERAGE: 1067 of 2522 channels have a guide (42%)
+COVERAGE: 1066 of 2525 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     738 / 1498  49%
+  us     737 / 1498  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -13,7 +13,7 @@ BY COUNTRY (code: with guide / total)
   cn       1 / 24    4%
   ua       3 / 22    14%
   it       4 / 19    21%
-  do       1 / 18    6%
+  do       1 / 17    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
   gr       5 / 14    36%
@@ -28,24 +28,24 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               368 / 1083  34%
-  General            124 / 293   42%
-  Entertainment       81 / 140   58%
+  News               370 / 1088  34%
+  General            126 / 295   43%
+  Entertainment       83 / 142   58%
   Religious           20 / 139   14%
-  Series             110 / 131   84%
-  Movies              82 / 121   68%
-  Undefined           55 / 105   52%
+  Series             109 / 131   83%
+  Movies              82 / 122   67%
+  Undefined           45 / 94    48%
   Legislative          2 / 93    2%
-  Sports              51 / 76    67%
+  Sports              53 / 78    68%
   Kids                39 / 67    58%
   Music               24 / 60    40%
   Education           14 / 57    25%
   Documentary         30 / 43    70%
-  Comedy              26 / 40    65%
-  Animation           16 / 36    44%
+  Comedy              27 / 41    66%
+  Animation           16 / 37    43%
+  Culture              9 / 35    26%
   Classic             16 / 35    46%
-  Culture              9 / 34    26%
-  Lifestyle           10 / 27    37%
+  Lifestyle           11 / 28    39%
   Business             6 / 22    27%
   Shop                 7 / 18    39%
   Outdoor              6 / 16    38%
@@ -54,7 +54,7 @@ BY CATEGORY
   Weather              8 / 11    73%
   Auto                 6 / 10    60%
 
-WITH GUIDE (1067)
+WITH GUIDE (1066)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -314,7 +314,7 @@ WITH GUIDE (1067)
   CNN International South Asia   [CNNInternational.us@SouthAsia]
   CNN News 18 (1080p)   [CNNNews18.in@SD]
   CNN Originals (1080p)   [CNNOriginals.us@SD]
-  Cold Case Files (1080p)   [ColdCaseFiles.us@SD]
+  Cold Case Files (1080p) [Geo-blocked]   [ColdCaseFiles.us@SD]
   Comedy Central (United States) (1080p)   [ComedyCentral.us@East]
   Comedy Central Pluto TV   [ComedyCentralPlutoTV.us@US]
   Comedy Dynamics (1080p)   [ComedyDynamics.us@SD]
@@ -357,7 +357,7 @@ WITH GUIDE (1067)
   DNN (576p)   [DNN.in@SD]
   Doctor Who Classic (1080p)   [DoctorWhoClassic.us@US]
   Documentary+ (1080p)   [DocumentaryPlus.us@US]
-  Dog the Bounty Hunter (1080p)   [DogtheBountyHunter.us@US]
+  Dog the Bounty Hunter (720p)   [DogtheBountyHunter.us@US]
   Don't Tell The Bride (1080p)   [DontTellTheBride.uk@SD]
   Dove Channel (1080p)   [DoveChannel.us@SD]
   DraftKings Network (1080p)   [DraftKingsNetwork.us@SD]
@@ -369,7 +369,6 @@ WITH GUIDE (1067)
   Dynasty   [Dynasty.us@SD]
   E! East (1080p)   [E.us@East]
   E! Keeping Up (1080p)   [EKeepingUp.us@SD]
-  Ebony TV by Lionsgate (1080p)   [EbonyTVbyLionsgate.us@SD]
   Echorouk News (1080p)   [EchoroukNews.dz@SD]
   Electric Now (720p)   [ElectricNow.us@SD]
   Ennahar TV (1080p)   [EnnaharTV.dz@SD]
@@ -1123,7 +1122,7 @@ WITH GUIDE (1067)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1455)
+NO GUIDE (1459)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1276,6 +1275,8 @@ NO GUIDE (1455)
   Al Masirah Mubacher (642p) [Not 24/7]   [AlMasirahMubacher.ye@SD]
   Al Mayadeen TV (576p)   [AlMayadeenTV.lb@SD]
   Al Najah News (720p)   [AlNajahNews.ps@SD]
+  Al Qahera News (1080p)   [AlQaheraNews.eg@SD]
+  Al Safwa (540p)   [AlSafwa.ae@SD]
   Al Sharqiya News (1080p)   [AlSharqiyaNews.iq@SD]
   Al Yaum TV (1080p)   [AlYaumTV.ae@SD]
   Al-Fady TV (1080p) [Not 24/7]   [AlFadyTV.us@SD]
@@ -1630,6 +1631,7 @@ NO GUIDE (1455)
   Eagle News (1080p)   [EagleNews.mn@SD]
   EBC Financial News (1080p) [Not 24/7]   [EBCFinancialNews.tw@SD]
   EBC News (1080p) [Not 24/7]   [EBCNews.tw@SD]
+  Ebony TV by Lionsgate (1080p) [Geo-blocked]   [EbonyTVbyLionsgate.us@SD]
   EBS Cinema (720p)   [EBSCinema.us@SD]
   EBS Musika (720p)   [EBSMusika.us@SD]
   Ecotel TV (720p)   [EcotelTV.ec@SD]
@@ -1667,6 +1669,8 @@ NO GUIDE (1455)
   Euronews Spanish (1080p)   [EuronewsSpanish.fr@SD]
   Exitosa TV (1080p)   [ExitosaTV.pe@SD]
   Expressen TV (1080p)   [ExpressenTV.se@SD]
+  Extra Live (1080p)   [ExtraLive.eg@SD]
+  Extra News (1080p)   [ExtraNews.eg@SD]
   Extra ProNews (576p)   [ExtraProNews.gr@SD]
   Extrema TV (United States) (720p)   [ExtremaTV.us@SD]
   Fairground AI Creator TV (1080p)   [FairgroundAICreatorTV.us@SD]
@@ -2121,8 +2125,8 @@ NO GUIDE (1455)
   Ontario Public Access Channel (360p)   [OntarioPublicAccessChannel.us@SD]
   OnTV4U (1080p)   [OnTV4U.us@SD]
   Opinionsur (720p)   [Opinionsur.cl@SD]
-  Oplot TV (1080p) [Geo-blocked]   [OplotTV.ru@Khartsyzsk]
-  Oplot TV SD (1080p) [Geo-blocked]   [OplotTV.ru@SD]
+  Oplot TV (1080p) [Geo-blocked]   [OplotTV.ru@SD]
+  Oplot TV Khartsyzsk (1080p) [Geo-blocked]   [OplotTV.ru@Khartsyzsk]
   Ora News (720p)   [OraNews.al@SD]
   Orange Government Access TV (720p)   [OrangeGovernmentAccessTV.us@SD]
   Outdoor America (1080p)   [OutdoorAmerica.us@SD]
@@ -2252,7 +2256,6 @@ NO GUIDE (1455)
   Revry News (720p) [Not 24/7]   [RevryNews.us@SD]
   Revry Queer (720p)   [RevryQueer.us@SD]
   RNN (720p) [Not 24/7]   [RNN.do@SD]
-  RNN DOS (720p) [Not 24/7]   [RNN.do@DOS]
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   Roze News (576p)   [RozeNews.pk@SD]
