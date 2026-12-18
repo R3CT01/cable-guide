@@ -1,7 +1,7 @@
-COVERAGE: 1066 of 2525 channels have a guide (42%)
+COVERAGE: 1065 of 2525 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     737 / 1498  49%
+  us     736 / 1498  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -28,7 +28,7 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               370 / 1088  34%
+  News               369 / 1088  34%
   General            126 / 295   43%
   Entertainment       83 / 142   58%
   Religious           20 / 139   14%
@@ -54,7 +54,7 @@ BY CATEGORY
   Weather              8 / 11    73%
   Auto                 6 / 10    60%
 
-WITH GUIDE (1066)
+WITH GUIDE (1065)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -133,7 +133,6 @@ WITH GUIDE (1066)
   America TeVe (1080p)   [AmericaTeVe.us@SD]
   America's Next Top Model   [AmericasNextTopModel.us@SD]
   America's Test Kitchen (720p)   [AmericasTestKitchen.us@SD]
-  America's Voice (720p)   [AmericasVoice.us@SD]
   America's Voice News (720p)   [AmericasVoiceNews.us@SD]
   American Heroes Channel (720p)   [AmericanHeroesChannel.us@SD]
   American Ninja Warrior (1080p)   [AmericanNinjaWarrior.us@SD]
@@ -1122,7 +1121,7 @@ WITH GUIDE (1066)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1459)
+NO GUIDE (1460)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1309,6 +1308,7 @@ NO GUIDE (1459)
   Alzarga TV (1080p)   [AlzargaTV.sd@SD]
   Amazing Facts TV (1080p)   [AmazingFactsTV.us@SD]
   AMC en Espanol (1080p)   [AMCenEspanol.us@SD]
+  America's Voice (720p)   [AmericasVoice.us@SD]
   American Horrors (480p)   [AmericanHorrors.us@SD]
   Ameritrade (1080p) [Not 24/7]   [Ameritrade.us@SD]
   AMGA TV (720p) [Not 24/7]   [AMGATV.us@SD]
