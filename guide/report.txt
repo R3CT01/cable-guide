@@ -1,7 +1,7 @@
-COVERAGE: 1064 of 2520 channels have a guide (42%)
+COVERAGE: 1068 of 2526 channels have a guide (42%)
 
 BY COUNTRY (code: with guide / total)
-  us     735 / 1493  49%
+  us     739 / 1498  49%
   in     177 / 301   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -17,9 +17,9 @@ BY COUNTRY (code: with guide / total)
   ro       9 / 17    53%
   ca       6 / 16    38%
   gr       5 / 14    36%
+  ar       2 / 14    14%
   cl       0 / 14    0%
   iq       1 / 14    7%
-  ar       2 / 13    15%
   pe       2 / 13    15%
   de       7 / 11    64%
   au       3 / 11    27%
@@ -28,33 +28,33 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               370 / 1087  34%
-  General            129 / 301   43%
-  Entertainment       82 / 141   58%
-  Religious           20 / 139   14%
+  News               370 / 1088  34%
+  General            134 / 306   44%
+  Entertainment       85 / 146   58%
+  Religious           22 / 142   15%
   Series             107 / 129   83%
-  Movies              80 / 120   67%
+  Movies              81 / 121   67%
   Legislative          2 / 93    2%
-  Undefined           41 / 87    47%
-  Sports              53 / 78    68%
-  Kids                37 / 64    58%
-  Music               24 / 59    41%
+  Sports              54 / 79    68%
+  Undefined           28 / 71    39%
+  Kids                39 / 66    59%
+  Music               25 / 61    41%
   Education           16 / 59    27%
   Documentary         32 / 45    71%
   Comedy              27 / 41    66%
   Animation           15 / 35    43%
   Culture              9 / 35    26%
   Classic             16 / 35    46%
-  Lifestyle           10 / 27    37%
+  Lifestyle           11 / 28    39%
   Business             6 / 22    27%
-  Shop                 7 / 18    39%
-  Outdoor              6 / 16    38%
+  Shop                 7 / 19    37%
+  Outdoor              7 / 17    41%
   Cooking              9 / 15    60%
   Travel               5 / 13    38%
   Weather              8 / 11    73%
   Auto                 6 / 10    60%
 
-WITH GUIDE (1064)
+WITH GUIDE (1068)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -354,7 +354,9 @@ WITH GUIDE (1064)
   Discovery Channel (United States) (1080p)   [DiscoveryChannel.us@East]
   Discovery Science (United States) (1080p)   [DiscoveryScience.us@SD]
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
+  Disney Channel (United States) (1080p)   [DisneyChannel.us@East]
   Disney Junior (United States) (720p) [Not 24/7]   [DisneyJunior.us@East]
+  Disney XD (United States) (720p)   [DisneyXD.us@East]
   DNN (576p)   [DNN.in@SD]
   Doctor Who Classic (1080p)   [DoctorWhoClassic.us@US]
   Documentary+ (1080p)   [DocumentaryPlus.us@US]
@@ -460,6 +462,7 @@ WITH GUIDE (1064)
   Fun Roads (720p)   [FunRoads.us@SD]
   Funny AF   [FunnyAF.us@SD]
   Fuse (1080p)   [Fuse.us@East]
+  FX (United States) (720p)   [FX.us@East]
   FXX (1080p)   [FXX.us@East]
   Galaxy TV (Nigeria) (1080p)   [GalaxyTV.ng@SD]
   Game Show Central (1080p)   [GameShowCentral.us@SD]
@@ -923,6 +926,7 @@ WITH GUIDE (1064)
   Star Trek: Deep Space Nine   [StarTrekDeepSpaceNine.us@SD]
   Star Trek: The Next Generation   [StarTrekTheNextGeneration.us@SD]
   Star Trek: Voyager   [StarTrekVoyager.us@SD]
+  Starz (1080p)   [Starz.us@East]
   Starz Comedy (1080p)   [StarzComedy.us@East]
   Starz West (720p)   [Starz.us@West]
   Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
@@ -950,7 +954,7 @@ WITH GUIDE (1064)
   TBN Pacific   [TBNPacific.us@SD]
   TBS (720p) [Geo-blocked]   [TBS.us@East]
   TBS West (720p) [Geo-blocked]   [TBS.us@West]
-  TCM (United States) (720p) [Geo-blocked]   [TCM.us@East]
+  TCM (United States) (720p)   [TCM.us@East]
   TCM (United States) West (720p) [Geo-blocked]   [TCM.us@West]
   TCT (1080p)   [TCT.us@SD]
   Teen Mom   [TeenMom.us@SD]
@@ -1120,7 +1124,7 @@ WITH GUIDE (1064)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1456)
+NO GUIDE (1458)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1430,6 +1434,7 @@ NO GUIDE (1456)
   BX Inspire (720p)   [BXInspire.us@SD]
   BX Omni (720p)   [BXOmni.us@SD]
   C-10 (576p)   [C10.in@SD]
+  C5N (1080p)   [C5N.ar@SD]
   Cafe Trade TV   [CafeTradeTV.ir@SD]
   California Music Channel (1080p)   [CaliforniaMusicChannel.us@SD]
   Camera Smile TV (480p)   [CameraSmileTV.us@SD]
@@ -2341,6 +2346,7 @@ NO GUIDE (1456)
   Star Action (720p)   [StarAction.us@SD]
   Star Channel International (720p)   [StarChannelInternational.gr@HD]
   Star Kentrikis Elladas (1080p)   [StarKentrikisElladas.gr@SD]
+  STAR RADIO SHOW TV (1080p)   [STARRADIOSHOWTV.us@HD]
   Starz Encore Spanish (720p)   [StarzEncoreSpanish.us@East]
   Starz Kids & Family (1080p)   [StarzKidsFamily.us@East]
   Sterk TV (1080p)   [SterkTV.be@SD]
