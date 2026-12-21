@@ -1,7 +1,7 @@
-COVERAGE: 1084 of 2547 channels have a guide (43%)
+COVERAGE: 1084 of 2549 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     755 / 1515  50%
+  us     755 / 1517  50%
   in     177 / 302   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -28,14 +28,14 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               370 / 1092  34%
+  News               370 / 1093  34%
   General            135 / 307   44%
-  Entertainment       86 / 148   58%
+  Entertainment       86 / 149   58%
   Religious           22 / 142   15%
   Series             108 / 130   83%
   Movies              87 / 127   69%
   Legislative          2 / 93    2%
-  Sports              58 / 84    69%
+  Sports              58 / 85    68%
   Undefined           28 / 71    39%
   Kids                39 / 66    59%
   Music               25 / 61    41%
@@ -1140,7 +1140,7 @@ WITH GUIDE (1084)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1463)
+NO GUIDE (1465)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1645,6 +1645,7 @@ NO GUIDE (1463)
   Dunya News UK (720p) [Not 24/7]   [DunyaNewsUK.uk@SD]
   DVB TV (720p) [Geo-blocked]   [DVBTV.mm@SD]
   E! Latin America (1080p)   [ELatinAmerica.us@South]
+  E! Latin America Andes (720p)   [ELatinAmerica.us@Andes]
   E! Latin America Colombia (1080p)   [ELatinAmerica.us@Colombia]
   E! Latin America Mexico (720p)   [ELatinAmerica.us@Mexico]
   e.tv News & Sport (720p)   [etvNewsSport.za@SD]
@@ -1696,6 +1697,7 @@ NO GUIDE (1463)
   Extrema TV (United States) (720p)   [ExtremaTV.us@SD]
   Fairground AI Creator TV (1080p)   [FairgroundAICreatorTV.us@SD]
   Faith TV (1080p)   [FaithTV.us@SD]
+  FanDuel TV (720p)   [FanDuelTV.us@SD]
   Fashion Finds (720p)   [FashionFinds.us@SD]
   Fast TV (720p)   [FastTV.us@SD]
   FC Public Media (1080p)   [FCPublicMedia.us@SD]
