@@ -1,7 +1,7 @@
-COVERAGE: 1084 of 2549 channels have a guide (43%)
+COVERAGE: 1083 of 2548 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     755 / 1517  50%
+  us     754 / 1516  50%
   in     177 / 302   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -37,7 +37,7 @@ BY CATEGORY
   Legislative          2 / 93    2%
   Sports              58 / 85    68%
   Undefined           28 / 71    39%
-  Kids                39 / 66    59%
+  Kids                38 / 65    58%
   Music               25 / 61    41%
   Education           16 / 59    27%
   Documentary         33 / 47    70%
@@ -54,7 +54,7 @@ BY CATEGORY
   Weather              8 / 11    73%
   Family               9 / 11    82%
 
-WITH GUIDE (1084)
+WITH GUIDE (1083)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -312,7 +312,7 @@ WITH GUIDE (1084)
   CNN Headlines (1080p) [Geo-blocked]   [CNNHeadlines.us@SD]
   CNN International (1080p)   [CNNInternational.us@Europe]
   CNN International Latin America (1080p)   [CNNInternational.us@LatinAmerica]
-  CNN International MENA (576p)   [CNNInternational.us@MENA]
+  CNN International MENA (1080p)   [CNNInternational.us@MENA]
   CNN International North America (1080p)   [CNNInternational.us@NorthAmerica]
   CNN News 18 (1080p)   [CNNNews18.in@SD]
   CNN Originals (1080p)   [CNNOriginals.us@SD]
@@ -355,8 +355,8 @@ WITH GUIDE (1084)
   Discovery Channel (United States) (1080p)   [DiscoveryChannel.us@East]
   Discovery Science (United States) (1080p)   [DiscoveryScience.us@SD]
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
-  Disney Channel (United States) (1080p)   [DisneyChannel.us@East]
-  Disney Junior (United States) (576p) [Geo-blocked]   [DisneyJunior.us@East]
+  Disney Channel (United States) (720p)   [DisneyChannel.us@East]
+  Disney Junior (United States) (720p)   [DisneyJunior.us@East]
   Disney XD (United States) (720p)   [DisneyXD.us@East]
   DNN (576p)   [DNN.in@SD]
   Doctor Who Classic (1080p)   [DoctorWhoClassic.us@US]
@@ -750,7 +750,6 @@ WITH GUIDE (1084)
   NHRA TV (1080p)   [NHRATV.us@SD]
   Nick Jr. (United States) (1080p)   [NickJr.us@East]
   Nick Jr. Pluto TV (720p)   [NickJrPlutoTV.us@US]
-  Nickelodeon (United States) (1080p)   [Nickelodeon.us@East]
   Nickelodeon Pluto TV (720p)   [NickelodeonPlutoTV.us@SD]
   Nicktoons (United States) (720p)   [Nicktoons.us@East]
   Ninja Kidz TV (1080p)   [NinjaKidzTV.us@SD]
@@ -1287,7 +1286,7 @@ NO GUIDE (1465)
   Al Jazeera Mubasher (1080p)   [AlJazeeraMubasher.qa@SD]
   Al Jazeera Mubasher 24 (1080p)   [AlJazeeraMubasher24.qa@SD]
   Al Jazeera Mubasher Broadcast 2 (1080p)   [AlJazeeraMubasherBroadcast2.qa@SD]
-  Al Mamlaka TV (720p)   [AlMamlakaTV.jo@SD]
+  Al Mamlaka TV (1080p)   [AlMamlakaTV.jo@SD]
   Al Masar TV (576p)   [AlMasarTV.ly@SD]
   Al Mashhad (1080p)   [AlMashhad.ae@SD]
   Al Masirah (720p) [Not 24/7]   [AlMasirah.ye@SD]
