@@ -1,4 +1,4 @@
-COVERAGE: 1080 of 2539 channels have a guide (43%)
+COVERAGE: 1080 of 2536 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     753 / 1510  50%
@@ -11,7 +11,7 @@ BY COUNTRY (code: with guide / total)
   tr      15 / 26    58%
   cn       1 / 25    4%
   uk      14 / 24    58%
-  ua       3 / 22    14%
+  ua       3 / 21    14%
   it       4 / 19    21%
   do       1 / 18    6%
   ro       9 / 17    53%
@@ -28,17 +28,17 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               368 / 1091  34%
+  News               368 / 1088  34%
   General            132 / 304   43%
   Entertainment       85 / 146   58%
   Religious           22 / 142   15%
   Series             108 / 130   83%
   Movies              87 / 127   69%
-  Legislative          2 / 93    2%
+  Legislative          2 / 92    2%
   Sports              58 / 85    68%
   Undefined           28 / 71    39%
   Kids                39 / 65    60%
-  Music               25 / 61    41%
+  Music               25 / 62    40%
   Education           16 / 59    27%
   Documentary         33 / 46    72%
   Comedy              28 / 42    67%
@@ -1136,7 +1136,7 @@ WITH GUIDE (1080)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1459)
+NO GUIDE (1456)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -2185,7 +2185,7 @@ NO GUIDE (1459)
   Placid (1080p) [Not 24/7]   [Placid.us@EastHD]
   Pleasant Programming (1080p)   [PleasantProgramming.us@HD]
   Plena TV (720p)   [PlenaTV.br@SD]
-  Plus TV (Panama) (720p) [Not 24/7]   [PlusTV.pa@SD]
+  Plus TV (720p) [Not 24/7]   [PlusTV.pa@SD]
   Pluto TV Cine Comedia (United States)   [PlutoTVCineComedia.us@US]
   Pluto TV Dog el cazarrecompensas   [PlutoTVDogelcazarrecompensas.us@SD]
   Pluto TV El Reino Infantil   [PlutoTVElReinoInfantil.us@SD]
@@ -2361,7 +2361,6 @@ NO GUIDE (1459)
   Starz Encore Spanish (720p)   [StarzEncoreSpanish.us@East]
   Starz Kids & Family (1080p)   [StarzKidsFamily.us@East]
   Sterk TV (1080p)   [SterkTV.be@SD]
-  Stockton Gov TV (720p)   [StocktonGovTV.us@SD]
   Stryk TV (1080p)   [StrykTV.us@HD]
   STZ TV (1080p)   [STZTV.br@SD]
   Suara Surabaya Visual Radio (720p)   [SuaraSurabayaVisualRadio.id@Surabaya]
@@ -2387,7 +2386,6 @@ NO GUIDE (1459)
   TBN Armenia (1080p)   [TBNArmenia.us@SD]
   TBN Ukraine (720p)   [TBNUkraine.us@SD]
   TCM 10 HD (1080p)   [TCM10HD.br@SD]
-  TDM Information (720p) [Not 24/7]   [TDMInformation.mo@SD]
   TED (1080p)   [TED.us@SD]
   Tele Boston (480p)   [TeleBoston.us@SD]
   Tele Maroc (1080p)   [TeleMaroc.ma@SD]
@@ -2403,7 +2401,6 @@ NO GUIDE (1459)
   Television del Este (1080p) [Not 24/7]   [TelevisiondelEste.do@SD]
   Temecula TV (1080p)   [TemeculaTV.us@SD]
   Tempe 11   [Tempe11.us@SD]
-  Ternopil 1 (720p)   [Ternopil1.ua@SD]
   Teve Vida Network (480p) [Not 24/7]   [TeveVidaNetwork.us@SD]
   The Burbank Channel (720p)   [TheBurbankChannel.us@SD]
   The Chat Show Channel (1080p)   [TheChatShowChannel.uk@SD]
@@ -2443,7 +2440,6 @@ NO GUIDE (1459)
   Top News Marathi (1080p)   [TopNewsMarathi.in@SD]
   Top Stories by Newsy (720p)   [TopStoriesbyNewsy.us@SD]
   Trailers UK (1080p)   [Trailers.es@UK]
-  Tribuna TV (720p) [Not 24/7]   [TribunaTV.sv@SD]
   True Crime Network (1080p) [Geo-blocked]   [TrueCrimeNetwork.us@SD]
   TSi   [TSi.hn@SD]
   TSN TeleSondrio News (480p) [Not 24/7]   [TSNTeleSondrioNews.it@SD]
@@ -2543,6 +2539,7 @@ NO GUIDE (1459)
   Vergina TV (1080p)   [VerginaTV.gr@SD]
   Vesti FM (720p)   [VestiFM.ru@HD]
   Vevo Retro Rock (1080p)   [VevoRetroRock.us@SD]
+  VH010 Robot Music Television (1080p)   [VH010RobotMusicTelevision.us@HD]
   Vida Mejor TV (480p)   [VidaMejorTV.us@SD]
   Video Mix TV (1080p)   [VideoMixTV.us@SD]
   Vinh Long TV 1 (720p)   [VinhLongTV1.vn@SD]
