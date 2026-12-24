@@ -1,16 +1,16 @@
-COVERAGE: 1080 of 2536 channels have a guide (43%)
+COVERAGE: 1091 of 2548 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     753 / 1510  50%
+  us     763 / 1522  50%
   in     177 / 302   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
-  br       3 / 27    11%
   es       1 / 26    4%
   ru       6 / 26    23%
   tr      15 / 26    58%
+  uk      14 / 25    56%
   cn       1 / 25    4%
-  uk      14 / 24    58%
+  br       3 / 22    14%
   ua       3 / 21    14%
   it       4 / 19    21%
   do       1 / 18    6%
@@ -28,14 +28,14 @@ BY COUNTRY (code: with guide / total)
   hn       1 / 10    10%
 
 BY CATEGORY
-  News               368 / 1088  34%
-  General            132 / 304   43%
-  Entertainment       85 / 146   58%
-  Religious           22 / 142   15%
+  News               369 / 1087  34%
+  General            134 / 307   44%
+  Entertainment       87 / 148   59%
+  Religious           22 / 143   15%
   Series             108 / 130   83%
   Movies              87 / 127   69%
+  Sports              64 / 92    70%
   Legislative          2 / 92    2%
-  Sports              58 / 85    68%
   Undefined           28 / 71    39%
   Kids                39 / 65    60%
   Music               25 / 62    40%
@@ -50,11 +50,11 @@ BY CATEGORY
   Shop                 7 / 19    37%
   Outdoor              7 / 17    41%
   Cooking              9 / 15    60%
-  Travel               5 / 13    38%
-  Family               9 / 11    82%
+  Travel               6 / 14    43%
   Auto                 6 / 10    60%
+  Weather              8 / 10    80%
 
-WITH GUIDE (1080)
+WITH GUIDE (1091)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -75,6 +75,7 @@ WITH GUIDE (1080)
   A Haber (1080p)   [AHaber.tr@SD]
   A News (1080p)   [ANews.tr@SD]
   A Para (1080p)   [APara.tr@SD]
+  A&E (1080p)   [AE.us@East]
   Aaj Ki Khabar (1080p)   [AajKiKhabar.in@SD]
   Aaj Tak (720p)   [AajTak.in@SD]
   Aaj Tak HD (1080p)   [AajTak.in@HD]
@@ -148,6 +149,7 @@ WITH GUIDE (1080)
   Antiques Roadshow UK (1080p)   [AntiquesRoadshowUK.us@SD]
   Are We There Yet? (1080p)   [AreWeThereYet.us@SD]
   Argus News (576p)   [ArgusNews.in@SD]
+  Arirang TV (1080p)   [ArirangTV.kr@World]
   Armenia 1 America (1080p)   [Armenia1.am@America]
   AS TV (Turkiye) (900p)   [ASTV.tr@SD]
   Asharq News (1080p)   [AsharqNews.sa@SD]
@@ -180,6 +182,7 @@ WITH GUIDE (1080)
   BBC News North America (1080p)   [BBCNews.uk@NorthAmerica]
   BBC News South Asia (720p)   [BBCNews.uk@SouthAsia]
   BBC News UK HD (720p)   [BBCNews.uk@UKHD]
+  beIN Sports USA (1080p)   [beINSportsUSA.us@SD]
   beIN SPORTS XTRA (1080p)   [beINSPORTSXTRA.us@SD]
   Bellator MMA   [BellatorMMA.us@SD]
   BeritaSatu (1080p)   [BeritaSatu.id@SD]
@@ -223,7 +226,7 @@ WITH GUIDE (1080)
   Bounce (720p)   [Bounce.us@SD]
   Bounce XL (1080p)   [BounceXL.us@SD]
   Brat TV (1080p)   [BratTV.us@SD]
-  Bravo (720p)   [Bravo.us@East]
+  Bravo (1080p)   [Bravo.us@East]
   BritBox Mysteries (1080p)   [BritBoxMysteries.us@SD]
   BSTV (India) (720p)   [BSTV.in@SD]
   BTV (Indonesia) (1080p)   [BTV.id@SD]
@@ -456,7 +459,7 @@ WITH GUIDE (1080)
   Franceinfo (720p)   [Franceinfo.fr@SD]
   Free Speech TV (720p)   [FreeSpeechTV.us@SD]
   FREEDOM (1080p)   [FREEDOM.ua@SD]
-  Freeform (480p)   [Freeform.us@East]
+  Freeform West (480p)   [Freeform.us@West]
   FrightFlix (720p)   [FrightFlix.us@SD]
   FTF Sports (720p)   [FTFSports.us@SD]
   Fubo Sports Network (1080p)   [FuboSportsNetwork.us@SD]
@@ -468,13 +471,13 @@ WITH GUIDE (1080)
   FXX (720p)   [FXX.us@East]
   Galaxy TV (Nigeria) (1080p)   [GalaxyTV.ng@SD]
   Game Show Central (1080p)   [GameShowCentral.us@SD]
-  Game Show Network (720p) [Not 24/7]   [GameShowNetwork.us@East]
+  Game Show Network (1080p)   [GameShowNetwork.us@East]
   Garfield and Friends   [GarfieldandFriends.us@US]
   GB News (1080p)   [GBNews.uk@SD]
   GEB Network KBPX-LD (1080p)   [GEBNetwork.us@KBPXLD]
   God's Learning Channel KPCB-DT (480p)   [GodsLearningChannel.us@KPCBDT]
   Golazo Network (720p)   [GolazoNetwork.us@SD]
-  Golf Channel (United States) (576p)   [GolfChannel.us@SD]
+  Golf Channel (United States) (1080p)   [GolfChannel.us@SD]
   Good News Today (1080p)   [GoodNewsToday.in@SD]
   Gordon Ramsay's Hell's Kitchen   [GordonRamsaysHellsKitchen.us@SD]
   GoTraveler (720p) [Geo-blocked]   [GoTraveler.us@SD]
@@ -593,12 +596,13 @@ WITH GUIDE (1080)
   LATV (1080p) [Geo-blocked]   [LATV.us@SD]
   Law & Crime (720p)   [LawCrime.us@SD]
   LEGO Kids TV   [LEGOKidsTV.us@SD]
+  Lifetime (1080p)   [Lifetime.us@East]
   Little Stars Universe   [LittleStarsUniverse.us@SD]
   Live Music   [LiveMusic.us@SD]
   Live Times (720p)   [LiveTimes.in@SD]
   LiveNOW from FOX (1080p)   [LiveNOWfromFOX.us@SD]
   Living India News (1080p)   [LivingIndiaNews.in@SD]
-  Local Now (720p) [Geo-blocked]   [LocalNow.us@SD]
+  Local Now   [LocalNow.us@SD]
   Localish (1080p)   [Localish.us@SD]
   Logo Pluto TV   [LogoPlutoTV.us@SD]
   Lokshahi News (576p)   [LokshahiNews.in@SD]
@@ -636,6 +640,7 @@ WITH GUIDE (1080)
   Mission Impossible   [MissionImpossible.us@SD]
   Misterios sin resolver   [Misteriossinresolver.us@SD]
   MLB (720p)   [MLB.us@SD]
+  MLB Network (1080p)   [MLBNetwork.us@SD]
   MNT KCTV (1080p) [Geo-blocked]   [MNT.us@KCTV]
   MNT KPTV (1080p) [Geo-blocked]   [MNT.us@KPTV]
   MNT WFLD (1080p)   [MNT.us@WFLD]
@@ -678,6 +683,8 @@ WITH GUIDE (1080)
   NBC KXAS-TV (1080p)   [NBC.us@KXASTV]
   NBC LX Home (1080p)   [NBCLXHome.us@HD]
   NBC News NOW (1080p)   [NBCNewsNOW.us@SD]
+  NBC Sports Boston (1080p)   [NBCSportsBoston.us@SD]
+  NBC Sports California Plus (1080p) [Not 24/7]   [NBCSportsCaliforniaPlus.us@HD]
   NBC Sports NOW (1080p)   [NBCSportsNOW.us@SD]
   NBC WBTS-CD (1080p)   [NBC.us@WBTSCD]
   NBC WGBA-TV (1080p)   [NBC.us@WGBATV]
@@ -740,6 +747,7 @@ WITH GUIDE (1080)
   Newsy (1080p)   [Newsy.us@SD]
   NFL Channel (720p)   [NFLChannel.us@SD]
   NFL Network (1080p)   [NFLNetwork.us@SD]
+  NFL RedZone (1080p) [Not 24/7]   [NFLRedZone.us@SD]
   NH (1080p)   [NH.nl@SD]
   NHK World-Japan (1080p)   [NHKWorldJapan.jp@SD]
   NHK World-Japan HD (1080p)   [NHKWorldJapan.jp@HD]
@@ -1027,6 +1035,7 @@ WITH GUIDE (1080)
   Tosh.0   [Tosh0.us@SD]
   Totally Turtles   [TotallyTurtles.us@US]
   Tough Jobs   [ToughJobs.us@SD]
+  Travel Channel (United States) (1080p)   [TravelChannel.us@East]
   Tribeca Channel (1080p) [Geo-blocked]   [TribecaChannel.us@SD]
   TRT (Greece) (720p)   [TRT.gr@SD]
   TRT Arabi (1080p) [Not 24/7]   [TRTArabi.tr@SD]
@@ -1035,7 +1044,7 @@ WITH GUIDE (1080)
   TRT World HD   [TRTWorld.tr@HD]
   True Crime Now (1080p)   [TrueCrimeNow.us@SD]
   True History (720p)   [TrueHistory.us@SD]
-  truTV (720p) [Geo-blocked]   [truTV.us@East]
+  truTV (1080p)   [truTV.us@East]
   truTV West (720p) [Geo-blocked]   [truTV.us@West]
   TUDN (United States) (1080p) [Geo-blocked]   [TUDN.us@SD]
   TurkHaber TV (1080p)   [TurkHaberTV.tr@SD]
@@ -1061,6 +1070,7 @@ WITH GUIDE (1080)
   UniMas KFTR-DT (1080p) [Geo-blocked]   [UniMas.us@KFTRDT]
   UniMas KUVN-DT (1080p)   [UniMas.us@KUVNDT]
   UniMas Mountain (1080p)   [UniMas.us@Mountain]
+  UniMas West (1080p) [Geo-blocked]   [UniMas.us@West]
   UniMas WFUT-DT (720p) [Geo-blocked]   [UniMas.us@WFUTDT]
   UniMas WXTV-DT (1080p)   [UniMas.us@WXTVDT]
   Universal Crime (1080p)   [UniversalCrime.us@East]
@@ -1069,7 +1079,7 @@ WITH GUIDE (1080)
   Univision WGBO-DT (2160p)   [Univision.us@WGBODT]
   Univision WLTV-DT (720p)   [Univision.us@WLTVDT]
   Unsolved Mysteries (720p)   [UnsolvedMysteries.us@US]
-  USA Network (720p)   [USANetwork.us@East]
+  USA Network (1080p)   [USANetwork.us@East]
   USA TODAY (1080p)   [USATODAY.us@SD]
   V6 News (576p)   [V6News.in@SD]
   Velicham TV (576p)   [VelichamTV.in@SD]
@@ -1099,7 +1109,7 @@ WITH GUIDE (1080)
   WeatherNation (1080p)   [WeatherNation.us@SD]
   WeatherSpy (United States) (720p)   [WeatherSpy.us@SD]
   Weeds & Nurse Jackie (720p)   [WeedsNurseJackie.us@SD]
-  WELT   [WELT.de@SD]
+  WELT (576p)   [WELT.de@SD]
   Western TV   [WesternTV.us@SD]
   WFTS-TV 32.1 (1080p)   [WFTSTV321.us@HD]
   WGGS-TV 16.1   [WGGSTV161.us@HD]
@@ -1117,6 +1127,7 @@ WITH GUIDE (1080)
   WSOC Now (1080p) [Geo-blocked]   [WSOCNow.us@SD]
   Wu Tang Collection (720p)   [WuTangCollection.us@SD]
   WVVH-CD 18.1 (720p)   [WVVHCD181.us@HD]
+  WWE Network (1080p)   [WWENetwork.us@SD]
   Xplore TV (1080p)   [XploreTV.us@SD]
   Yahoo! Finance (1080p)   [YahooFinance.us@SD]
   Yes Network (720p)   [YesNetwork.us@SD]
@@ -1136,7 +1147,7 @@ WITH GUIDE (1080)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1456)
+NO GUIDE (1457)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1343,6 +1354,8 @@ NO GUIDE (1456)
   Apostrophe TV (1080p)   [ApostropheTV.ua@SD]
   Aratu On (1080p)   [AratuOn.br@SD]
   ARB 24   [ARB24.az@SD]
+  Arirang TV Korea (1080p)   [ArirangTV.kr@Korea]
+  Arirang TV UN (1080p)   [ArirangTV.kr@UN]
   Army TV (1080p)   [ArmyTV.ua@SD]
   ARTFLIX Movie Classics (720p)   [ARTFLIXMovieClassics.us@SD]
   ARTN TV (1080p) [Not 24/7]   [ARTNTV.us@SD]
@@ -1425,7 +1438,6 @@ NO GUIDE (1456)
   Botflix TV (1080p)   [BotflixTV.us@HD]
   BPTV (360p)   [BPTV.us@SD]
   BPX TV Radio (720p)   [BPXTVRadio.us@SD]
-  BR8 TV   [BR8TV.br@SD]
   Brevard Government Access TV (720p)   [BrevardGovernmentAccessTV.us@SD]
   Brian TV (720p) [Not 24/7]   [BrianTV.la@SD]
   BRK News (576p)   [BRKNews.in@SD]
@@ -1472,6 +1484,7 @@ NO GUIDE (1456)
   CBN News (1080p)   [CBNNews.us@SD]
   CBS en espanol   [CBSenespanol.us@SD]
   CBS News Philly (720p)   [CBSNewsPhilly.us@SD]
+  CBS Sports Network USA HD (1080p)   [CBSSportsNetworkUSA.us@HD]
   CC-TV (720p)   [CCTV.us@SD]
   CCTV+ 1 (600p) [Not 24/7]   [CCTVPlus1.cn@SD]
   CCTV+ 2 (600p) [Not 24/7]   [CCTVPlus2.cn@SD]
@@ -1752,6 +1765,7 @@ NO GUIDE (1456)
   GloboNews (1080p)   [GloboNews.br@SD]
   GMTV (1080p)   [GMTV.us@SD]
   GNT (1080p)   [GNT.br@SD]
+  GOD TV USA (720p)   [GODTV.uk@USA]
   GoodLife 45 (720p) [Not 24/7]   [GoodLife45.us@SD]
   Gospel Truth TV (1080p)   [GospelTruthTV.us@SD]
   Government TV 16 (720p)   [GovernmentTV16.us@SD]
@@ -1802,6 +1816,7 @@ NO GUIDE (1456)
   Hope Channel North America (1080p)   [HopeChannelNorthAmerica.us@SD]
   Hope4Life TV (720p)   [Hope4LifeTV.us@SD]
   Horizons Wild (1080p)   [HorizonsWild.us@SD]
+  HOY 78   [HOY78.hk@SD]
   HRT 4 HD (720p) [Geo-blocked]   [HRT4.hr@HD]
   HTV 1 Houston Television (720p)   [HTV1HoustonTelevision.us@SD]
   HTV 2 Houston Television (720p)   [HTV2HoustonTelevision.us@SD]
@@ -1991,6 +2006,7 @@ NO GUIDE (1456)
   Merit Street (1080p)   [MeritStreet.us@SD]
   Metaleitor TV   [MetaleitorTV.us@SD]
   Metro1 News (576p)   [Metro1News.pk@SD]
+  MeTV   [MeTV.us@SD]
   Mh 1 News (576p)   [Mh1News.in@SD]
   Midpen Media Center Channel 26 (720p)   [MidpenMediaCenterChannel26.us@SD]
   Midpen Media Center Channel 28 (720p)   [MidpenMediaCenterChannel28.us@SD]
@@ -2448,19 +2464,15 @@ NO GUIDE (1456)
   Turismo HD (720p) [Not 24/7]   [TurismoHD.do@HD]
   Turno (720p)   [Turno.cl@SD]
   TUTV (1080p)   [TUTV.us@SD]
-  TV A Folha (720p)   [TVAFolha.br@SD]
   TV Arta (720p)   [TVArta.xk@SD]
   TV Brusque (720p)   [TVBrusque.br@SD]
   TV Hispanic [Not 24/7]   [TVHispanic.us@SD]
   TV Jadran (720p) [Not 24/7]   [TVJadran.hr@SD]
   TV Natal (1080p)   [TVNatal.br@SD]
   TV Panou (720p) [Not 24/7]   [TVPanou.ht@SD]
-  TV Paraense (720p)   [TVParaense.br@HD]
   TV Peru Noticias (1080p)   [TVPeruNoticias.pe@SD]
   TV Punjab (720p) [Geo-blocked]   [TVPunjab.ca@SD]
   TV Quisqueya (720p)   [TVQuisqueya.us@SD]
-  TV Sim Cachoeiro (720p)   [TVSimCachoeiro.br@SD]
-  TV Sim Sao Mateus (720p)   [TVSimSaoMateus.br@SD]
   TV SUD (1080p) [Geo-blocked]   [TVSUD.ro@SD]
   TV13 Gujarati (480p)   [TV13Gujarati.in@SD]
   TV30 India (1080p)   [TV30India.in@SD]
