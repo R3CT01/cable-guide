@@ -1,7 +1,7 @@
-COVERAGE: 1091 of 2548 channels have a guide (43%)
+COVERAGE: 1091 of 2547 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     763 / 1522  50%
+  us     763 / 1521  50%
   in     177 / 302   59%
   fr      22 / 40    55%
   pk       1 / 32    3%
@@ -38,7 +38,7 @@ BY CATEGORY
   Legislative          2 / 92    2%
   Undefined           28 / 71    39%
   Kids                39 / 65    60%
-  Music               25 / 62    40%
+  Music               25 / 61    41%
   Education           16 / 59    27%
   Documentary         33 / 46    72%
   Comedy              28 / 42    67%
@@ -226,7 +226,7 @@ WITH GUIDE (1091)
   Bounce (720p)   [Bounce.us@SD]
   Bounce XL (1080p)   [BounceXL.us@SD]
   Brat TV (1080p)   [BratTV.us@SD]
-  Bravo (1080p)   [Bravo.us@East]
+  Bravo (United States) (720p)   [Bravo.us@East]
   BritBox Mysteries (1080p)   [BritBoxMysteries.us@SD]
   BSTV (India) (720p)   [BSTV.in@SD]
   BTV (Indonesia) (1080p)   [BTV.id@SD]
@@ -413,45 +413,45 @@ WITH GUIDE (1091)
   FNX KVCR-DT [Geo-blocked]   [FNX.us@KVCRDT]
   Food Network (United States) (720p)   [FoodNetwork.us@East]
   Forensic Files   [ForensicFiles.us@SD]
-  Fox (1080p)   [Fox.us@East]
+  Fox (United States) (1080p)   [Fox.us@East]
+  Fox (United States) KBSI (720p) [Not 24/7]   [Fox.us@KBSI]
+  Fox (United States) KCPQ (1080p)   [Fox.us@KCPQ]
+  Fox (United States) KDFW (1080p)   [Fox.us@KDFW]
+  Fox (United States) KMSP-TV (1080p) [Geo-blocked]   [Fox.us@KMSPTV]
+  Fox (United States) KRIV (1080p)   [Fox.us@KRIV]
+  Fox (United States) KSAZ-TV (1080p)   [Fox.us@KSAZTV]
+  Fox (United States) KSTU (1080p)   [Fox.us@KSTU]
+  Fox (United States) KTBC (1080p)   [Fox.us@KTBC]
+  Fox (United States) KTTV (1080p)   [Fox.us@KTTV]
+  Fox (United States) KVVU-TV (1080p) [Geo-blocked]   [Fox.us@KVVUTV]
+  Fox (United States) WAGA-TV (1080p)   [Fox.us@WAGATV]
+  Fox (United States) WALA-TV (1080p) [Geo-blocked]   [Fox.us@WALATV]
+  Fox (United States) WBRC (1080p) [Geo-blocked]   [Fox.us@WBRC]
+  Fox (United States) WDRB (1080p)   [Fox.us@WDRB]
+  Fox (United States) West (720p)   [Fox.us@West]
+  Fox (United States) WFTX-TV (720p)   [Fox.us@WFTXTV]
+  Fox (United States) WFXT (1080p) [Geo-blocked]   [Fox.us@WFXT]
+  Fox (United States) WHBQ-TV (1080p)   [Fox.us@WHBQTV]
+  Fox (United States) WHNS (1080p) [Geo-blocked]   [Fox.us@WHNS]
+  Fox (United States) WITI (1080p)   [Fox.us@WITI]
+  Fox (United States) WJBK (1080p)   [Fox.us@WJBK]
+  Fox (United States) WNYW (1080p)   [Fox.us@WNYW]
+  Fox (United States) WTTG (1080p)   [Fox.us@WTTG]
+  Fox (United States) WTVT (1080p)   [Fox.us@WTVT]
+  Fox (United States) WTXF-TV (1080p)   [Fox.us@WTXFTV]
+  Fox (United States) WVUE-DT (1080p) [Geo-blocked]   [Fox.us@WVUEDT]
+  Fox (United States) WXIX-TV (1080p) [Geo-blocked]   [Fox.us@WXIXTV]
+  Fox (United States) WXMI (1080p)   [Fox.us@WXMI]
+  Fox (United States) WXXV-TV (720p)   [Fox.us@WXXVTV]
   Fox Deportes (720p)   [FoxDeportes.us@SD]
-  Fox KBSI (720p) [Not 24/7]   [Fox.us@KBSI]
-  Fox KCPQ (1080p)   [Fox.us@KCPQ]
-  Fox KDFW (1080p)   [Fox.us@KDFW]
-  Fox KMSP-TV (1080p) [Geo-blocked]   [Fox.us@KMSPTV]
-  Fox KRIV (1080p)   [Fox.us@KRIV]
-  Fox KSAZ-TV (1080p)   [Fox.us@KSAZTV]
-  Fox KSTU (1080p)   [Fox.us@KSTU]
-  Fox KTBC (1080p)   [Fox.us@KTBC]
-  Fox KTTV (1080p)   [Fox.us@KTTV]
-  Fox KVVU-TV (1080p) [Geo-blocked]   [Fox.us@KVVUTV]
   Fox News Channel   [FoxNewsChannel.us@SD]
   Fox Soul (1080p)   [FoxSoul.us@SD]
   Fox Sports 2 (1080p)   [FoxSports2.us@HD]
   Fox Sports News (1080p)   [FoxSportsNews.au@SD]
-  Fox WAGA-TV (1080p)   [Fox.us@WAGATV]
-  Fox WALA-TV (1080p) [Geo-blocked]   [Fox.us@WALATV]
-  Fox WBRC (1080p) [Geo-blocked]   [Fox.us@WBRC]
-  Fox WDRB (1080p)   [Fox.us@WDRB]
   Fox Weather (1080p)   [FoxWeather.us@SD]
   Fox Weather KTVU (1080p)   [FoxWeather.us@KTVU]
   Fox Weather WFLD (1080p) [Geo-blocked]   [FoxWeather.us@WFLD]
   Fox Weather WOFL (1080p)   [FoxWeather.us@WOFL]
-  Fox West (720p)   [Fox.us@West]
-  Fox WFTX-TV (720p)   [Fox.us@WFTXTV]
-  Fox WFXT (1080p) [Geo-blocked]   [Fox.us@WFXT]
-  Fox WHBQ-TV (1080p)   [Fox.us@WHBQTV]
-  Fox WHNS (1080p) [Geo-blocked]   [Fox.us@WHNS]
-  Fox WITI (1080p)   [Fox.us@WITI]
-  Fox WJBK (1080p)   [Fox.us@WJBK]
-  Fox WNYW (1080p)   [Fox.us@WNYW]
-  Fox WTTG (1080p)   [Fox.us@WTTG]
-  Fox WTVT (1080p)   [Fox.us@WTVT]
-  Fox WTXF-TV (1080p)   [Fox.us@WTXFTV]
-  Fox WVUE-DT (1080p) [Geo-blocked]   [Fox.us@WVUEDT]
-  Fox WXIX-TV (1080p) [Geo-blocked]   [Fox.us@WXIXTV]
-  Fox WXMI (1080p)   [Fox.us@WXMI]
-  Fox WXXV-TV (720p)   [Fox.us@WXXVTV]
   France 24 (1080p)   [France24.fr@French]
   France 24 Arabic (1080p)   [France24.fr@Arabic]
   France 24 English (1080p)   [France24.fr@English]
@@ -1147,7 +1147,7 @@ WITH GUIDE (1091)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1457)
+NO GUIDE (1456)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -2199,7 +2199,6 @@ NO GUIDE (1457)
   PHXTV (720p)   [PHXTV.us@SD]
   Pingxiang TV News Channel (576p) [Not 24/7]   [PingxiangTVNewsChannel.cn@SD]
   Placid (1080p) [Not 24/7]   [Placid.us@EastHD]
-  Pleasant Programming (1080p)   [PleasantProgramming.us@HD]
   Plena TV (720p)   [PlenaTV.br@SD]
   Plus TV (720p) [Not 24/7]   [PlusTV.pa@SD]
   Pluto TV Cine Comedia (United States)   [PlutoTVCineComedia.us@US]
