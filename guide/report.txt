@@ -1,23 +1,23 @@
-COVERAGE: 1078 of 2552 channels have a guide (42%)
+COVERAGE: 1087 of 2552 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     752 / 1522  49%
+  us     763 / 1522  50%
   in     177 / 302   59%
-  fr      22 / 40    55%
+  fr      21 / 40    52%
   pk       1 / 32    3%
   es       1 / 26    4%
   ru       6 / 26    23%
   tr      15 / 26    58%
-  uk      13 / 25    52%
+  uk      14 / 25    56%
   cn       1 / 25    4%
-  br       3 / 22    14%
+  br       2 / 22    9%
   ua       3 / 21    14%
   it       5 / 20    25%
   do       1 / 18    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
   gr       5 / 14    36%
-  ar       0 / 14    0%
+  ar       2 / 14    14%
   cl       0 / 14    0%
   iq       1 / 14    7%
   pe       2 / 13    15%
@@ -29,32 +29,32 @@ BY COUNTRY (code: with guide / total)
 
 BY CATEGORY
   News               366 / 1091  34%
-  General            134 / 307   44%
-  Entertainment       84 / 148   57%
+  General            133 / 307   43%
+  Entertainment       87 / 148   59%
   Religious           22 / 143   15%
   Series             108 / 130   83%
-  Movies              85 / 127   67%
+  Movies              87 / 127   69%
   Sports              65 / 93    70%
   Legislative          2 / 92    2%
-  Undefined           27 / 71    38%
-  Kids                37 / 65    57%
-  Music               24 / 62    39%
+  Undefined           28 / 71    39%
+  Kids                39 / 65    60%
+  Music               25 / 62    40%
   Education           16 / 59    27%
-  Documentary         32 / 46    70%
-  Comedy              27 / 42    64%
+  Documentary         33 / 46    72%
+  Comedy              28 / 42    67%
   Culture              9 / 36    25%
-  Animation           14 / 35    40%
+  Animation           15 / 35    43%
   Classic             16 / 35    46%
   Lifestyle           12 / 28    43%
   Business             6 / 22    27%
   Shop                 7 / 19    37%
   Outdoor              7 / 17    41%
-  Cooking              8 / 15    53%
+  Cooking              9 / 15    60%
   Travel               6 / 14    43%
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1078)
+WITH GUIDE (1087)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -65,6 +65,7 @@ WITH GUIDE (1078)
   3TV (1080p) [Geo-blocked]   [3TV.us@KTVK]
   48 Hours (1080p)   [48Hours.us@US]
   50 Cent Action (720p)   [50CentAction.us@SD]
+  60 Days In by A&E (1080p)   [60DaysInbyAE.us@SD]
   70s Cinema   [70sCinema.us@SD]
   80s Rewind   [80sRewind.us@SD]
   90's Kids   [90sKids.us@SD]
@@ -120,7 +121,6 @@ WITH GUIDE (1078)
   ACL Cornhole TV (1080p)   [ACLCornholeTV.us@SD]
   Adult Swim (720p) [Not 24/7;Geo-blocked]   [AdultSwim.us@East]
   Adult Swim West (720p) [Not 24/7;Geo-blocked]   [AdultSwim.us@West]
-  Africa 24 (1080p)   [Africa24.fr@SD]
   AfroLandTV (1080p)   [AfroLandTV.us@SD]
   Al Araby TV 2 (1080p)   [AlArabyTV2.qa@SD]
   Al Jazeera (1080p)   [AlJazeera.qa@Arabic]
@@ -149,7 +149,6 @@ WITH GUIDE (1078)
   Are We There Yet? (1080p)   [AreWeThereYet.us@SD]
   Argus News (576p)   [ArgusNews.in@SD]
   Arirang TV (1080p)   [ArirangTV.kr@World]
-  Armenia 1 America (1080p)   [Armenia1.am@America]
   AS TV (Turkiye) (900p)   [ASTV.tr@SD]
   Asharq News (1080p)   [AsharqNews.sa@SD]
   Asian News (1080p)   [AsianNews.in@SD]
@@ -234,6 +233,7 @@ WITH GUIDE (1078)
   Cablenoticias (1080p)   [Cablenoticias.co@SD]
   Camp Spoopy (576p)   [CampSpoopy.us@SD]
   Canal N (1080p)   [CanalN.pe@SD]
+  Canela TV (1080p)   [CanelaTV.us@SD]
   Capital TV   [CapitalTV.pk@SD]
   Car Chase (720p)   [CarChase.us@SD]
   Cars.TV (720p)   [CarsTV.us@SD]
@@ -282,6 +282,7 @@ WITH GUIDE (1078)
   Channels 24   [Channels24.ng@SD]
   Chardikla Time TV (1080p)   [ChardiklaTimeTV.in@SD]
   Charge! (1080p)   [Charge.us@SD]
+  Cheddar News (1080p)   [CheddarNews.us@SD]
   Cine Adrenalina   [CineAdrenalina.us@SD]
   Cine Amor   [CineAmor.us@SD]
   Cine aventura   [Cineaventura.us@SD]
@@ -324,6 +325,8 @@ WITH GUIDE (1078)
   Comet (1080p)   [Comet.us@SD]
   Cooking Channel (720p)   [CookingChannel.us@SD]
   Cops   [Cops.us@SD]
+  Cosmos Tv   [CosmosTv.ar@HD]
+  Cosmos Tv SD   [CosmosTv.ar@SD]
   Court TV (1080p)   [CourtTV.us@SD]
   Create (1080p)   [Create.us@SD]
   Create WMPT (720p)   [Create.us@WMPT]
@@ -360,6 +363,7 @@ WITH GUIDE (1078)
   Documentary+ (1080p)   [DocumentaryPlus.us@US]
   Dog the Bounty Hunter (720p)   [DogtheBountyHunter.us@US]
   Don't Tell The Bride (1080p)   [DontTellTheBride.uk@SD]
+  Dove Channel (1080p)   [DoveChannel.us@SD]
   DraftKings Network (1080p)   [DraftKingsNetwork.us@SD]
   DW Arabic (1080p)   [DW.de@Arabic]
   DW English (1080p)   [DW.de@English]
@@ -368,9 +372,7 @@ WITH GUIDE (1078)
   DY 365 (360p)   [DY365.in@SD]
   Dynasty   [Dynasty.us@SD]
   E! East (1080p)   [E.us@East]
-  Echorouk News (1080p)   [EchoroukNews.dz@SD]
   Electric Now (1080p) [Geo-blocked]   [ElectricNow.us@SD]
-  Ennahar TV (1080p)   [EnnaharTV.dz@SD]
   ESPN (United States) (1080p)   [ESPN.us@SD]
   ESPN (United States) HD (720p)   [ESPN.us@HD]
   ESPN 2 (1080p)   [ESPN2.us@SD]
@@ -489,6 +491,7 @@ WITH GUIDE (1078)
   Hallmark Movies & More (1080p)   [HallmarkMoviesMore.us@SD]
   Hallmark Mystery (720p) [Geo-blocked]   [HallmarkMystery.us@East]
   Happy Days   [HappyDays.us@SD]
+  HappyKids (1080p)   [HappyKids.us@SD]
   Har Khabar (576p)   [HarKhabar.in@SD]
   Hasbro Legends (1080p) [Geo-blocked]   [HasbroLegends.us@SD]
   HauntTV (1080p)   [HauntTV.ca@SD]
@@ -504,6 +507,7 @@ WITH GUIDE (1078)
   HLN (1080p)   [HLN.us@SD]
   HNN 24x7 (576p)   [HNN24x7.in@SD]
   Hogan's Heroes   [HogansHeroes.us@SD]
+  HollyWire (720p)   [HollyWire.us@SD]
   Home.Made.Nation (1080p)   [HomeMadeNation.us@SD]
   Homeful US (1080p)   [Homeful.ca@US]
   Hornbill TV (576p)   [HornbillTV.in@SD]
@@ -511,6 +515,7 @@ WITH GUIDE (1078)
   HSN (1080p)   [HSN.us@East]
   HSN West (720p)   [HSN.us@West]
   HSN2 (720p)   [HSN2.us@SD]
+  Hungry (720p)   [Hungry.us@SD]
   I Love Lucy   [ILoveLucy.us@SD]
   I News (1080p)   [INews.iq@SD]
   IBC 24 (1080p)   [IBC24.in@SD]
@@ -602,6 +607,7 @@ WITH GUIDE (1078)
   Love & Hip Hop   [LoveHipHop.us@SD]
   Love Pets (1080p)   [LovePets.ca@US]
   Love Thy Neighbor (1080p) [Geo-blocked]   [LoveThyNeighbor.us@SD]
+  Lucky Dog (720p)   [LuckyDog.us@SD]
   M Nadu TV (576p)   [MNaduTV.in@SD]
   M1 (Hungary) HD   [M1.hu@HD]
   Made In Hollywood (720p)   [MadeInHollywood.us@SD]
@@ -644,6 +650,7 @@ WITH GUIDE (1078)
   Movies! KPVM-LD (480p)   [Movies.us@KPVMLD]
   MovieSphere (1080p)   [MovieSphere.us@US]
   MovieSphere Gold WFXT (1080p)   [MovieSphereGold.us@WFXT]
+  Mr Bean Animated (1080p)   [MrBeanAnimated.uk@English]
   MS NOW (432p)   [MSNOW.us@SD]
   MST3K (1080p)   [MST3K.us@US]
   MTV (United States) (1080p)   [MTV.us@East]
@@ -653,6 +660,7 @@ WITH GUIDE (1078)
   MTV Pluto TV   [MTVPlutoTV.us@US]
   MTV Spankin' New (1080p)   [MTVSpankinNew.us@US]
   Munsif TV (1080p)   [MunsifTV.in@SD]
+  Mystery Science Theater 3000 (1080p)   [MysteryScienceTheater3000.us@SD]
   MyTime Movie Network East (1080p)   [MyTimeMovieNetworkEast.us@SD]
   Naftemporiki TV (1080p)   [NaftemporikiTV.gr@HD]
   Naruto (1080p)   [Naruto.us@US]
@@ -865,7 +873,6 @@ WITH GUIDE (1078)
   Real America's Voice KPVM-LD (1080p)   [RealAmericasVoice.us@KPVMLD]
   Real Wild (1080p)   [RealWild.uk@SD]
   Recipe.TV (720p)   [RecipeTV.us@SD]
-  Record News (720p)   [RecordNews.br@SD]
   Reelz Famous & Infamous (1080p)   [ReelzFamousInfamous.us@HD]
   Reporter (720p)   [Reporter.ua@SD]
   Reporter TV (576p)   [ReporterTV.in@SD]
@@ -896,6 +903,7 @@ WITH GUIDE (1078)
   Sakshi TV (1080p)   [SakshiTV.in@SD]
   Salaam TV (720p)   [SalaamTV.in@SD]
   Salem News Channel (1080p)   [SalemNewsChannel.us@SD]
+  Samsung Wildlife (720p) [Geo-blocked]   [SamsungWildlife.us@SD]
   Sandesh News (1080p)   [SandeshNews.in@SD]
   Sanjha TV (1080p)   [SanjhaTV.in@SD]
   Sathiyam TV (576p)   [SathiyamTV.in@SD]
@@ -935,6 +943,7 @@ WITH GUIDE (1078)
   Starz Edge (480p)   [StarzEdge.us@East]
   Starz Encore (1080p)   [StarzEncore.us@East]
   Starz West (720p)   [Starz.us@West]
+  Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
   Stories by AMC (1080p)   [StoriesbyAMC.us@SD]
   Story Television KPVM-LD (480p)   [StoryTelevision.us@KPVMLD]
   Story Television WCIU-TV   [StoryTelevision.us@WCIUTV]
@@ -1134,7 +1143,7 @@ WITH GUIDE (1078)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1474)
+NO GUIDE (1465)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1175,7 +1184,6 @@ NO GUIDE (1474)
   4Dmas Noticias TV (1080p) [Not 24/7]   [4DmasNoticiasTV.py@SD]
   4TV News (576p)   [4TVNews.in@SD]
   6 TV Telugu (576p)   [6TVTelugu.in@SD]
-  60 Days In by A&E (1080p)   [60DaysInbyAE.us@SD]
   6PR (1080p)   [6PR.au@SD]
   7 Info (1080p)   [7Info.ci@SD]
   7 News (720p)   [7News.pk@SD]
@@ -1247,6 +1255,7 @@ NO GUIDE (1474)
   Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]   [AdultSwimYourPrettyFaceIsGoingToHell.us@SD]
   Advocate Broadcasting Network   [AdvocateBroadcastingNetwork.ng@SD]
   Afghanistan International (720p)   [AfghanistanInternational.uk@SD]
+  Africa 24 (1080p)   [Africa24.fr@SD]
   Africa 24 English (1080p)   [Africa24English.fr@SD]
   Africa 24 Sport (1080p)   [Africa24Sport.fr@SD]
   Africanews English (720p)   [AfricanewsEnglish.fr@SD]
@@ -1345,6 +1354,7 @@ NO GUIDE (1474)
   ARB 24   [ARB24.az@SD]
   Arirang TV Korea (1080p)   [ArirangTV.kr@Korea]
   Arirang TV UN (1080p)   [ArirangTV.kr@UN]
+  Armenia 1 America (1080p)   [Armenia1.am@America]
   Army TV (1080p)   [ArmyTV.ua@SD]
   ARTFLIX Movie Classics (720p)   [ARTFLIXMovieClassics.us@SD]
   ARTN TV (1080p) [Not 24/7]   [ARTNTV.us@SD]
@@ -1463,7 +1473,6 @@ NO GUIDE (1474)
   Canal PyC (720p)   [CanalPyC.co@SD]
   Canal Sur Noticias   [CanalSurNoticias.es@SD]
   Canal TDC   [CanalTDC.ar@SD]
-  Canela TV (1080p)   [CanelaTV.us@SD]
   Capital City Connection Montgomery (1080p) [Not 24/7]   [CapitalCityConnectionMontgomery.us@SD]
   Carivision (1080p) [Geo-blocked]   [Carivision.do@SD]
   Catamarca TV (720p)   [CatamarcaTV.ar@SD]
@@ -1502,7 +1511,6 @@ NO GUIDE (1474)
   Channels TV   [ChannelsTV.ng@SD]
   Chardikla Gurbaani TV (1080p)   [ChardiklaGurbaaniTV.in@SD]
   Chardikla Time TV North America (1080p)   [ChardiklaTimeTVNorthAmerica.in@SD]
-  Cheddar News (1080p)   [CheddarNews.us@SD]
   Cheers + Frasier   [CheersPlusFrasier.us@SD]
   Chef Champion (720p) [Not 24/7]   [ChefChampion.us@SD]
   Chef Roc Show (720p) [Not 24/7]   [ChefRocShow.us@SD]
@@ -1574,8 +1582,6 @@ NO GUIDE (1474)
   Cooking Panda (576p)   [CookingPanda.us@SD]
   Corfu Channel (720p)   [CorfuChannel.gr@SD]
   Cornerstone TV (720p)   [CornerstoneTV.us@SD]
-  Cosmos Tv   [CosmosTv.ar@HD]
-  Cosmos Tv SD   [CosmosTv.ar@SD]
   COStv (1080p)   [COStv.us@SD]
   CP24 (576p)   [CP24.ca@SD]
   CreaTV Channel 15 (720p)   [CreaTVChannel15.us@SD]
@@ -1637,7 +1643,6 @@ NO GUIDE (1474)
   Dong Nai TV 1 (1080p)   [DongNaiTV1.vn@SD]
   Dongguan Comprehensive News Channel   [DongguanComprehensiveNewsChannel.cn@SD]
   Dotto TV (1080p)   [DottoTV.ro@SD]
-  Dove Channel (1080p)   [DoveChannel.us@SD]
   Dr. Gene Scott (1080p)   [DrGeneScott.us@SD]
   Dry Bar Comedy+ (720p)   [DryBarComedyPlus.us@SD]
   Duck Hunting TV (1080p)   [DuckHuntingTV.us@SD]
@@ -1657,6 +1662,7 @@ NO GUIDE (1474)
   Ebony TV by Lionsgate (1080p) [Geo-blocked]   [EbonyTVbyLionsgate.us@SD]
   EBS Cinema (720p)   [EBSCinema.us@SD]
   EBS Musika (720p)   [EBSMusika.us@SD]
+  Echorouk News (1080p)   [EchoroukNews.dz@SD]
   Ecotel TV (720p)   [EcotelTV.ec@SD]
   Egnatia TV (576p)   [EgnatiaTV.gr@SD]
   Ekamra Bharat Odia (400p)   [EkamraBharatOdia.in@SD]
@@ -1671,6 +1677,7 @@ NO GUIDE (1474)
   Elbeshara GTV (1080p) [Not 24/7]   [ElbesharaGTV.us@SD]
   Elevation Church Network (1080p)   [ElevationChurchNetwork.us@HD]
   Elyssa TV (1080p)   [ElyssaTV.tn@HD]
+  Ennahar TV (1080p)   [EnnaharTV.dz@SD]
   Entertainment Tonight (1080p)   [EntertainmentTonight.us@SD]
   EntrepreneurTV (720p)   [EntrepreneurTV.us@SD]
   ERT News HD (1080p)   [ERTNews.gr@HD]
@@ -1780,7 +1787,6 @@ NO GUIDE (1474)
   Haiti News Channel (1080p) [Not 24/7]   [HaitiNewsChannel.ht@SD]
   Halab Today TV (1080p)   [HalabTodayTV.sy@SD]
   Hamdard TV (1080p)   [HamdardTV.ca@SD]
-  HappyKids (1080p)   [HappyKids.us@SD]
   Harbin Comprehensive News Channel   [HarbinComprehensiveNewsChannel.cn@SD]
   Harmony Gospel Music TV (1080p)   [HarmonyGospelMusicTV.us@SD]
   HarPal Geo (360p)   [HarPalGeo.pk@SD]
@@ -1806,7 +1812,6 @@ NO GUIDE (1474)
   Hmong Star TV (720p) [Not 24/7]   [HmongStarTV.us@SD]
   Hmong TV Network (720p)   [HmongTVNetwork.us@SD]
   HMTV (India) (720p)   [HMTV.in@SD]
-  HollyWire (720p)   [HollyWire.us@SD]
   Hope Channel Inter-America (1080p)   [HopeChannelInterAmerica.us@SD]
   Hope Channel Inter-America English (1080p)   [HopeChannelInterAmericaEnglish.us@SD]
   Hope Channel International (1080p)   [HopeChannelInternational.us@SD]
@@ -1822,7 +1827,6 @@ NO GUIDE (1474)
   Huma Betang TV (720p) [Not 24/7]   [HumaBetangTV.id@SD]
   Humor Mill (1080p)   [HumorMill.us@SD]
   Hunan News Channel [Geo-blocked]   [HunanNewsChannel.cn@SD]
-  Hungry (720p)   [Hungry.us@SD]
   I-UA.tv (1080p)   [IUAtv.ua@SD]
   i24NEWS Arabic (1080p)   [i24NEWSArabic.il@SD]
   i24NEWS English World (1080p)   [i24NEWSEnglishWorld.il@SD]
@@ -1959,7 +1963,6 @@ NO GUIDE (1474)
   LRT Radijas (1080p)   [LRTRadijas.lt@SD]
   LuaLua TV (1080p)   [LuaLuaTV.uk@SD]
   Lucas & Friends   [LucasFriends.us@SD]
-  Lucky Dog (720p)   [LuckyDog.us@SD]
   M News (1080p)   [MNews.pk@SD]
   M-Net Info   [MNetInfo.mk@SD]
   M95 Television Marbella (1080p) [Not 24/7]   [M95TelevisionMarbella.es@SD]
@@ -2033,7 +2036,6 @@ NO GUIDE (1474)
   Monroe Community Media Public Access Channel (1080p)   [MonroeCommunityMediaPublicAccessChannel.us@SD]
   Monroe County TV (1080p)   [MonroeCountyTV.us@SD]
   Montgomery Channel (1080p)   [MontgomeryChannel.us@SD]
-  Mr Bean Animated (1080p)   [MrBeanAnimated.uk@English]
   MRTV News   [MRTVNews.mm@SD]
   MRVTV Channel 44 (720p)   [MRVTVChannel44.us@SD]
   MRVTV Channel 45 (720p)   [MRVTVChannel45.us@SD]
@@ -2044,7 +2046,6 @@ NO GUIDE (1474)
   Multivision Federal   [MultivisionFederal.ar@SD]
   Muslim Network TV   [MuslimNetworkTV.us@SD]
   MyDestination.TV (720p)   [MyDestinationTV.us@SD]
-  Mystery Science Theater 3000 (1080p)   [MysteryScienceTheater3000.us@SD]
   Nabaa TV (720p) [Not 24/7]   [NabaaTV.lb@SD]
   Nablus TV (720p) [Not 24/7]   [NablusTV.ps@SD]
   Nachrichten 360 (1080p) [Geo-blocked]   [Nachrichten360.de@HD]
@@ -2271,6 +2272,7 @@ NO GUIDE (1474)
   Real Life Network (1080p)   [RealLifeNetwork.us@HD]
   Real News Kerala (1080p) [Not 24/7]   [RealNewsKerala.in@SD]
   Realitatea TV (406p)   [RealitateaTV.md@SD]
+  Record News (720p)   [RecordNews.br@SD]
   Red Apple 21 (480p) [Not 24/7]   [RedApple21.us@SD]
   Red Bull TV US (1080p)   [RedBullTV.at@US]
   Red TV Lebanon (1080p)   [RedTVLebanon.lb@HD]
@@ -2322,7 +2324,6 @@ NO GUIDE (1474)
   Sahana News (576p)   [SahanaNews.in@SD]
   Sahara 24 (1080p)   [Sahara24.mr@HD]
   Samachar Plus 24x7 (576p)   [SamacharPlus24x7.in@SD]
-  Samsung Wildlife (720p) [Geo-blocked]   [SamsungWildlife.us@SD]
   Sanskar USA (1080p)   [SanskarUSA.in@SD]
   SBT News (720p)   [SBTNews.br@SD]
   SC Currents (1080p)   [SCCurrents.us@SD]
@@ -2380,7 +2381,6 @@ NO GUIDE (1474)
   Starz Encore Spanish (720p)   [StarzEncoreSpanish.us@East]
   Starz Kids & Family (1080p)   [StarzKidsFamily.us@East]
   Sterk TV (1080p)   [SterkTV.be@SD]
-  Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
   Stryk TV (1080p)   [StrykTV.us@HD]
   STZ TV (1080p)   [STZTV.br@SD]
   Suara Surabaya Visual Radio (720p)   [SuaraSurabayaVisualRadio.id@Surabaya]
