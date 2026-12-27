@@ -1,10 +1,9 @@
-COVERAGE: 1088 of 2549 channels have a guide (43%)
+COVERAGE: 1088 of 2535 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     764 / 1523  50%
+  us     764 / 1522  50%
   in     177 / 302   59%
   fr      21 / 40    52%
-  pk       1 / 32    3%
   es       1 / 26    4%
   tr      15 / 26    58%
   uk      14 / 25    56%
@@ -13,6 +12,7 @@ BY COUNTRY (code: with guide / total)
   br       2 / 22    9%
   ua       3 / 21    14%
   it       5 / 20    25%
+  pk       1 / 19    5%
   do       1 / 18    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
@@ -28,10 +28,10 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               366 / 1088  34%
+  News               366 / 1075  34%
   General            134 / 308   44%
   Entertainment       87 / 147   59%
-  Religious           22 / 143   15%
+  Religious           22 / 142   15%
   Series             108 / 130   83%
   Movies              87 / 127   69%
   Sports              65 / 93    70%
@@ -1144,7 +1144,7 @@ WITH GUIDE (1088)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1461)
+NO GUIDE (1447)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1191,10 +1191,8 @@ NO GUIDE (1461)
   A2 CNN (1080p)   [A2CNN.al@SD]
   A24 (720p)   [A24.ar@SD]
   A24 Paraguay (1080p)   [A24Paraguay.py@SD]
-  Aaj News (576p)   [AajNews.pk@SD]
   Aastha International (576p)   [AasthaInternational.in@SD]
   Abante News TV (1080p)   [AbanteNewsTV.ph@HD]
-  Abb Takk (576p)   [AbbTakk.pk@SD]
   ABC (1080p)   [ABC.us@East]
   ABC News (Australia) (720p)   [ABCNews.au@Sydney]
   ABC News (India) (1080p)   [ABCNews.in@SD]
@@ -1215,7 +1213,7 @@ NO GUIDE (1461)
   ABN Andhra Jyoti (1080p)   [ABNAndhraJyoti.in@SD]
   ABN Bible Movies Channel (720p)   [ABNBibleMoviesChannel.us@SD]
   ABN China (720p)   [ABNChina.us@SD]
-  ABN News (1080p)   [ABNNews.pk@SD]
+  ABN News (360p)   [ABNNews.pk@SD]
   ABN TV India (540p)   [ABNTVIndia.us@SD]
   ABN Urdu (540p)   [ABNUrdu.us@SD]
   Absolute Reality by WE TV (1080p)   [AbsoluteRealitybyWETV.us@SD]
@@ -1681,7 +1679,6 @@ NO GUIDE (1461)
   ERT News HD (1080p)   [ERTNews.gr@HD]
   ES.TV (720p)   [ESTV.us@SD]
   Escambia County TV (720p)   [EscambiaCountyTV.us@SD]
-  ESNE TV (720p)   [ESNETV.us@SD]
   Espace TV (1080p)   [EspaceTV.gn@SD]
   Espreso TV (1080p)   [EspresoTV.ua@SD]
   Etna Espresso Channel (720p)   [EtnaEspressoChannel.it@SD]
@@ -1821,7 +1818,6 @@ NO GUIDE (1461)
   HTV 1 Houston Television (720p)   [HTV1HoustonTelevision.us@SD]
   HTV 2 Houston Television (720p)   [HTV2HoustonTelevision.us@SD]
   HTV9 (1080p)   [HTV9.vn@SD]
-  Hum News   [HumNews.pk@SD]
   Huma Betang TV (720p) [Not 24/7]   [HumaBetangTV.id@SD]
   Humor Mill (1080p)   [HumorMill.us@SD]
   Hunan News Channel [Geo-blocked]   [HunanNewsChannel.cn@SD]
@@ -1885,7 +1881,6 @@ NO GUIDE (1461)
   KOCT Channel 18 (720p)   [KOCTChannel18.us@SD]
   KOCT Channel 19 (720p)   [KOCTChannel19.us@SD]
   Kohavision   [Kohavision.xk@SD]
-  Kohenoor News (576p)   [KohenoorNews.pk@SD]
   Kolalnas TV   [KolalnasTV.ps@SD]
   Kompas TV [Geo-blocked]   [KompasTV.id@SD]
   Krik-TV (1080p)   [KrikTV.ru@SD]
@@ -1904,7 +1899,6 @@ NO GUIDE (1461)
   LaC News 24 (720p)   [LaCNews24.it@SD]
   Lacrosse TV (720p)   [LacrosseTV.us@SD]
   Lahore News (720p) [Not 24/7]   [LahoreNews.pk@SD]
-  Lahore Rang (1080p)   [LahoreRang.pk@SD]
   Lake Havasu City 4 (360p)   [LakeHavasuCity4.us@SD]
   LakeFront TV (720p)   [LakeFrontTV.us@SD]
   Lakewood Channel 8 (720p)   [LakewoodChannel8.us@SD]
@@ -1977,7 +1971,7 @@ NO GUIDE (1461)
   Martin County TV (720p)   [MartinCountyTV.us@SD]
   Mas adrenalina   [Masadrenalina.us@SD]
   Mas Noticias Television (720p)   [MasNoticiasTelevision.hn@SD]
-  Mashriq TV (576p)   [MashriqTV.pk@SD]
+  Mashriq TV   [MashriqTV.pk@SD]
   Maxcine (720p)   [Maxcine.us@HD]
   Maxcine 2 (720p)   [Maxcine2.us@HD]
   Maxcine Comedy (720p)   [MaxcineComedy.us@HD]
@@ -2006,7 +2000,6 @@ NO GUIDE (1461)
   Mereja TV   [MerejaTV.et@SD]
   Merit Street (1080p)   [MeritStreet.us@SD]
   Metaleitor TV   [MetaleitorTV.us@SD]
-  Metro1 News (576p)   [Metro1News.pk@SD]
   MeTV   [MeTV.us@SD]
   Mh 1 News (576p)   [Mh1News.in@SD]
   Midpen Media Center Channel 26 (720p)   [MidpenMediaCenterChannel26.us@SD]
@@ -2152,7 +2145,6 @@ NO GUIDE (1461)
   Olelo 55 (720p)   [Olelo55.us@SD]
   Oman TV Mubashir (1080p)   [OmanTVMubashir.om@SD]
   Omid e Iran TV   [OmideIranTV.us@SD]
-  ON News HD (576p)   [ONNewsHD.pk@SD]
   Onda Valencia TV (720p)   [OndaValenciaTV.es@SD]
   Onkar News (1080p)   [OnkarNews.in@SD]
   Online TV Nusantara (720p) [Not 24/7]   [OnlineTVNusantara.id@SD]
@@ -2240,8 +2232,6 @@ NO GUIDE (1461)
   PSN Canal 45.2 (288p)   [PSNCanal452.mx@SD]
   PTL TV Network (1080p)   [PTLTVNetwork.us@SD]
   PTV (Ukraine) (720p)   [PTV.ua@SD]
-  PTV News (1080p)   [PTVNews.pk@SD]
-  Public News (1080p)   [PublicNews.pk@SD]
   Pulse 24 (1080p)   [Pulse24.in@SD]
   Puranoticia TV (720p)   [PuranoticiaTV.cl@SD]
   Pure Flix TV (1080p) [Geo-blocked]   [PureFlixTV.us@SD]
@@ -2293,7 +2283,6 @@ NO GUIDE (1461)
   RNN DOS (1080p)   [RNN.do@DOS]
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
-  Roze News (576p)   [RozeNews.pk@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
@@ -2333,7 +2322,7 @@ NO GUIDE (1461)
   Scottsdale Channel 11   [ScottsdaleChannel11.us@SD]
   Screen Dreams (720p)   [ScreenDreams.us@SD]
   SCVTV (1080p)   [SCVTV.us@SD]
-  Semillitas TV (1080p)   [SemillitasTV.us@SD]
+  Semillitas TV (576p)   [SemillitasTV.us@SD]
   Seraj TV (1080i)   [SerajTV.ps@SD]
   SET News (1080p) [Geo-blocked]   [SETNews.tw@SD]
   SF Commons 29 (480p)   [SFCommons29.us@SD]
@@ -2350,7 +2339,6 @@ NO GUIDE (1461)
   Shuozhou News Comprehensive Channel   [ShuozhouNewsComprehensiveChannel.cn@SD]
   SIC Noticias (1080p) [Geo-blocked]   [SICNoticias.pt@SD]
   Silverbird News 24 (1080p)   [SilverbirdNews24.ng@SD]
-  Sindh TV News (1080p)   [SindhTVNews.pk@SD]
   SK 1 (720p)   [SK1.ua@SD]
   Skwad Play (1080p)   [SkwadPlay.us@SD]
   Sky News Arabia Vertical (1080p)   [SkyNewsArabiaVertical.ae@HD]
@@ -2385,7 +2373,6 @@ NO GUIDE (1461)
   Suceso TV (720p) [Not 24/7]   [SucesoTV.py@SD]
   Such TV (1080p)   [SuchTV.pk@SD]
   SUMtv English (1080p)   [SUMtvEnglish.us@SD]
-  Suno News HD (1080p)   [SunoNewsHD.pk@SD]
   SunuLabel TV (480p) [Not 24/7]   [SunuLabelTV.sn@SD]
   Super Express TV (1080p)   [SuperExpressTV.pl@FAST]
   Swamiji TV American (1080p) [Not 24/7]   [SwamijiTVAmerican.at@SD]
@@ -2566,7 +2553,6 @@ NO GUIDE (1461)
   Voice of Lebanon (1080p)   [VoiceofLebanon.lb@SD]
   Vouli TV (1080p) [Not 24/7]   [VouliTV.cy@SD]
   VSCTV (1080p)   [VSCTV.us@SD]
-  VSH News (576p)   [VSHNews.pk@SD]
   VSiN (720p)   [VSiN.us@SD]
   W14DK-D 14.1 (720p)   [W14DKD141.us@HD]
   W14DK-D 14.2 (720p)   [W14DKD142.us@SD]
