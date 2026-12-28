@@ -1,4 +1,4 @@
-COVERAGE: 1063 of 2499 channels have a guide (43%)
+COVERAGE: 1064 of 2498 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     741 / 1495  50%
@@ -6,7 +6,7 @@ BY COUNTRY (code: with guide / total)
   fr      21 / 40    52%
   es       1 / 26    4%
   tr      15 / 26    58%
-  ru       5 / 25    20%
+  ru       6 / 25    24%
   cn       1 / 25    4%
   uk      14 / 24    58%
   br       2 / 22    9%
@@ -16,10 +16,10 @@ BY COUNTRY (code: with guide / total)
   do       1 / 18    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
-  iq       1 / 15    7%
   gr       5 / 14    36%
   ar       2 / 14    14%
   cl       0 / 14    0%
+  iq       1 / 14    7%
   pe       2 / 13    15%
   de       7 / 11    64%
   qa       3 / 10    30%
@@ -28,9 +28,9 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               363 / 1063  34%
+  News               364 / 1063  34%
   General            134 / 308   44%
-  Religious           22 / 143   15%
+  Religious           22 / 142   15%
   Entertainment       84 / 142   59%
   Series             107 / 129   83%
   Movies              81 / 121   67%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1063)
+WITH GUIDE (1064)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -348,7 +348,7 @@ WITH GUIDE (1063)
   Destination America (720p)   [DestinationAmerica.us@SD]
   Digi 24 (720p)   [Digi24.ro@SD]
   Discovery Channel (United States) (1080p)   [DiscoveryChannel.us@East]
-  Discovery Science (1080p)   [DiscoveryScience.us@SD]
+  Discovery Science (United States) (1080p)   [DiscoveryScience.us@SD]
   Discovery Turbo (United States) (720p)   [DiscoveryTurbo.us@SD]
   Disney Channel (United States) (720p) [Geo-blocked]   [DisneyChannel.us@East]
   Disney Junior (United States) (720p)   [DisneyJunior.us@East]
@@ -879,6 +879,7 @@ WITH GUIDE (1063)
   Roar WTVF (1080p)   [Roar.us@WTVF]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
+  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT HD (1080p)   [RT.ru@HD]
   RTR-Planeta US (720p) [Geo-blocked]   [RTRPlaneta.ru@US]
   Russia-24 (1080p)   [Russia24.ru@SD]
@@ -1093,7 +1094,7 @@ WITH GUIDE (1063)
   WLMB (1080p)   [WLMB.us@SD]
   Women's Sports Network (1080p)   [WomensSportsNetwork.us@SD]
   World Channel (1080p)   [WorldChannel.us@SD]
-  World Channel KOCE-TV   [WorldChannel.us@KOCETV]
+  World Channel KOCE-TV (720p)   [WorldChannel.us@KOCETV]
   World Channel WGTV (1080p)   [WorldChannel.us@WGTV]
   World Poker Tour (1080p)   [WorldPokerTour.us@US]
   WPLG 10.1 (720p)   [WPLG101.us@HD]
@@ -1119,7 +1120,7 @@ WITH GUIDE (1063)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1436)
+NO GUIDE (1434)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1795,7 +1796,6 @@ NO GUIDE (1436)
   i24NEWS Hebrew (1080p)   [i24NEWSHebrew.il@SD]
   ICN Digital   [ICNDigital.hn@SD]
   ICONE TV (1080p)   [ICONETV.bj@SD]
-  Imam Hussein TV 3 (1080p)   [ImamHusseinTV3.iq@SD]
   Iman TV (480p)   [ImanTV.us@SD]
   IN 24 News (1080p)   [IN24News.in@SD]
   In the Kitchen (720p)   [IntheKitchen.us@SD]
@@ -2249,7 +2249,6 @@ NO GUIDE (1436)
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
-  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
   RT en Espanol (1080p)   [RTenEspanol.ru@SD]
