@@ -1,26 +1,26 @@
-COVERAGE: 1064 of 2498 channels have a guide (43%)
+COVERAGE: 1068 of 2501 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     741 / 1495  50%
+  us     740 / 1495  49%
   in     177 / 302   59%
-  fr      21 / 40    52%
+  fr      22 / 40    55%
   es       1 / 26    4%
   tr      15 / 26    58%
   ru       6 / 25    24%
   cn       1 / 25    4%
   uk      14 / 24    58%
-  br       2 / 22    9%
+  br       3 / 22    14%
+  pk       2 / 21    10%
   ua       3 / 21    14%
   it       5 / 20    25%
-  pk       1 / 19    5%
   do       1 / 18    6%
   ro       9 / 17    53%
   ca       6 / 16    38%
+  iq       1 / 15    7%
   gr       5 / 14    36%
   ar       2 / 14    14%
   cl       0 / 14    0%
-  iq       1 / 14    7%
-  pe       2 / 13    15%
+  pe       3 / 13    23%
   de       7 / 11    64%
   qa       3 / 10    30%
   id       3 / 10    30%
@@ -28,14 +28,14 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               364 / 1063  34%
-  General            134 / 308   44%
-  Religious           22 / 142   15%
+  News               368 / 1065  35%
+  General            135 / 308   44%
+  Religious           22 / 143   15%
   Entertainment       84 / 142   59%
   Series             107 / 129   83%
   Movies              81 / 121   67%
   Legislative          2 / 92    2%
-  Sports              57 / 83    69%
+  Sports              56 / 83    67%
   Undefined           28 / 71    39%
   Kids                39 / 65    60%
   Music               25 / 62    40%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 10    60%
   Weather              8 / 10    80%
 
-WITH GUIDE (1064)
+WITH GUIDE (1068)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -120,6 +120,7 @@ WITH GUIDE (1064)
   ACL Cornhole TV (1080p)   [ACLCornholeTV.us@SD]
   Adult Swim (720p) [Not 24/7;Geo-blocked]   [AdultSwim.us@East]
   Adult Swim West (720p) [Not 24/7;Geo-blocked]   [AdultSwim.us@West]
+  Africa 24 (1080p)   [Africa24.fr@SD]
   AfroLandTV (1080p)   [AfroLandTV.us@SD]
   Al Araby TV 2 (1080p)   [AlArabyTV2.qa@SD]
   Al Jazeera (1080p)   [AlJazeera.qa@Arabic]
@@ -146,6 +147,7 @@ WITH GUIDE (1064)
   Are We There Yet? (1080p)   [AreWeThereYet.us@SD]
   Argus News (576p)   [ArgusNews.in@SD]
   Arirang TV (1080p)   [ArirangTV.kr@World]
+  Armenia 1 America (1080p)   [Armenia1.am@America]
   AS TV (Turkiye) (900p)   [ASTV.tr@SD]
   Asharq News (1080p)   [AsharqNews.sa@SD]
   Asian News (1080p)   [AsianNews.in@SD]
@@ -418,7 +420,6 @@ WITH GUIDE (1064)
   Fox KVVU-TV (1080p) [Geo-blocked]   [Fox.us@KVVUTV]
   Fox News Channel   [FoxNewsChannel.us@SD]
   Fox Soul (1080p)   [FoxSoul.us@SD]
-  Fox Sports 2 (1080p)   [FoxSports2.us@HD]
   Fox Sports News (1080p)   [FoxSportsNews.au@SD]
   Fox WAGA-TV (1080p)   [Fox.us@WAGATV]
   Fox WALA-TV (1080p) [Geo-blocked]   [Fox.us@WALATV]
@@ -465,6 +466,7 @@ WITH GUIDE (1064)
   Garfield and Friends   [GarfieldandFriends.us@US]
   GB News (1080p)   [GBNews.uk@SD]
   GEB Network KBPX-LD (1080p)   [GEBNetwork.us@KBPXLD]
+  Geo News (720p)   [GeoNews.pk@SD]
   God's Learning Channel KPCB-DT (480p)   [GodsLearningChannel.us@KPCBDT]
   Golf Channel (United States) (576p)   [GolfChannel.us@SD]
   Good News Today (1080p)   [GoodNewsToday.in@SD]
@@ -654,7 +656,7 @@ WITH GUIDE (1064)
   Naftemporiki TV (1080p)   [NaftemporikiTV.gr@HD]
   Naruto (1080p)   [Naruto.us@US]
   Nash Bridges (720p)   [NashBridges.us@SD]
-  National Geographic (United States) (720p)   [NationalGeographic.us@East]
+  National Geographic (United States) (1080p)   [NationalGeographic.us@East]
   National Geographic Wild (United States) (1080p)   [NationalGeographicWild.us@East]
   Naxatra News Hindi (576p)   [NaxatraNewsHindi.in@SD]
   NBA TV (720p)   [NBATV.us@SD]
@@ -765,6 +767,7 @@ WITH GUIDE (1064)
   Paramount Movie Channel   [ParamountMovieChannel.us@SD]
   Paramount Network (United States) (1080p)   [ParamountNetwork.us@East]
   Paramount+ Picks   [ParamountPlusPicks.us@SD]
+  PBO (1080p)   [PBO.pe@SD]
   PBR RidePass (720p)   [PBRRidePass.us@SD]
   PBS Antiques Roadshow (1080p)   [PBSAntiquesRoadshow.us@SD]
   PBS KCET   [PBS.us@KCET]
@@ -859,6 +862,7 @@ WITH GUIDE (1064)
   Real America's Voice KPVM-LD (1080p)   [RealAmericasVoice.us@KPVMLD]
   Real Wild (1080p)   [RealWild.uk@SD]
   Recipe.TV (720p)   [RecipeTV.us@SD]
+  Record News (720p)   [RecordNews.br@SD]
   Reelz Famous & Infamous (1080p)   [ReelzFamousInfamous.us@HD]
   Reporter (720p)   [Reporter.ua@SD]
   Reporter TV (576p)   [ReporterTV.in@SD]
@@ -1120,7 +1124,7 @@ WITH GUIDE (1064)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1434)
+NO GUIDE (1433)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1227,7 +1231,6 @@ NO GUIDE (1434)
   Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]   [AdultSwimYourPrettyFaceIsGoingToHell.us@SD]
   Advocate Broadcasting Network   [AdvocateBroadcastingNetwork.ng@SD]
   Afghanistan International (720p)   [AfghanistanInternational.uk@SD]
-  Africa 24 (1080p)   [Africa24.fr@SD]
   Africa 24 English (1080p)   [Africa24English.fr@SD]
   Africa 24 Sport (1080p)   [Africa24Sport.fr@SD]
   Africanews English (720p)   [AfricanewsEnglish.fr@SD]
@@ -1323,11 +1326,10 @@ NO GUIDE (1434)
   ARB 24   [ARB24.az@SD]
   Arirang TV Korea (1080p)   [ArirangTV.kr@Korea]
   Arirang TV UN (1080p)   [ArirangTV.kr@UN]
-  Armenia 1 America (1080p)   [Armenia1.am@America]
   Army TV (1080p)   [ArmyTV.ua@SD]
   ARTFLIX Movie Classics (720p)   [ARTFLIXMovieClassics.us@SD]
   ARTN TV (1080p) [Not 24/7]   [ARTNTV.us@SD]
-  ARY News   [ARYNews.pk@SD]
+  ARY News (480p)   [ARYNews.pk@SD]
   Asharq Radio (1080p)   [AsharqRadio.sa@SD]
   Asian Culture TV (1080p)   [AsianCultureTV.us@HD]
   Aspire TV Life (1080p)   [AspireTVLife.us@SD]
@@ -1615,7 +1617,7 @@ NO GUIDE (1434)
   Dry Bar Comedy+ (720p)   [DryBarComedyPlus.us@SD]
   Duck Hunting TV (1080p)   [DuckHuntingTV.us@SD]
   Dungeon TV (720p)   [DungeonTV.us@SD]
-  Dunya News (720p) [Not 24/7]   [DunyaNews.pk@SD]
+  Dunya News (720p)   [DunyaNews.pk@SD]
   Dunya News UK (720p) [Not 24/7]   [DunyaNewsUK.uk@SD]
   DVB TV (720p) [Geo-blocked]   [DVBTV.mm@SD]
   E! Latin America (1080p)   [ELatinAmerica.us@South]
@@ -1682,7 +1684,7 @@ NO GUIDE (1434)
   Finans Turk TV (720p)   [FinansTurkTV.tr@SD]
   FINTECH.TV (1080p)   [FINTECHTV.us@HD]
   First Channel News (1080p)   [FirstChannelNews.am@SD]
-  FITE 24/7 (1080p)   [FITE247.us@SD]
+  Fite (1080p)   [Fite.us@SD]
   Flowers TV USA (396p)   [FlowersTVUSA.us@SD]
   FMH Kids (720p)   [FMHKids.us@SD]
   FMH Movies (1080p)   [FMHMovies.us@SD]
@@ -1694,6 +1696,7 @@ NO GUIDE (1434)
   Fox News International (1080p)   [FoxNewsInternational.us@SD]
   Fox News Radio (720p)   [FoxNewsRadio.us@SD]
   Fox Sports 1 (720p)   [FoxSports1.us@HD]
+  Fox Sports 2 (1080p)   [FoxSports2.us@HD]
   Free Stuff (576p) [Not 24/7]   [FreeStuff.us@SD]
   Fresh News (720p)   [FreshNews.kh@SD]
   FTV Taiwan (720p) [Not 24/7]   [FTVTaiwan.tw@SD]
@@ -1796,6 +1799,7 @@ NO GUIDE (1434)
   i24NEWS Hebrew (1080p)   [i24NEWSHebrew.il@SD]
   ICN Digital   [ICNDigital.hn@SD]
   ICONE TV (1080p)   [ICONETV.bj@SD]
+  Imam Hussein TV3 English (1080p)   [ImamHusseinTV3English.iq@SD]
   Iman TV (480p)   [ImanTV.us@SD]
   IN 24 News (1080p)   [IN24News.in@SD]
   In the Kitchen (720p)   [IntheKitchen.us@SD]
@@ -2140,7 +2144,6 @@ NO GUIDE (1434)
   Payvand TV (United States) (720p)   [PayvandTV.us@SD]
   PBC Tapesh TV (720p)   [PBCTapeshTV.us@SD]
   PBC TV Channel 20 (720p)   [PBCTVChannel20.us@SD]
-  PBO (1080p)   [PBO.pe@SD]
   PBS (1080p) [Geo-blocked]   [PBS.us@East]
   PBS Kids Alaska (1080p)   [PBSKidsAlaska.us@SD]
   PBS Kids Eastern/Central (720p)   [PBSKidsEasternCentral.us@SD]
@@ -2197,6 +2200,7 @@ NO GUIDE (1434)
   PSN Canal 45.2 (288p)   [PSNCanal452.mx@SD]
   PTL TV Network (1080p)   [PTLTVNetwork.us@SD]
   PTV (Ukraine) (720p)   [PTV.ua@SD]
+  PTV News (720p)   [PTVNews.pk@SD]
   Pulse 24 (1080p)   [Pulse24.in@SD]
   Puranoticia TV (720p)   [PuranoticiaTV.cl@SD]
   Pure Flix TV (1080p) [Geo-blocked]   [PureFlixTV.us@SD]
@@ -2228,7 +2232,6 @@ NO GUIDE (1434)
   Real Life Network (1080p)   [RealLifeNetwork.us@HD]
   Real News Kerala (1080p) [Not 24/7]   [RealNewsKerala.in@SD]
   Realitatea TV (406p)   [RealitateaTV.md@SD]
-  Record News (720p)   [RecordNews.br@SD]
   Red Apple 21 (480p) [Not 24/7]   [RedApple21.us@SD]
   Red Bull TV US (1080p)   [RedBullTV.at@US]
   Red TV Lebanon (1080p)   [RedTVLebanon.lb@HD]
