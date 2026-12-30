@@ -1,4 +1,4 @@
-COVERAGE: 1068 of 2501 channels have a guide (43%)
+COVERAGE: 1068 of 2506 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     740 / 1495  49%
@@ -9,8 +9,8 @@ BY COUNTRY (code: with guide / total)
   ru       6 / 25    24%
   cn       1 / 25    4%
   uk      14 / 24    58%
+  pk       2 / 24    8%
   br       3 / 22    14%
-  pk       2 / 21    10%
   ua       3 / 21    14%
   it       5 / 20    25%
   do       1 / 18    6%
@@ -28,7 +28,7 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               368 / 1065  35%
+  News               369 / 1072  34%
   General            135 / 308   44%
   Religious           22 / 143   15%
   Entertainment       84 / 142   59%
@@ -36,22 +36,22 @@ BY CATEGORY
   Movies              81 / 121   67%
   Legislative          2 / 92    2%
   Sports              56 / 83    67%
-  Undefined           28 / 71    39%
+  Undefined           28 / 70    40%
   Kids                39 / 65    60%
-  Music               25 / 62    40%
+  Music               25 / 63    40%
   Education           16 / 59    27%
   Documentary         32 / 45    71%
   Comedy              27 / 41    66%
   Animation           15 / 35    43%
   Classic             16 / 35    46%
-  Culture              9 / 34    26%
+  Culture              9 / 33    27%
   Lifestyle           11 / 27    41%
   Business             6 / 22    27%
   Shop                 7 / 19    37%
   Outdoor              7 / 17    41%
   Cooking              9 / 15    60%
   Travel               5 / 13    38%
-  Auto                 6 / 10    60%
+  Auto                 6 / 11    55%
   Weather              8 / 10    80%
 
 WITH GUIDE (1068)
@@ -262,7 +262,6 @@ WITH GUIDE (1068)
   CBS News Sacramento (720p)   [CBSNewsSacramento.us@SD]
   CBS Sports Golazo Network (720p)   [CBSSportsGolazoNetwork.us@SD]
   CBS Sports HQ (720p)   [CBSSportsHQ.us@SD]
-  CBS WANF (1080p) [Geo-blocked]   [CBS.us@WANF]
   CBS WCBI-TV (720p)   [CBS.us@WCBITV]
   CBS WDBJ (1080p) [Geo-blocked]   [CBS.us@WDBJ]
   CBS WDEF-TV (720p)   [CBS.us@WDEFTV]
@@ -1046,16 +1045,16 @@ WITH GUIDE (1068)
   Unidentified (1080p)   [Unidentified.us@SD]
   UniMas Central (720p)   [UniMas.us@Central]
   UniMas KFTR-DT (1080p) [Geo-blocked]   [UniMas.us@KFTRDT]
-  UniMas KUVN-DT (1080p)   [UniMas.us@KUVNDT]
   UniMas Mountain (1080p)   [UniMas.us@Mountain]
   UniMas West (1080p) [Geo-blocked]   [UniMas.us@West]
   UniMas WFUT-DT (720p) [Geo-blocked]   [UniMas.us@WFUTDT]
-  UniMas WXTV-DT (1080p)   [UniMas.us@WXTVDT]
   Universal Crime (1080p)   [UniversalCrime.us@East]
   Univision KMEX-DT (1080p) [Geo-blocked]   [Univision.us@KMEXDT]
+  Univision KUVN-DT (1080p)   [Univision.us@KUVNDT]
   Univision Tlnovelas (1080p)   [UnivisionTlnovelas.us@SD]
   Univision WGBO-DT (2160p)   [Univision.us@WGBODT]
   Univision WLTV-DT (720p)   [Univision.us@WLTVDT]
+  Univision WXTV-DT (1080p)   [Univision.us@WXTVDT]
   Unsolved Mysteries (720p)   [UnsolvedMysteries.us@US]
   USA Network (720p)   [USANetwork.us@East]
   USA TODAY (1080p)   [USATODAY.us@SD]
@@ -1078,6 +1077,7 @@ WITH GUIDE (1068)
   VTV (Maldives)   [VTV.mv@SD]
   VTV News (1080p)   [VTVNews.in@SD]
   WACX 55.1 (720p)   [WACX551.us@SD]
+  WANF 46.1 (1080p) [Geo-blocked]   [WANF461.us@HD]
   WATC-DT 57.1 (1080p)   [WATCDT571.us@HD]
   WATC-DT 57.2 (720p)   [WATCDT572.us@HD]
   Watch it Scream! (720p)   [WatchitScream.us@SD]
@@ -1124,7 +1124,7 @@ WITH GUIDE (1068)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1433)
+NO GUIDE (1438)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1164,13 +1164,13 @@ NO GUIDE (1433)
   4TV News (576p)   [4TVNews.in@SD]
   6 TV Telugu (576p)   [6TVTelugu.in@SD]
   7 Info (1080p)   [7Info.ci@SD]
-  7 News (720p)   [7News.pk@SD]
   9 Plus News (1080p)   [9PlusNews.in@SD]
   92 News HD (720p)   [92NewsHD.pk@SD]
   99TV (720p)   [99TV.in@SD]
   A2 CNN (1080p)   [A2CNN.al@SD]
   A24 (720p)   [A24.ar@SD]
   A24 Paraguay (1080p)   [A24Paraguay.py@SD]
+  Aaj News (480p)   [AajNews.pk@SD]
   Aastha International (576p)   [AasthaInternational.in@SD]
   Abante News TV (1080p)   [AbanteNewsTV.ph@HD]
   ABC (1080p)   [ABC.us@East]
@@ -1310,6 +1310,7 @@ NO GUIDE (1433)
   Amu TV   [AmuTV.us@SD]
   AMX Noticias (720p) [Not 24/7]   [AMXNoticias.mx@SD]
   Ananda Barta (720p)   [AnandaBarta.in@SD]
+  ANC   [ANC.ph@SD]
   Aneflix Live (720p)   [AneflixLive.us@HD]
   AnewZ TV   [AnewZTV.az@SD]
   Anger Management Channel (1080p)   [AngerManagementChannel.us@SD]
@@ -1500,6 +1501,7 @@ NO GUIDE (1433)
   Circle (1080p)   [Circle.us@SD]
   Citrico TV (480p) [Not 24/7]   [CitricoTV.do@SD]
   City 41 (576p)   [City41.pk@SD]
+  City 42 (720p)   [City42.pk@SD]
   City of Fairfield Channel 26 (720p) [Geo-blocked]   [CityofFairfieldChannel26.us@SD]
   City of Fort Pierce (720p)   [CityofFortPierce.us@SD]
   City of Loveland TV (1080p)   [CityofLovelandTV.us@SD]
@@ -1665,6 +1667,7 @@ NO GUIDE (1433)
   Euronews Portuguese (720p)   [EuronewsPortuguese.fr@SD]
   Euronews Spanish (1080p)   [EuronewsSpanish.fr@SD]
   Exitosa TV (1080p)   [ExitosaTV.pe@SD]
+  Express News (480p)   [ExpressNews.pk@SD]
   Expressen TV (1080p)   [ExpressenTV.se@SD]
   Extra ProNews (576p)   [ExtraProNews.gr@SD]
   Extrema TV (United States) (720p)   [ExtremaTV.us@SD]
@@ -1754,7 +1757,6 @@ NO GUIDE (1433)
   Hamdard TV (1080p)   [HamdardTV.ca@SD]
   Harbin Comprehensive News Channel   [HarbinComprehensiveNewsChannel.cn@SD]
   Harmony Gospel Music TV (1080p)   [HarmonyGospelMusicTV.us@SD]
-  HarPal Geo (360p)   [HarPalGeo.pk@SD]
   Harvest USA (576p)   [HarvestUSA.in@SD]
   HBTV (720p)   [HBTV.us@SD]
   HC2 TV   [HC2TV.bj@SD]
@@ -1789,6 +1791,7 @@ NO GUIDE (1433)
   HTV 1 Houston Television (720p)   [HTV1HoustonTelevision.us@SD]
   HTV 2 Houston Television (720p)   [HTV2HoustonTelevision.us@SD]
   HTV9 (720p)   [HTV9.vn@SD]
+  Hum News (720p)   [HumNews.pk@SD]
   Huma Betang TV (720p) [Not 24/7]   [HumaBetangTV.id@SD]
   Humor Mill (1080p)   [HumorMill.us@SD]
   Hunan News Channel [Geo-blocked]   [HunanNewsChannel.cn@SD]
@@ -1942,7 +1945,6 @@ NO GUIDE (1433)
   Martin County TV (720p)   [MartinCountyTV.us@SD]
   Mas adrenalina   [Masadrenalina.us@SD]
   Mas Noticias Television (720p)   [MasNoticiasTelevision.hn@SD]
-  Mashriq TV   [MashriqTV.pk@SD]
   Maxcine (720p)   [Maxcine.us@HD]
   Maxcine 2 (720p)   [Maxcine2.us@HD]
   Maxcine Comedy (720p)   [MaxcineComedy.us@HD]
@@ -2201,6 +2203,7 @@ NO GUIDE (1433)
   PTL TV Network (1080p)   [PTLTVNetwork.us@SD]
   PTV (Ukraine) (720p)   [PTV.ua@SD]
   PTV News (720p)   [PTVNews.pk@SD]
+  Public News (720p)   [PublicNews.pk@SD]
   Pulse 24 (1080p)   [Pulse24.in@SD]
   Puranoticia TV (720p)   [PuranoticiaTV.cl@SD]
   Pure Flix TV (1080p) [Geo-blocked]   [PureFlixTV.us@SD]
@@ -2312,6 +2315,7 @@ NO GUIDE (1433)
   Sky News Arabia Vertical (1080p)   [SkyNewsArabiaVertical.ae@HD]
   Sky News Arabia Vertical SD (1280p) [Not 24/7]   [SkyNewsArabiaVertical.ae@SD]
   Sky News Urdu (720p)   [SkyNewsUrdu.pk@SD]
+  Sleutelstad TV (720p)   [SleutelstadTV.nl@SD]
   SLO County Channel 21 (360p)   [SLOCountyChannel21.us@SD]
   Smart LifeStyle TV (720p)   [SmartLifeStyleTV.us@SD]
   SMCTV Channel 23 (720p)   [SMCTVChannel23.us@SD]
@@ -2341,6 +2345,7 @@ NO GUIDE (1433)
   Suceso TV (720p) [Not 24/7]   [SucesoTV.py@SD]
   Such TV (1080p)   [SuchTV.pk@SD]
   SUMtv English (1080p)   [SUMtvEnglish.us@SD]
+  Suno News HD (720p)   [SunoNewsHD.pk@SD]
   SunuLabel TV (480p) [Not 24/7]   [SunuLabelTV.sn@SD]
   Super Express TV (1080p)   [SuperExpressTV.pl@FAST]
   Swamiji TV American (1080p) [Not 24/7]   [SwamijiTVAmerican.at@SD]
