@@ -1,12 +1,12 @@
-COVERAGE: 1069 of 2514 channels have a guide (43%)
+COVERAGE: 1082 of 2512 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
   us     740 / 1499  49%
-  in     177 / 302   59%
+  in     189 / 302   63%
   fr      22 / 40    55%
   es       1 / 26    4%
   tr      15 / 26    58%
-  ru       6 / 25    24%
+  ru       5 / 25    20%
   cn       1 / 25    4%
   uk      14 / 24    58%
   pk       2 / 24    8%
@@ -15,7 +15,7 @@ BY COUNTRY (code: with guide / total)
   it       5 / 20    25%
   do       1 / 18    6%
   ro      10 / 18    56%
-  ca       6 / 16    38%
+  ca       6 / 15    40%
   iq       1 / 15    7%
   gr       5 / 14    36%
   ar       2 / 14    14%
@@ -28,7 +28,7 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               369 / 1076  34%
+  News               381 / 1074  35%
   General            135 / 309   44%
   Religious           22 / 145   15%
   Entertainment       85 / 143   59%
@@ -40,7 +40,7 @@ BY CATEGORY
   Kids                39 / 65    60%
   Music               25 / 63    40%
   Education           16 / 59    27%
-  Documentary         32 / 45    71%
+  Documentary         33 / 45    73%
   Comedy              27 / 41    66%
   Animation           15 / 35    43%
   Classic             16 / 35    46%
@@ -54,7 +54,7 @@ BY CATEGORY
   Auto                 6 / 11    55%
   Weather              8 / 10    80%
 
-WITH GUIDE (1069)
+WITH GUIDE (1082)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -203,10 +203,10 @@ WITH GUIDE (1069)
   Bharat Express (1080p)   [BharatExpress.in@SD]
   Bharat Samachar (576p)   [BharatSamachar.in@SD]
   Bharat24 (1080p)   [Bharat24.in@SD]
-  BHI Channel (720p)   [BHIChannel.in@SD]
   Big Brother   [BigBrother.us@SD]
   Big Ten Network (720p)   [BigTenNetwork.us@SD]
   BIG TV (1080p)   [BIGTV.in@SD]
+  Big TV 24x7 (1080p)   [BigTV24x7.in@SD]
   Binge (720p)   [Binge.us@SD]
   Biz TV (1080p)   [BizTV.us@SD]
   Black Family Sitcoms   [BlackFamilySitcoms.us@SD]
@@ -223,6 +223,7 @@ WITH GUIDE (1069)
   Brat TV (1080p)   [BratTV.us@SD]
   Bravo (United States) (720p)   [Bravo.us@East]
   BritBox Mysteries (1080p)   [BritBoxMysteries.us@SD]
+  BRK News (576p)   [BRKNews.in@SD]
   BSTV (India) (720p)   [BSTV.in@SD]
   BTV (Indonesia) (1080p)   [BTV.id@SD]
   Buzzr (1080p)   [Buzzr.us@SD]
@@ -381,6 +382,7 @@ WITH GUIDE (1069)
   Estrella TV (1080p)   [EstrellaTV.us@SD]
   ETV (Mongolia) (1080p)   [ETV.mn@SD]
   ETV Andhra Pradesh (1080p)   [ETVAndhraPradesh.in@SD]
+  ETV News (1080p)   [ETVNews.in@HD]
   ETV Telangana (1080p)   [ETVTelangana.in@SD]
   Euro TV (Greece) (480p)   [EuroTV.gr@SD]
   Euronews (720p)   [Euronews.pl@FAST]
@@ -477,6 +479,8 @@ WITH GUIDE (1069)
   Grit Xtra (1080p)   [GritXtra.us@SD]
   Grjngo Western Movies (720p)   [GrjngoWesternMovies.de@SD]
   GS TV (576p)   [GSTV.in@SD]
+  GTC News (1080p)   [GTCNews.in@SD]
+  Guarantee News (1080p)   [GuaranteeNews.in@SD]
   Gulistan News (1080p)   [GulistanNews.in@SD]
   Gunsmoke   [Gunsmoke.us@SD]
   Haber Global (720p) [Not 24/7]   [HaberGlobal.tr@SD]
@@ -519,7 +523,7 @@ WITH GUIDE (1069)
   Impact Network (720p)   [ImpactNetwork.us@SD]
   Impossible Quiz Show (1080p)   [ImpossibleQuizShow.us@SD]
   Ind 24 (720p)   [Ind24.in@SD]
-  India Daily Live (1080p)   [IndiaDailyLive.in@SD]
+  India Ahead (576p)   [IndiaAhead.in@SD]
   India News (576p)   [IndiaNews.in@SD]
   India News Haryana (576p)   [IndiaNewsHaryana.in@SD]
   India News Rajasthan (576p)   [IndiaNewsRajasthan.in@SD]
@@ -533,6 +537,7 @@ WITH GUIDE (1069)
   INSP (720p)   [INSP.us@SD]
   Investiga US   [Investiga.us@US]
   Investigation Discovery (United States) (1080p) [Geo-blocked]   [InvestigationDiscovery.us@East]
+  INWILD (1080p)   [INWILD.nl@SD]
   ION Mystery (1080p)   [IONMystery.us@SD]
   ION Plus (1080p)   [IONPlus.us@East]
   ION TV (1080p)   [IONTV.us@East]
@@ -555,13 +560,13 @@ WITH GUIDE (1069)
   Just for Laughs Gags (1080p)   [JustforLaughsGags.us@SD]
   Justice Central.TV (720p)   [JusticeCentralTV.us@SD]
   K News India (576p)   [KNewsIndia.in@SD]
+  Kadak (1080p)   [Kadak.in@SD]
   Kairali News (720p)   [KairaliNews.in@SD]
   Kalaignar Seithigal (576p)   [KalaignarSeithigal.in@SD]
   Kalinga TV (720p)   [KalingaTV.in@SD]
   Kanak News (576p)   [KanakNews.in@SD]
   Kartoon Channel! (1080p)   [KartoonChannel.us@SD]
   Kashish News (576p)   [KashishNews.in@SD]
-  KBC News (1080p)   [KBCNews.in@SD]
   KBSV 23.1 (720p) [Not 24/7]   [KBSV231.us@SD]
   Kentucky Educational Television WKMJ-TV (480p)   [KentuckyEducationalTelevision.us@WKMJTV]
   Kentucky Educational Television WKPC-TV (480p)   [KentuckyEducationalTelevision.us@WKPCTV]
@@ -606,8 +611,6 @@ WITH GUIDE (1069)
   Madhimugam TV (576p)   [MadhimugamTV.in@SD]
   MagellanTV Now (1080p)   [MagellanTVNow.us@SD]
   Mahaa News (1080p)   [MahaaNews.in@SD]
-  Mahua Khabar (1080p)   [MahuaKhabar.in@SD]
-  Malai Murasu TV (576p)   [MalaiMurasuTV.in@SD]
   Manorama News (1080p)   [ManoramaNews.in@SD]
   Mantavya News (576p)   [MantavyaNews.in@SD]
   Marquee Sports Network (576p)   [MarqueeSportsNetwork.us@SD]
@@ -658,7 +661,6 @@ WITH GUIDE (1069)
   Nash Bridges (720p)   [NashBridges.us@SD]
   National Geographic (United States) (1080p)   [NationalGeographic.us@East]
   National Geographic Wild (United States) (1080p)   [NationalGeographicWild.us@East]
-  Naxatra News Hindi (576p)   [NaxatraNewsHindi.in@SD]
   NBA TV (720p)   [NBATV.us@SD]
   NBC Comedy Vault (1080p)   [NBCComedyVault.us@SD]
   NBC KJRH-TV (1080p)   [NBC.us@KJRHTV]
@@ -687,9 +689,11 @@ WITH GUIDE (1069)
   NBC WTMJ-TV (1080p)   [NBC.us@WTMJTV]
   NBC WTVJ (1080p)   [NBC.us@WTVJ]
   NBC WVIT (1080p)   [NBC.us@WVIT]
+  NDTV (1080p)   [NDTV.in@SD]
   NDTV 24x7 (720p)   [NDTV24x7.in@SD]
   NDTV India (1080p)   [NDTVIndia.in@SD]
   NDTV Marathi (1080p)   [NDTVMarathi.in@SD]
+  NDTV Rajasthan (1080p)   [NDTVRajasthan.in@SD]
   NE News (576p)   [NENews.in@SD]
   NEW K-POP (1080p)   [NEWKPOP.us@SD]
   NEW K.MOVIES (1080p)   [NEWKMOVIES.us@SD]
@@ -701,13 +705,14 @@ WITH GUIDE (1069)
   News Hour (576p)   [NewsHour.in@SD]
   News India 24x7 (576p)   [NewsIndia24x7.in@SD]
   News J (720p) [Not 24/7]   [NewsJ.in@SD]
+  News Leader (576p)   [NewsLeader.in@SD]
   News Live (576p)   [NewsLive.in@SD]
   News Live Bangla (576p)   [NewsLiveBangla.in@SD]
   News Malayalam 24x7 (1080p)   [NewsMalayalam24x7.in@SD]
-  News Marathi 24x7 (1080p)   [NewsMarathi24x7.in@SD]
   News Nation (1080p)   [NewsNation.in@SD]
   News State Punjab Haryana Himachal (1080p)   [NewsStatePunjabHaryanaHimachal.in@SD]
   News Tamil 24x7 (1080p)   [NewsTamil24x7.in@SD]
+  News TV India (720p)   [NewsTVIndia.in@SD]
   News12 Bronx (1080p) [Geo-blocked]   [News12Bronx.us@SD]
   News12 Brooklyn (720p) [Geo-blocked]   [News12Brooklyn.us@SD]
   News12 Connecticut (1080p) [Geo-blocked]   [News12Connecticut.us@SD]
@@ -718,10 +723,14 @@ WITH GUIDE (1069)
   News12 Westchester (1080p) [Geo-blocked]   [News12Westchester.us@SD]
   News18 Bangla (1080p)   [News18Bangla.in@SD]
   News18 Bihar Jharkhand (1080p)   [News18BiharJharkhand.in@SD]
+  News18 Delhi NCR JK (1080p)   [News18DelhiNCRJK.in@SD]
   News18 Gujarati (1080p)   [News18Gujarati.in@SD]
   News18 India (1080p)   [News18India.in@SD]
   News18 Kannada (1080p)   [News18Kannada.in@SD]
   News18 Kerala (1080p)   [News18Kerala.in@SD]
+  News18 Marathi (1080p)   [News18Marathi.in@SD]
+  News18 Odia (1080p)   [News18Odia.in@SD]
+  News18 Punjab/Haryana/Himachal (1080p)   [News18PunjabHaryanaHimachal.in@SD]
   News18 Rajasthan (1080p)   [News18Rajasthan.in@SD]
   News18 Tamil Nadu (1080p)   [News18TamilNadu.in@SD]
   News24 (1080p)   [News24.au@SD]
@@ -729,6 +738,7 @@ WITH GUIDE (1069)
   Newsmax 2 (1080p)   [Newsmax2.us@SD]
   Newsmax 2 KPVM-LD (484p)   [Newsmax2.us@KPVMLD]
   Newsmax TV (720p)   [NewsmaxTV.us@SD]
+  NewsWorld (1080p)   [NewsWorld.hk@FAST]
   NewsX (576p)   [NewsX.in@SD]
   NewsX World (576p)   [NewsXWorld.in@HD]
   Newsy (1080p)   [Newsy.us@SD]
@@ -757,6 +767,7 @@ WITH GUIDE (1069)
   On Patrol: Live (1080p)   [OnPatrolLive.us@HD]
   One America News Network (720p)   [OneAmericaNewsNetwork.us@SD]
   One Piece   [OnePiece.us@US]
+  Onkar News (1080p)   [OnkarNews.in@SD]
   OTV (Croatia) (720p) [Not 24/7]   [OTV.hr@SD]
   Outdoor Channel HD (720p)   [OutdoorChannel.us@HD]
   OuterSphere (1080p)   [OuterSphere.us@SD]
@@ -857,7 +868,6 @@ WITH GUIDE (1069)
   Raj News Malayalam (576p)   [RajNewsMalayalam.in@SD]
   Raj News Telugu (576p)   [RajNewsTelugu.in@SD]
   Rawhide   [Rawhide.us@SD]
-  RDX Goa (720p) [Geo-blocked]   [RDXGoa.in@SD]
   Real America's Voice (1080p)   [RealAmericasVoice.us@SD]
   Real America's Voice KPVM-LD (1080p)   [RealAmericasVoice.us@KPVMLD]
   Real Wild (1080p)   [RealWild.uk@SD]
@@ -883,8 +893,8 @@ WITH GUIDE (1069)
   Roar WTVF (1080p)   [Roar.us@WTVF]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
-  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT HD (1080p)   [RT.ru@HD]
+  RT India (1080p)   [RTIndia.in@HD]
   RTR-Planeta US (720p) [Geo-blocked]   [RTRPlaneta.ru@US]
   Russia-24 (1080p)   [Russia24.ru@SD]
   Russia-24 HD (1080p)   [Russia24.ru@HD]
@@ -939,7 +949,6 @@ WITH GUIDE (1069)
   Super Simple Songs (1080p)   [SuperSimpleSongs.us@SD]
   Supernatural Drama   [SupernaturalDrama.us@SD]
   Survivor (1080p)   [Survivor.us@SD]
-  Surya Samachar (576p)   [SuryaSamachar.in@SD]
   Suvarna News SD (576p)   [SuvarnaNews.in@SD]
   Swadesh News (720p)   [SwadeshNews.in@SD]
   Swerve Combat (1080p)   [SwerveCombat.us@SD]
@@ -1010,6 +1019,7 @@ WITH GUIDE (1069)
   TNT (United States) (720p) [Geo-blocked]   [TNT.us@East]
   TNT (United States) West (720p) [Geo-blocked]   [TNT.us@West]
   TODAY All Day (1080p)   [TODAYAllDay.us@SD]
+  TOI Global (1080p)   [TOIGlobal.in@SD]
   ToonGoggles (720p)   [ToonGoggles.us@SD]
   Tosh.0   [Tosh0.us@SD]
   Totally Turtles   [TotallyTurtles.us@US]
@@ -1029,10 +1039,13 @@ WITH GUIDE (1069)
   TV Land Drama   [TVLandDrama.us@SD]
   TV Land Sitcoms   [TVLandSitcoms.us@SD]
   TV Zoom (720p)   [TVZoom.br@SD]
+  TV13 Gujarati (480p)   [TV13Gujarati.in@SD]
   TV27 News (1080p)   [TV27News.in@SD]
   TV4 (United States) (360p)   [TV4.us@SD]
   TV45 (1080p)   [TV45.in@SD]
   TV5 Kannada (576p)   [TV5Kannada.in@SD]
+  TV7 Bharat (1080p)   [TV7Bharat.in@SD]
+  TV7 National (1080p)   [TV7National.in@SD]
   TV9 Bangla (1080p)   [TV9Bangla.in@SD]
   TV9 Bharatvarsh (1080p)   [TV9Bharatvarsh.in@SD]
   TV9 Gujarati (1080p)   [TV9Gujarati.in@SD]
@@ -1125,7 +1138,7 @@ WITH GUIDE (1069)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1445)
+NO GUIDE (1430)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1392,11 +1405,11 @@ NO GUIDE (1445)
   BFM Tech & Co (1080p)   [BFMTechCo.fr@SD]
   BFM Var (1080p)   [BFMVar.fr@SD]
   Bharat AtoZ (720p)   [BharatAtoZ.in@SD]
+  BHI Channel (720p)   [BHIChannel.in@SD]
   BHTV10 (720p)   [BHTV10.us@SD]
   BHTV35 (720p)   [BHTV35.us@SD]
   BIG Civic Channel (1080p)   [BIGCivicChannel.us@SD]
   BIG Community Channel (1080p)   [BIGCommunityChannel.us@SD]
-  Big TV 24x7 (1080p)   [BigTV24x7.in@SD]
   Billiard TV (1080p) [Geo-blocked]   [BilliardTV.us@SD]
   Bilyonaryo News Channel (1080p)   [BilyonaryoNewsChannel.ph@SD]
   Bloomberg TV Live Event (720p)   [BloombergTV.us@LiveEvent]
@@ -1413,7 +1426,6 @@ NO GUIDE (1445)
   BPX TV Radio (720p)   [BPXTVRadio.us@SD]
   Brevard Government Access TV (720p)   [BrevardGovernmentAccessTV.us@SD]
   Brian TV (720p) [Not 24/7]   [BrianTV.la@SD]
-  BRK News (576p)   [BRKNews.in@SD]
   BT TV (720p)   [BTTV.in@SD]
   BTB Info (1080p)   [BTBInfo.pl@SD]
   BTL TV (Netherlands) (1080p)   [BTLTV.nl@SD]
@@ -1557,7 +1569,6 @@ NO GUIDE (1445)
   Corfu Channel (720p)   [CorfuChannel.gr@SD]
   Cornerstone TV (720p)   [CornerstoneTV.us@SD]
   COStv (1080p)   [COStv.us@SD]
-  CP24 (576p)   [CP24.ca@SD]
   CreaTV Channel 15 (720p)   [CreaTVChannel15.us@SD]
   CreaTV Channel 27 (720p)   [CreaTVChannel27.us@SD]
   CreaTV Channel 28 (720p)   [CreaTVChannel28.us@SD]
@@ -1661,7 +1672,6 @@ NO GUIDE (1445)
   Espreso TV (1080p)   [EspresoTV.ua@SD]
   Etna Espresso Channel (720p)   [EtnaEspressoChannel.it@SD]
   eTv Marche (720p)   [eTvMarche.it@SD]
-  ETV News (1080p)   [ETVNews.in@HD]
   eTv Rete 7 (720p)   [eTvRete7.it@SD]
   Euronews Bulgaria   [EuronewsBulgaria.bg@SD]
   Euronews French (720p)   [EuronewsFrench.fr@SD]
@@ -1746,9 +1756,7 @@ NO GUIDE (1445)
   Govorit Moskva (720p)   [GovoritMoskva.ru@SD]
   Greater Love TV (720p)   [GreaterLoveTV.us@SD]
   Greensboro TV (720p)   [GreensboroTV.us@SD]
-  GTC News (1080p)   [GTCNews.in@SD]
   Guangdong TV America   [GuangdongTVAmerica.us@SD]
-  Guarantee News (1080p)   [GuaranteeNews.in@SD]
   Guardian Talk Radio (1080p)   [GuardianTalkRadio.bs@SD]
   Guatevision (1080p)   [Guatevision.gt@SD]
   Gugbang TV (1080p) [Not 24/7]   [GugbangTV.kr@SD]
@@ -1810,7 +1818,7 @@ NO GUIDE (1445)
   Iman TV (480p)   [ImanTV.us@SD]
   IN 24 News (1080p)   [IN24News.in@SD]
   In the Kitchen (720p)   [IntheKitchen.us@SD]
-  India Ahead (576p)   [IndiaAhead.in@SD]
+  India Daily Live (1080p)   [IndiaDailyLive.in@SD]
   India News Gujarati (576p)   [IndiaNewsGujarati.in@SD]
   India News Madhya Pradesh/Chhattisgarh (576p)   [IndiaNewsMadhyaPradeshChhattisgarh.in@SD]
   India News Punjab/Himachal (576p)   [IndiaNewsPunjabHimachal.in@SD]
@@ -1823,7 +1831,6 @@ NO GUIDE (1445)
   Informer TV (720p)   [InformerTV.rs@SD]
   Instant Saga   [InstantSaga.us@US]
   InTouch+ (1080p) [Geo-blocked]   [InTouchPlus.us@HD]
-  INWILD (1080p)   [INWILD.nl@SD]
   Iran International (1080p)   [IranInternational.uk@SD]
   Iran Press   [IranPress.ir@SD]
   IraneFarda TV   [IraneFardaTV.uk@SD]
@@ -1841,12 +1848,12 @@ NO GUIDE (1445)
   JKN 18 (1080p)   [JKN18.th@SD]
   Jus Hindi (1080p)   [JusHindi.us@SD]
   K-Content by CJ ENM (1080p)   [KContentbyCJENM.us@SD]
-  Kadak (1080p)   [Kadak.in@SD]
   Kajou TV (720p) [Not 24/7]   [KajouTV.us@SD]
   Kaloopy TV (1080p)   [KaloopyTV.us@SD]
   Kannur Vision (1080p)   [KannurVision.in@SD]
   Kapaz TV [Geo-blocked]   [KapazTV.az@SD]
   Karnataka News Beat (1080p)   [KarnatakaNewsBeat.in@SD]
+  KBC News (1080p)   [KBCNews.in@SD]
   KBEV (1080p)   [KBEV.us@SD]
   KBP Times (1080p)   [KBPTimes.in@SD]
   KBRI-8 (720p)   [KBRI8.us@SD]
@@ -1941,8 +1948,10 @@ NO GUIDE (1445)
   Mad Dog and Merrill (540p) [Not 24/7]   [MadDogandMerrill.us@SD]
   MaEzer Semay TV (1080p)   [MaEzerSemayTV.us@SD]
   Magnificent Movies Network   [MagnificentMoviesNetwork.us@SD]
+  Mahua Khabar (1080p)   [MahuaKhabar.in@SD]
   Majestad TV (480p) [Not 24/7]   [MajestadTV.us@SD]
   Makan 33 (1080p)   [Makan33.il@SD]
+  Malai Murasu TV (576p)   [MalaiMurasuTV.in@SD]
   Maria Vision USA (1080p)   [MariaVisionUSA.us@SD]
   Mario Pinto TV (720p) [Not 24/7]   [MarioPintoTV.ec@SD]
   Markiza TN Live   [MarkizaTNLive.sk@SD]
@@ -2028,6 +2037,7 @@ NO GUIDE (1445)
   Nation News (720p)   [NationNews.in@SD]
   Nation TV (576p)   [NationTV.th@SD]
   National Iranian Congress TV   [NationalIranianCongressTV.us@SD]
+  Naxatra News Hindi (576p)   [NaxatraNewsHindi.in@SD]
   NBC (1080p)   [NBC.us@East]
   NBC West (720p)   [NBC.us@West]
   NCM Educational & Kids Channel   [NCMEducationalKidsChannel.us@SD]
@@ -2035,9 +2045,7 @@ NO GUIDE (1445)
   NCM Main Channel   [NCMMainChannel.us@SD]
   NCTV (1080p)   [NCTV.cl@SD]
   NCTV79 (1080p)   [NCTV79.us@SD]
-  NDTV (1080p)   [NDTV.in@SD]
   NDTV Madhya Pradesh Chhattisgarh (1080p)   [NDTVMadhyaPradeshChhattisgarh.in@SD]
-  NDTV Rajasthan (1080p)   [NDTVRajasthan.in@SD]
   NE Bharat24 (1080p)   [NEBharat24.in@SD]
   Neo News (1080p)   [NeoNews.pk@SD]
   NERY TV (360p)   [NERYTV.br@SD]
@@ -2048,7 +2056,7 @@ NO GUIDE (1445)
   News 24 MP & Chhattisgarh (576p)   [News24MPChhattisgarh.in@SD]
   News Central (720p)   [NewsCentral.ng@SD]
   News Daily 24 (576p)   [NewsDaily24.in@SD]
-  News Leader (576p)   [NewsLeader.in@SD]
+  News Marathi 24x7 (1080p)   [NewsMarathi24x7.in@SD]
   News Nation 81 (1080p)   [NewsNation81.in@SD]
   News of the World (720p)   [NewsoftheWorld.us@Global]
   News of the World Arabic (720p)   [NewsoftheWorld.us@Arabic]
@@ -2059,7 +2067,6 @@ NO GUIDE (1445)
   News State Maharashtra Goa (720p)   [NewsStateMaharashtraGoa.in@SD]
   News State MP & CHG (1080p)   [NewsStateMPCHG.in@SD]
   News State UP & UK (1080p)   [NewsStateUPUK.in@SD]
-  News TV India (720p)   [NewsTVIndia.in@SD]
   News1 (576p)   [News1.th@SD]
   News12+ Connecticut (1080p) [Geo-blocked]   [News12PlusConnecticut.us@HD]
   News12+ Hudson Valley (1080p) [Geo-blocked]   [News12PlusHudsonValley.us@HD]
@@ -2067,11 +2074,7 @@ NO GUIDE (1445)
   News12+ New Jersey (1080p) [Geo-blocked]   [News12PlusNewJersey.us@HD]
   News12+ New York (1080p) [Geo-blocked]   [News12PlusNewYork.us@HD]
   News18 Assam North-East (1080p)   [News18AssamNorthEast.in@SD]
-  News18 Delhi NCR JK (1080p)   [News18DelhiNCRJK.in@SD]
   News18 Madhya Pradesh/Chhattisgarh (1080p)   [News18MadhyaPradeshChhattisgarh.in@SD]
-  News18 Marathi (1080p)   [News18Marathi.in@SD]
-  News18 Odia (1080p)   [News18Odia.in@SD]
-  News18 Punjab/Haryana/Himachal (1080p)   [News18PunjabHaryanaHimachal.in@SD]
   News18 Urdu (1080p)   [News18Urdu.in@SD]
   News18 Uttar Pradesh Uttarakhand (1080p)   [News18UttarPradeshUttarakhand.in@SD]
   News24 Online Livestream 1 (540p) [Not 24/7]   [News24OnlineLivestream1.au@SD]
@@ -2080,7 +2083,6 @@ NO GUIDE (1445)
   News9Live (1080p)   [News9Live.in@SD]
   Newsmax Balkans (1080p)   [NewsmaxBalkans.ba@SD]
   Newsmax Spanish (1080p)   [NewsmaxSpanish.us@SD]
-  NewsWorld (1080p)   [NewsWorld.hk@FAST]
   Nickelodeon en espanol   [Nickelodeonenespanol.us@SD]
   NK TV 24x7 (1080p)   [NKTV24x7.in@SD]
   NMBTV (720p)   [NMBTV.us@SD]
@@ -2122,7 +2124,6 @@ NO GUIDE (1445)
   Oman TV Mubashir (1080p)   [OmanTVMubashir.om@SD]
   Omid e Iran TV   [OmideIranTV.us@SD]
   Onda Valencia TV (720p)   [OndaValenciaTV.es@SD]
-  Onkar News (1080p)   [OnkarNews.in@SD]
   Online TV Nusantara (720p) [Not 24/7]   [OnlineTVNusantara.id@SD]
   Only Bharat (576p)   [OnlyBharat.in@SD]
   Ontario Public Access Channel (360p)   [OntarioPublicAccessChannel.us@SD]
@@ -2237,6 +2238,7 @@ NO GUIDE (1445)
   RCTV3 (480p)   [RCTV3.us@SD]
   RCV TV (712p)   [RCVTV.hn@SD]
   RDN (1080p) [Not 24/7]   [RDN.do@SD]
+  RDX Goa (720p) [Geo-blocked]   [RDXGoa.in@SD]
   Real Life Network (1080p)   [RealLifeNetwork.us@HD]
   Real News Kerala (1080p) [Not 24/7]   [RealNewsKerala.in@SD]
   Realitatea TV (406p)   [RealitateaTV.md@SD]
@@ -2260,12 +2262,11 @@ NO GUIDE (1445)
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
+  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
   RT en Espanol (1080p)   [RTenEspanol.ru@SD]
   RT France (1080p) [Geo-blocked]   [RTFrance.fr@SD]
-  RT India (1080p)   [RTIndia.in@HD]
-  RTE News (576p) [Geo-blocked]   [RTENews.ie@SD]
   RTH-TV1 (1080p)   [RTHTV1.us@SD]
   RTHK TV 35 (1080p) [Geo-blocked]   [RTHKTV35.hk@HD]
   RTN (United States)   [RTN.us@SD]
@@ -2354,6 +2355,7 @@ NO GUIDE (1445)
   Suno News HD (720p)   [SunoNewsHD.pk@SD]
   SunuLabel TV (480p) [Not 24/7]   [SunuLabelTV.sn@SD]
   Super Express TV (1080p)   [SuperExpressTV.pl@FAST]
+  Surya Samachar (576p)   [SuryaSamachar.in@SD]
   Swamiji TV American (1080p) [Not 24/7]   [SwamijiTVAmerican.at@SD]
   Swaraj Express SMBC (576p)   [SwarajExpressSMBC.in@SD]
   Swerve Sports (720p)   [SwerveSports.us@SD]
@@ -2409,7 +2411,6 @@ NO GUIDE (1445)
   TLN KQSL (720p)   [TLN.ca@KQSL]
   TLN Media Chicago (720p)   [TLNMediaChicago.us@SD]
   TLN Media San Francisco (720p)   [TLNMediaSanFrancisco.us@SD]
-  TOI Global (1080p)   [TOIGlobal.in@SD]
   Tolk (720p)   [Tolk.ru@HD]
   TOLOnews (720p)   [TOLOnews.af@SD]
   Tom And Jerry (720p) [Not 24/7]   [TomAndJerry.do@HD]
@@ -2439,12 +2440,9 @@ NO GUIDE (1445)
   TV Punjab (720p) [Geo-blocked]   [TVPunjab.ca@SD]
   TV Quisqueya (720p)   [TVQuisqueya.us@SD]
   TV SUD (1080p) [Geo-blocked]   [TVSUD.ro@SD]
-  TV13 Gujarati (480p)   [TV13Gujarati.in@SD]
   TV30 India (1080p)   [TV30India.in@SD]
   TV5 News (576p)   [TV5News.in@SD]
   TV5Monde Info (1080p)   [TV5MondeInfo.fr@SD]
-  TV7 Bharat (1080p)   [TV7Bharat.in@SD]
-  TV7 National (1080p)   [TV7National.in@SD]
   tv9 Telemaremma (576p)   [tv9Telemaremma.it@HD]
   TVBS News [Geo-blocked]   [TVBSNews.tw@SD]
   TVE Internacional America   [TVEInternacionalAmerica.es@SD]
@@ -2452,7 +2450,7 @@ NO GUIDE (1445)
   TVideoNews (720p) [Not 24/7]   [TVideoNews.br@SD]
   TVK Stella (576p)   [TVKStella.pl@SD]
   TVM El Salvador [Not 24/7]   [TVMElSalvador.sv@SD]
-  TVMnews+ (720p) [Geo-blocked]   [TVMnewsPlus.mt@SD]
+  TVMnews+ (720p)   [TVMnewsPlus.mt@SD]
   TVN News (576p)   [TVNNews.in@SD]
   TVS Bowling Network (720p)   [TVSBowlingNetwork.us@SD]
   TVS Boxing (360p)   [TVSBoxing.us@SD]
