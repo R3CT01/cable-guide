@@ -1,12 +1,12 @@
-COVERAGE: 1082 of 2512 channels have a guide (43%)
+COVERAGE: 1092 of 2520 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     740 / 1499  49%
+  us     748 / 1507  50%
   in     189 / 302   63%
   fr      22 / 40    55%
   es       1 / 26    4%
   tr      15 / 26    58%
-  ru       5 / 25    20%
+  ru       6 / 25    24%
   cn       1 / 25    4%
   uk      14 / 24    58%
   pk       2 / 24    8%
@@ -17,8 +17,8 @@ BY COUNTRY (code: with guide / total)
   ro      10 / 18    56%
   ca       6 / 15    40%
   iq       1 / 15    7%
+  ar       2 / 15    13%
   gr       5 / 14    36%
-  ar       2 / 14    14%
   cl       0 / 14    0%
   pe       3 / 13    23%
   de       7 / 11    64%
@@ -28,23 +28,23 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               381 / 1074  35%
-  General            135 / 309   44%
+  News               383 / 1075  36%
+  General            145 / 316   46%
   Religious           22 / 145   15%
-  Entertainment       85 / 143   59%
+  Entertainment       85 / 142   60%
   Series             107 / 129   83%
-  Movies              81 / 122   66%
+  Movies              82 / 123   67%
   Legislative          2 / 92    2%
   Sports              56 / 83    67%
-  Undefined           28 / 70    40%
+  Undefined           29 / 71    41%
   Kids                39 / 65    60%
-  Music               25 / 63    40%
+  Music               24 / 62    39%
   Education           16 / 59    27%
   Documentary         33 / 45    73%
   Comedy              27 / 41    66%
   Animation           15 / 35    43%
   Classic             16 / 35    46%
-  Culture              9 / 33    27%
+  Culture              9 / 32    28%
   Lifestyle           11 / 27    41%
   Business             6 / 22    27%
   Shop                 7 / 19    37%
@@ -52,9 +52,9 @@ BY CATEGORY
   Cooking              9 / 15    60%
   Travel               5 / 13    38%
   Auto                 6 / 11    55%
-  Weather              8 / 10    80%
+  Public               1 / 10    10%
 
-WITH GUIDE (1082)
+WITH GUIDE (1092)
   00s Replay   [00sReplay.us@SD]
   10 TV (720p)   [10TV.in@SD]
   24 Hour Free Movies (720p)   [24HourFreeMovies.us@SD]
@@ -86,6 +86,7 @@ WITH GUIDE (1082)
   ABC KITV (720p)   [ABC.us@KITV]
   ABC KIVI-TV (1080p)   [ABC.us@KIVITV]
   ABC KMGH-TV (720p)   [ABC.us@KMGHTV]
+  ABC KNXV-TV (1080p)   [ABC.us@KNXVTV]
   ABC KRGV-TV (720p)   [ABC.us@KRGVTV]
   ABC KSTP-TV (1080p)   [ABC.us@KSTPTV]
   ABC KTRK-TV (1080p)   [ABC.us@KTRKTV]
@@ -96,6 +97,7 @@ WITH GUIDE (1082)
   ABC WCPO-TV (1080p)   [ABC.us@WCPOTV]
   ABC WDIO-DT (1080p)   [ABC.us@WDIODT]
   ABC WEWS-TV (1080p)   [ABC.us@WEWSTV]
+  ABC WFTS-TV (1080p)   [ABC.us@WFTSTV]
   ABC WFTV (1080p) [Geo-blocked]   [ABC.us@WFTV]
   ABC WMAR-TV (1080p)   [ABC.us@WMARTV]
   ABC WSB-TV (1080p) [Geo-blocked]   [ABC.us@WSBTV]
@@ -239,6 +241,7 @@ WITH GUIDE (1082)
   Cartoon Network (United States) West (1080p) [Geo-blocked]   [CartoonNetwork.us@West]
   CBC News Network (1080p)   [CBCNewsNetwork.ca@SD]
   CBS KBZK (1080p)   [CBS.us@KBZK]
+  CBS KCTV (1080p) [Geo-blocked]   [CBS.us@KCTV]
   CBS KIRO-TV (1080p)   [CBS.us@KIROTV]
   CBS KMOV (1080p) [Geo-blocked]   [CBS.us@KMOV]
   CBS KMTV-TV (1080p)   [CBS.us@KMTVTV]
@@ -246,6 +249,7 @@ WITH GUIDE (1082)
   CBS KPAX-TV (1080p)   [CBS.us@KPAXTV]
   CBS KRTV (1080p)   [CBS.us@KRTV]
   CBS KTVQ (1080p)   [CBS.us@KTVQ]
+  CBS KWCH-DT (1080p) [Geo-blocked]   [CBS.us@KWCHDT]
   CBS KWTV-DT (720p) [Not 24/7]   [CBS.us@KWTVDT]
   CBS KZTV (720p)   [CBS.us@KZTV]
   CBS News 24/7 (720p)   [CBSNews247.us@SD]
@@ -263,6 +267,7 @@ WITH GUIDE (1082)
   CBS News Sacramento (720p)   [CBSNewsSacramento.us@SD]
   CBS Sports Golazo Network (720p)   [CBSSportsGolazoNetwork.us@SD]
   CBS Sports HQ (720p)   [CBSSportsHQ.us@SD]
+  CBS WBTV (1080p) [Geo-blocked]   [CBS.us@WBTV]
   CBS WCBI-TV (720p)   [CBS.us@WCBITV]
   CBS WDBJ (1080p) [Geo-blocked]   [CBS.us@WDBJ]
   CBS WDEF-TV (720p)   [CBS.us@WDEFTV]
@@ -270,7 +275,9 @@ WITH GUIDE (1082)
   CBS WHIO-TV (1080p)   [CBS.us@WHIOTV]
   CBS WJAX-TV (1080p)   [CBS.us@WJAXTV]
   CBS WKYT-TV (1080p) [Geo-blocked]   [CBS.us@WKYTTV]
+  CBS WOIO (1080p) [Geo-blocked]   [CBS.us@WOIO]
   CBS WTKR (1080p)   [CBS.us@WTKR]
+  CBS WTVF (1080p)   [CBS.us@WTVF]
   CBS WTVR-TV (1080p)   [CBS.us@WTVRTV]
   CBS WVLT-TV (1080p) [Geo-blocked]   [CBS.us@WVLTTV]
   Celebrity Name Game (1080p) [Geo-blocked]   [CelebrityNameGame.us@SD]
@@ -414,11 +421,13 @@ WITH GUIDE (1082)
   Fox KCPQ (1080p)   [Fox.us@KCPQ]
   Fox KDFW (1080p)   [Fox.us@KDFW]
   Fox KMSP-TV (1080p) [Geo-blocked]   [Fox.us@KMSPTV]
+  Fox KPTV (1080p) [Geo-blocked]   [Fox.us@KPTV]
   Fox KRIV (1080p)   [Fox.us@KRIV]
   Fox KSAZ-TV (1080p)   [Fox.us@KSAZTV]
   Fox KSTU (1080p)   [Fox.us@KSTU]
   Fox KTBC (1080p)   [Fox.us@KTBC]
   Fox KTTV (1080p)   [Fox.us@KTTV]
+  Fox KTVU (1080p)   [Fox.us@KTVU]
   Fox KVVU-TV (1080p) [Geo-blocked]   [Fox.us@KVVUTV]
   Fox News Channel   [FoxNewsChannel.us@SD]
   Fox Soul (1080p)   [FoxSoul.us@SD]
@@ -428,10 +437,7 @@ WITH GUIDE (1082)
   Fox WBRC (1080p) [Geo-blocked]   [Fox.us@WBRC]
   Fox WDRB (1080p)   [Fox.us@WDRB]
   Fox Weather (1080p)   [FoxWeather.us@SD]
-  Fox Weather KTVU (1080p)   [FoxWeather.us@KTVU]
-  Fox Weather WFLD (1080p) [Geo-blocked]   [FoxWeather.us@WFLD]
-  Fox Weather WOFL (1080p)   [FoxWeather.us@WOFL]
-  Fox West (720p)   [Fox.us@West]
+  Fox WFLD (1080p) [Geo-blocked]   [Fox.us@WFLD]
   Fox WFTX-TV (720p)   [Fox.us@WFTXTV]
   Fox WFXT (1080p) [Geo-blocked]   [Fox.us@WFXT]
   Fox WHBQ-TV (1080p)   [Fox.us@WHBQTV]
@@ -439,6 +445,7 @@ WITH GUIDE (1082)
   Fox WITI (1080p)   [Fox.us@WITI]
   Fox WJBK (1080p)   [Fox.us@WJBK]
   Fox WNYW (1080p)   [Fox.us@WNYW]
+  Fox WOFL (1080p)   [Fox.us@WOFL]
   Fox WTTG (1080p)   [Fox.us@WTTG]
   Fox WTVT (1080p)   [Fox.us@WTVT]
   Fox WTXF-TV (1080p)   [Fox.us@WTXFTV]
@@ -577,7 +584,6 @@ WITH GUIDE (1082)
   KIIO-LD 10.4 (480p)   [KIIOLD104.us@SD]
   KMCT-TV 39.1   [KMCTTV391.us@HD]
   KNOV-CD 41.1 (720p)   [KNOVCD411.us@HD]
-  KNXV-TV 61.1 (1080p)   [KNXVTV611.us@HD]
   Kolkata TV (1080p)   [KolkataTV.in@SD]
   KPVM-LD 25.1 (720p)   [KPVMLD251.us@HD]
   KRGV-TV 5.2 (720p) [Geo-blocked]   [KRGVTV52.us@HD]
@@ -632,8 +638,6 @@ WITH GUIDE (1082)
   Mission Impossible   [MissionImpossible.us@SD]
   Misterios sin resolver   [Misteriossinresolver.us@SD]
   MLB (720p)   [MLB.us@SD]
-  MNT KCTV (1080p) [Geo-blocked]   [MNT.us@KCTV]
-  MNT KPTV (1080p) [Geo-blocked]   [MNT.us@KPTV]
   MNT WFLD (1080p)   [MNT.us@WFLD]
   MNT WOIO (720p)   [MNT.us@WOIO]
   Moon TV (576p)   [MoonTV.in@SD]
@@ -662,8 +666,12 @@ WITH GUIDE (1082)
   National Geographic (United States) (1080p)   [NationalGeographic.us@East]
   National Geographic Wild (United States) (1080p)   [NationalGeographicWild.us@East]
   NBA TV (720p)   [NBATV.us@SD]
+  NBC 4 Los Angeles News (720p)   [NBC4LosAngelesNews.us@HD]
+  NBC 5 Chicago News (1080p)   [NBC5ChicagoNews.us@HD]
   NBC Comedy Vault (1080p)   [NBCComedyVault.us@SD]
   NBC KJRH-TV (1080p)   [NBC.us@KJRHTV]
+  NBC KNBC   [NBC.us@KNBC]
+  NBC KNSD   [NBC.us@KNSD]
   NBC KNTV (1080p)   [NBC.us@KNTV]
   NBC KOAA-TV (1080p)   [NBC.us@KOAATV]
   NBC KRIS-TV (1080p)   [NBC.us@KRISTV]
@@ -682,6 +690,7 @@ WITH GUIDE (1082)
   NBC WMAQ-TV (1080p)   [NBC.us@WMAQTV]
   NBC WMC-TV (1080p) [Geo-blocked]   [NBC.us@WMCTV]
   NBC WMGT-TV (720p)   [NBC.us@WMGTTV]
+  NBC WNBC   [NBC.us@WNBC]
   NBC WNYT (1080p)   [NBC.us@WNYT]
   NBC WPTV-TV (1080p)   [NBC.us@WPTVTV]
   NBC WPXI (1080p)   [NBC.us@WPXI]
@@ -689,6 +698,7 @@ WITH GUIDE (1082)
   NBC WTMJ-TV (1080p)   [NBC.us@WTMJTV]
   NBC WTVJ (1080p)   [NBC.us@WTVJ]
   NBC WVIT (1080p)   [NBC.us@WVIT]
+  NBC WWBT (1080p) [Geo-blocked]   [NBC.us@WWBT]
   NDTV (1080p)   [NDTV.in@SD]
   NDTV 24x7 (720p)   [NDTV24x7.in@SD]
   NDTV India (1080p)   [NDTVIndia.in@SD]
@@ -746,7 +756,7 @@ WITH GUIDE (1082)
   NFL Network (1080p)   [NFLNetwork.us@SD]
   NH (1080p)   [NH.nl@SD]
   NHK World-Japan (1080p)   [NHKWorldJapan.jp@SD]
-  NHK World-Japan HD (1080p)   [NHKWorldJapan.jp@HD]
+  NHK World-Japan HD (720p)   [NHKWorldJapan.jp@HD]
   NHL Network (1080p)   [NHLNetwork.us@SD]
   NHRA TV (1080p)   [NHRATV.us@SD]
   Nick Jr. (United States) (720p)   [NickJr.us@East]
@@ -890,9 +900,9 @@ WITH GUIDE (1082)
   Roar (1080p)   [Roar.us@SD]
   Roar KCWX (720p) [Not 24/7]   [Roar.us@KCWX]
   Roar KOKI-TV (1080p)   [Roar.us@KOKITV]
-  Roar WTVF (1080p)   [Roar.us@WTVF]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
+  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT HD (1080p)   [RT.ru@HD]
   RT India (1080p)   [RTIndia.in@HD]
   RTR-Planeta US (720p) [Geo-blocked]   [RTRPlaneta.ru@US]
@@ -911,10 +921,12 @@ WITH GUIDE (1082)
   Scares by Shudder (1080p)   [ScaresbyShudder.us@SD]
   Scientology Network KSCN-TV (1080p)   [ScientologyNetwork.us@KSCNTV]
   Scientology Network WFTT-TV (1080p)   [ScientologyNetwork.us@WFTTTV]
+  Screambox TV (1080p)   [ScreamboxTV.us@SD]
   Scripps News (1080p)   [ScrippsNews.us@SD]
   SEC Network (1080p)   [SECNetwork.us@SD]
   Shemaroo Bollywood (1080p)   [ShemarooBollywood.us@SD]
   Shop LC (1080p)   [ShopLC.us@SD]
+  Showtime Extreme (720p)   [ShowtimeExtreme.us@East]
   Showtime Family Zone (720p)   [ShowtimeFamilyZone.us@East]
   Sitcom Legends   [SitcomLegends.us@SD]
   Sketchy AF   [SketchyAF.us@SD]
@@ -939,7 +951,6 @@ WITH GUIDE (1082)
   Starz (720p)   [Starz.us@East]
   Starz Comedy (1080p)   [StarzComedy.us@East]
   Starz West (720p)   [Starz.us@West]
-  Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
   Stories by AMC (1080p)   [StoriesbyAMC.us@SD]
   Story Television KPVM-LD (480p)   [StoryTelevision.us@KPVMLD]
   Story Television WCIU-TV   [StoryTelevision.us@WCIUTV]
@@ -955,6 +966,7 @@ WITH GUIDE (1082)
   SYFY (720p)   [SYFY.us@East]
   Syria TV (1080p)   [SyriaTV.sy@SD]
   T News (720p)   [TNews.in@SD]
+  Taiwan Plus TV (1080p)   [TaiwanPlusTV.tw@SD]
   Tamil Janam (576p)   [TamilJanam.in@SD]
   Tastemade (1080p)   [Tastemade.us@US]
   Tastemade Travel (1080p)   [TastemadeTravel.us@SD]
@@ -988,7 +1000,6 @@ WITH GUIDE (1082)
   The Carol Burnett Show (1080p)   [TheCarolBurnettShow.us@SD]
   The Challenge   [TheChallenge.us@SD]
   The Conners   [TheConners.us@SD]
-  The CW WWBT (1080p) [Geo-blocked]   [TheCW.us@WWBT]
   The Design Network (1080p)   [TheDesignNetwork.us@SD]
   The Doctors (720p) [Geo-blocked]   [TheDoctors.us@HD]
   The First TV (1080p)   [TheFirstTV.us@SD]
@@ -1103,7 +1114,6 @@ WITH GUIDE (1082)
   Weeds & Nurse Jackie (720p)   [WeedsNurseJackie.us@SD]
   WELT (576p)   [WELT.de@SD]
   Western TV   [WesternTV.us@SD]
-  WFTS-TV 32.1 (1080p)   [WFTSTV321.us@HD]
   WGGS-TV 16.1   [WGGSTV161.us@HD]
   Wild 'N Out   [WildNOut.us@SD]
   Willow Sports (1080p)   [WillowSports.us@SD]
@@ -1138,7 +1148,7 @@ WITH GUIDE (1082)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1430)
+NO GUIDE (1428)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1187,7 +1197,7 @@ NO GUIDE (1430)
   Aaj News (480p)   [AajNews.pk@SD]
   Aastha International (576p)   [AasthaInternational.in@SD]
   Abante News TV (1080p)   [AbanteNewsTV.ph@HD]
-  ABC (1080p)   [ABC.us@East]
+  ABC (720p)   [ABC.us@East]
   ABC News (Australia) (720p)   [ABCNews.au@Sydney]
   ABC News (India) (1080p)   [ABCNews.in@SD]
   ABC News Live 1 (1080p)   [ABCNewsLive1.us@SD]
@@ -1371,7 +1381,7 @@ NO GUIDE (1430)
   Backstage (1080p)   [Backstage.us@SD]
   Baku.TV (1080p)   [BakuTV.az@SD]
   Balafon TV [Geo-blocked]   [BalafonTV.cm@SD]
-  BandNews (1080p)   [BandNews.br@SD]
+  BandNews (720p)   [BandNews.br@SD]
   Bangla Jago (720p)   [BanglaJago.in@SD]
   Baraka Television (720p) [Not 24/7]   [BarakaTelevision.cd@SD]
   Bark TV (1080p)   [BarkTV.us@SD]
@@ -1709,6 +1719,7 @@ NO GUIDE (1430)
   For You TV   [ForYouTV.cm@SD]
   Forever Kids   [ForeverKids.us@SD]
   Formula (1080p)   [Formula.ge@SD]
+  FOX 11 Local Los Angeles   [FOX11LocalLosAngeles.us@HD]
   Fox Business Network (576p)   [FoxBusinessNetwork.us@SD]
   Fox News International (1080p)   [FoxNewsInternational.us@SD]
   Fox News Radio (720p)   [FoxNewsRadio.us@SD]
@@ -1802,7 +1813,6 @@ NO GUIDE (1430)
   HRT 4 HD (720p) [Geo-blocked]   [HRT4.hr@HD]
   HTV 1 Houston Television (720p)   [HTV1HoustonTelevision.us@SD]
   HTV 2 Houston Television (720p)   [HTV2HoustonTelevision.us@SD]
-  HTV9 (720p)   [HTV9.vn@SD]
   Hum News (720p)   [HumNews.pk@SD]
   Huma Betang TV (720p) [Not 24/7]   [HumaBetangTV.id@SD]
   Humor Mill (1080p)   [HumorMill.us@SD]
@@ -2038,8 +2048,6 @@ NO GUIDE (1430)
   Nation TV (576p)   [NationTV.th@SD]
   National Iranian Congress TV   [NationalIranianCongressTV.us@SD]
   Naxatra News Hindi (576p)   [NaxatraNewsHindi.in@SD]
-  NBC (1080p)   [NBC.us@East]
-  NBC West (720p)   [NBC.us@West]
   NCM Educational & Kids Channel   [NCMEducationalKidsChannel.us@SD]
   NCM Government & Politics Channel   [NCMGovernmentPoliticsChannel.us@SD]
   NCM Main Channel   [NCMMainChannel.us@SD]
@@ -2262,7 +2270,6 @@ NO GUIDE (1430)
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
-  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
   RT en Espanol (1080p)   [RTenEspanol.ru@SD]
@@ -2346,6 +2353,7 @@ NO GUIDE (1430)
   Starz Encore Spanish (720p)   [StarzEncoreSpanish.us@East]
   Starz Kids & Family (1080p)   [StarzKidsFamily.us@East]
   Sterk TV (1080p)   [SterkTV.be@SD]
+  Stingray Greatest Holiday Hits   [StingrayGreatestHolidayHits.us@SD]
   Stryk TV (1080p)   [StrykTV.us@HD]
   STZ TV (1080p)   [STZTV.br@SD]
   Suara Surabaya Visual Radio (720p)   [SuaraSurabayaVisualRadio.id@Surabaya]
@@ -2411,6 +2419,7 @@ NO GUIDE (1430)
   TLN KQSL (720p)   [TLN.ca@KQSL]
   TLN Media Chicago (720p)   [TLNMediaChicago.us@SD]
   TLN Media San Francisco (720p)   [TLNMediaSanFrancisco.us@SD]
+  TN (1080p)   [TN.ar@SD]
   Tolk (720p)   [Tolk.ru@HD]
   TOLOnews (720p)   [TOLOnews.af@SD]
   Tom And Jerry (720p) [Not 24/7]   [TomAndJerry.do@HD]
@@ -2519,8 +2528,7 @@ NO GUIDE (1430)
   VH010 Robot Music Television (1080p)   [VH010RobotMusicTelevision.us@HD]
   Vida Mejor TV (480p)   [VidaMejorTV.us@SD]
   Video Mix TV (1080p)   [VideoMixTV.us@SD]
-  Vinh Long TV 1 (720p)   [VinhLongTV1.vn@SD]
-  Vinh Long TV 5 (720p)   [VinhLongTV5.vn@SD]
+  Vinh Long TV 1 (576p) [Not 24/7]   [VinhLongTV1.vn@SD]
   Vision Latina Network (1080p)   [VisionLatinaNetwork.us@SD]
   Visir (1080p)   [Visir.is@SD]
   VIVE TV (1080p)   [VIVETV.ar@HD]
