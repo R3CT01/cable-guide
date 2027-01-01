@@ -1,39 +1,39 @@
-COVERAGE: 1092 of 2520 channels have a guide (43%)
+COVERAGE: 1092 of 2523 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     748 / 1507  50%
+  us     750 / 1509  50%
   in     189 / 302   63%
   fr      22 / 40    55%
   es       1 / 26    4%
   tr      15 / 26    58%
-  ru       6 / 25    24%
+  ru       5 / 25    20%
   cn       1 / 25    4%
   uk      14 / 24    58%
   pk       2 / 24    8%
   br       3 / 23    13%
   ua       3 / 21    14%
   it       5 / 20    25%
-  do       1 / 18    6%
+  do       1 / 19    5%
   ro      10 / 18    56%
+  iq       1 / 16    6%
   ca       6 / 15    40%
-  iq       1 / 15    7%
   ar       2 / 15    13%
   gr       5 / 14    36%
   cl       0 / 14    0%
   pe       3 / 13    23%
   de       7 / 11    64%
-  qa       3 / 10    30%
+  qa       2 / 10    20%
   id       3 / 10    30%
   hn       1 / 10    10%
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               383 / 1075  36%
-  General            145 / 316   46%
+  News               381 / 1075  35%
+  General            145 / 317   46%
   Religious           22 / 145   15%
   Entertainment       85 / 142   60%
-  Series             107 / 129   83%
-  Movies              82 / 123   67%
+  Series             109 / 131   83%
+  Movies              84 / 125   67%
   Legislative          2 / 92    2%
   Sports              56 / 83    67%
   Undefined           29 / 71    41%
@@ -124,7 +124,6 @@ WITH GUIDE (1092)
   Adult Swim West (720p) [Not 24/7;Geo-blocked]   [AdultSwim.us@West]
   Africa 24 (1080p)   [Africa24.fr@SD]
   AfroLandTV (1080p)   [AfroLandTV.us@SD]
-  Al Araby TV 2 (1080p)   [AlArabyTV2.qa@SD]
   Al Jazeera (1080p)   [AlJazeera.qa@Arabic]
   Al Jazeera English (1080p)   [AlJazeera.qa@English]
   Alarabiya (1080p)   [Alarabiya.ae@SD]
@@ -501,6 +500,7 @@ WITH GUIDE (1092)
   Hasbro Legends (1080p) [Geo-blocked]   [HasbroLegends.us@SD]
   HauntTV (1080p)   [HauntTV.ca@SD]
   HBCU-GO Sports (720p)   [HBCUGOSports.us@SD]
+  HBO (United States) (720p)   [HBO.us@East]
   Heartland (720p)   [Heartland.us@Eastern]
   Heartland Web   [Heartland.us@Web]
   HerSphere (1080p) [Geo-blocked]   [HerSphere.us@SD]
@@ -788,7 +788,8 @@ WITH GUIDE (1092)
   Paramount Movie Channel   [ParamountMovieChannel.us@SD]
   Paramount Network (United States) (1080p)   [ParamountNetwork.us@East]
   Paramount+ Picks   [ParamountPlusPicks.us@SD]
-  PBO (1080p)   [PBO.pe@SD]
+  Paramount+ with Showtime (720p)   [ParamountPluswithShowtime.us@East]
+  PBO (Peru) (1080p)   [PBO.pe@SD]
   PBR RidePass (720p)   [PBRRidePass.us@SD]
   PBS Antiques Roadshow (1080p)   [PBSAntiquesRoadshow.us@SD]
   PBS KCET   [PBS.us@KCET]
@@ -902,7 +903,6 @@ WITH GUIDE (1092)
   Roar KOKI-TV (1080p)   [Roar.us@KOKITV]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
-  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT HD (1080p)   [RT.ru@HD]
   RT India (1080p)   [RTIndia.in@HD]
   RTR-Planeta US (720p) [Geo-blocked]   [RTRPlaneta.ru@US]
@@ -1148,7 +1148,7 @@ WITH GUIDE (1092)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1428)
+NO GUIDE (1431)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1197,7 +1197,7 @@ NO GUIDE (1428)
   Aaj News (480p)   [AajNews.pk@SD]
   Aastha International (576p)   [AasthaInternational.in@SD]
   Abante News TV (1080p)   [AbanteNewsTV.ph@HD]
-  ABC (720p)   [ABC.us@East]
+  ABC (720p) [Not 24/7]   [ABC.us@East]
   ABC News (Australia) (720p)   [ABCNews.au@Sydney]
   ABC News (India) (1080p)   [ABCNews.in@SD]
   ABC News Live 1 (1080p)   [ABCNewsLive1.us@SD]
@@ -1279,6 +1279,7 @@ NO GUIDE (1428)
   Al Arabiya English (1080p)   [AlArabiyaEnglish.sa@SD]
   Al Arabiya Programs (1280p)   [AlArabiyaPrograms.ae@SD]
   Al Araby TV (1080p)   [AlArabyTV.qa@SD]
+  Al Araby TV 2 (1080p)   [AlArabyTV2.qa@SD]
   Al Ekhbariya (1080p)   [AlEkhbariya.sa@SD]
   Al Ghad TV (1080p)   [AlGhadTV.eg@SD]
   Al Hadath (1080p)   [AlHadath.sa@SD]
@@ -1564,7 +1565,6 @@ NO GUIDE (1428)
   CNN Portugal (720p)   [CNNPortugal.pt@SD]
   CNN Prima News (1080p)   [CNNPrimaNews.cz@SD]
   CNN Turk (1080p)   [CNNTurk.tr@SD]
-  CNNj (1080p)   [CNNj.jp@SD]
   Collier TV (720p)   [CollierTV.us@SD]
   Comedy Central Animation   [ComedyCentralAnimation.us@SD]
   Comedy Central en Espanol   [ComedyCentralenEspanol.us@SD]
@@ -2270,6 +2270,7 @@ NO GUIDE (1428)
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
+  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
   RT en Espanol (1080p)   [RTenEspanol.ru@SD]
@@ -2441,6 +2442,7 @@ NO GUIDE (1428)
   TUTV (1080p)   [TUTV.us@SD]
   TV Arta (720p)   [TVArta.xk@SD]
   TV Brusque (720p)   [TVBrusque.br@SD]
+  TV Daja (1080p)   [TVDaja.do@SD]
   TV Hispanic [Not 24/7]   [TVHispanic.us@SD]
   TV Jadran (720p) [Not 24/7]   [TVJadran.hr@SD]
   TV Natal (1080p)   [TVNatal.br@SD]
@@ -2459,7 +2461,7 @@ NO GUIDE (1428)
   TVideoNews (720p) [Not 24/7]   [TVideoNews.br@SD]
   TVK Stella (576p)   [TVKStella.pl@SD]
   TVM El Salvador [Not 24/7]   [TVMElSalvador.sv@SD]
-  TVMnews+ (720p)   [TVMnewsPlus.mt@SD]
+  TVMnews+ (720p) [Geo-blocked]   [TVMnewsPlus.mt@SD]
   TVN News (576p)   [TVNNews.in@SD]
   TVS Bowling Network (720p)   [TVSBowlingNetwork.us@SD]
   TVS Boxing (360p)   [TVSBoxing.us@SD]
@@ -2574,6 +2576,7 @@ NO GUIDE (1428)
   Yuma Channel 72 (1080p)   [YumaChannel72.us@SD]
   Yuma Channel 73 (1080p)   [YumaChannel73.us@SD]
   Yuma77   [Yuma77.us@SD]
+  Zagros 24 (1080p)   [Zagros24.iq@SD]
   Zarin TV (1080p)   [ZarinTV.us@SD]
   ZillarBarta News (720p)   [ZillarBartaNews.in@HD]
   Zoom News (720p)   [ZoomNews.us@SD]
