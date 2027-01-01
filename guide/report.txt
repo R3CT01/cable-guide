@@ -1,12 +1,12 @@
-COVERAGE: 1092 of 2523 channels have a guide (43%)
+COVERAGE: 1092 of 2521 channels have a guide (43%)
 
 BY COUNTRY (code: with guide / total)
-  us     750 / 1509  50%
+  us     749 / 1507  50%
   in     189 / 302   63%
   fr      22 / 40    55%
   es       1 / 26    4%
   tr      15 / 26    58%
-  ru       5 / 25    20%
+  ru       6 / 25    24%
   cn       1 / 25    4%
   uk      14 / 24    58%
   pk       2 / 24    8%
@@ -28,14 +28,14 @@ BY COUNTRY (code: with guide / total)
   ir       0 / 9     0%
 
 BY CATEGORY
-  News               381 / 1075  35%
-  General            145 / 317   46%
+  News               382 / 1075  36%
+  General            145 / 316   46%
   Religious           22 / 145   15%
   Entertainment       85 / 142   60%
-  Series             109 / 131   83%
+  Series             108 / 131   82%
   Movies              84 / 125   67%
   Legislative          2 / 92    2%
-  Sports              56 / 83    67%
+  Sports              56 / 82    68%
   Undefined           29 / 71    41%
   Kids                39 / 65    60%
   Music               24 / 62    39%
@@ -374,7 +374,6 @@ WITH GUIDE (1092)
   DW Espanol (1080p)   [DW.de@Espanol]
   DW Russian (1080p)   [DW.de@Russian]
   DY 365 (360p)   [DY365.in@SD]
-  Dynasty   [Dynasty.us@SD]
   E! (United States) East (1080p)   [E.us@East]
   Electric Now (1080p) [Geo-blocked]   [ElectricNow.us@SD]
   ESPN (United States) (1080p)   [ESPN.us@SD]
@@ -903,6 +902,7 @@ WITH GUIDE (1092)
   Roar KOKI-TV (1080p)   [Roar.us@KOKITV]
   RPP TV (1080p)   [RPPTV.pe@SD]
   RT (720p)   [RT.ru@SD]
+  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT HD (1080p)   [RT.ru@HD]
   RT India (1080p)   [RTIndia.in@HD]
   RTR-Planeta US (720p) [Geo-blocked]   [RTRPlaneta.ru@US]
@@ -1027,7 +1027,7 @@ WITH GUIDE (1092)
   Tiny House Nation (1080p)   [TinyHouseNation.us@SD]
   TMZ (1080p) [Geo-blocked]   [TMZ.us@SD]
   TNP News (1080p)   [TNPNews.in@SD]
-  TNT (United States) (720p) [Geo-blocked]   [TNT.us@East]
+  TNT (United States) (480i)   [TNT.us@East]
   TNT (United States) West (720p) [Geo-blocked]   [TNT.us@West]
   TODAY All Day (1080p)   [TODAYAllDay.us@SD]
   TOI Global (1080p)   [TOIGlobal.in@SD]
@@ -1148,7 +1148,7 @@ WITH GUIDE (1092)
   Zee Telugu News (720p)   [ZeeTeluguNews.in@SD]
   Zee Uttar Pradesh/Uttarakhand (720p)   [ZeeUttarPradeshUttarakhand.in@SD]
 
-NO GUIDE (1431)
+NO GUIDE (1429)
   100% NEWS (576p)   [100NEWS.ua@SD]
   101tv Malaga (720p) [Geo-blocked]   [101tvMalaga.es@SD]
   13 Siam Thai (1080p)   [13SiamThai.th@SD]
@@ -1197,7 +1197,6 @@ NO GUIDE (1431)
   Aaj News (480p)   [AajNews.pk@SD]
   Aastha International (576p)   [AasthaInternational.in@SD]
   Abante News TV (1080p)   [AbanteNewsTV.ph@HD]
-  ABC (720p) [Not 24/7]   [ABC.us@East]
   ABC News (Australia) (720p)   [ABCNews.au@Sydney]
   ABC News (India) (1080p)   [ABCNews.in@SD]
   ABC News Live 1 (1080p)   [ABCNewsLive1.us@SD]
@@ -1645,6 +1644,7 @@ NO GUIDE (1431)
   Dunya News (720p)   [DunyaNews.pk@SD]
   Dunya News UK (720p) [Not 24/7]   [DunyaNewsUK.uk@SD]
   DVB TV (720p) [Geo-blocked]   [DVBTV.mm@SD]
+  Dynasty   [Dynasty.us@SD]
   E! Latin America (1080p)   [ELatinAmerica.us@South]
   E! Latin America Andes (720p)   [ELatinAmerica.us@Andes]
   E! Latin America Colombia (1080p)   [ELatinAmerica.us@Colombia]
@@ -2270,7 +2270,6 @@ NO GUIDE (1431)
   Rocky Hill Channel 16 (480p)   [RockyHillChannel16.us@SD]
   Rozana Spokesman (1080p)   [RozanaSpokesman.in@SD]
   RSelvaTV (720p)   [RSelvaTV.pe@SD]
-  RT Arabic (1080p) [Geo-blocked]   [RTArabic.ru@SD]
   RT Balkan (1080p)   [RTBalkan.ru@SD]
   RT DE (1080p) [Not 24/7]   [RTDE.de@SD]
   RT en Espanol (1080p)   [RTenEspanol.ru@SD]
@@ -2555,7 +2554,6 @@ NO GUIDE (1431)
   White Plains Community Media (360p)   [WhitePlainsCommunityMedia.us@SD]
   WHOH-TV (360p)   [WHOHTV.us@SD]
   Willamette Falls Media Center (1080p)   [WillametteFallsMediaCenter.us@SD]
-  Willow (720p)   [Willow.us@SD]
   Window TV (720p)   [WindowTV.us@SD]
   Wine Watches & Whiskey (1080p)   [WineWatchesWhiskey.us@HD]
   Wired2FishTV (720p) [Geo-blocked]   [Wired2FishTV.us@SD]
